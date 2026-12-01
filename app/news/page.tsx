@@ -6,6 +6,31 @@ import Pending from '../components/Pending';
 
 export const metadata: Metadata = { title: 'News' };
 
+function Item({ n }: { n: NewsItem }) {
+  return (
+    <li className={n.image ? 'has-img' : undefined}>
+      <span className="date">{formatNewsDate(n)}</span>
+      <div className="news-body">
+        <p className="news-text">{n.url && !n.linkText ? <a href={n.url}>{n.text}</a> : n.text}</p>
+        {n.linkText && n.url && (
+          <p className="small">
+            <a href={n.url}>{n.linkText} ↗</a>
+          </p>
+        )}
+        {n.linkText && !n.url && <p className="small muted">{n.linkText}</p>}
+        {n.detail && (
+          <blockquote className="detail">
+            {n.detail.map((d, i) => (
+              <p key={i}>{d}</p>
+            ))}
+          </blockquote>
+        )}
+      </div>
+      {n.image && <img className="news-img" src={n.image} alt="" loading="lazy" />}
+    </li>
+  );
+}
+
 export default function NewsPage() {
   const byYear = new Map<string, NewsItem[]>();
   for (const it of news) {
@@ -35,10 +60,7 @@ export default function NewsPage() {
                   <h2 className="year">{year}</h2>
                   <ul className="timeline dated">
                     {byYear.get(year)!.map((n, i) => (
-                      <li key={i}>
-                        <span className="date">{formatNewsDate(n)}</span>
-                        <span>{n.url ? <a href={n.url}>{n.text}</a> : n.text}</span>
-                      </li>
+                      <Item key={i} n={n} />
                     ))}
                   </ul>
                 </div>

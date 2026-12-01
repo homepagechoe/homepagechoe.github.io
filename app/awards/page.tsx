@@ -8,26 +8,29 @@ export const metadata: Metadata = { title: 'Awards & Honors' };
 export default function AwardsPage() {
   return (
     <>
-      <PageHeader title="Awards & Honors" />
+      <PageHeader title="Awards & Honors" intro={`${awards.length} awards and honors, newest first.`} />
       <section className="section">
         <div className="container">
           {awards.length === 0 ? (
-            <Pending file="data/awards.json" what="Awards and honors (about 39 entries, 2017–2026)" />
+            <Pending file="data/awards.json" what="Awards and honors" />
           ) : (
-            <ul className="entry-list dated">
+            <ul className="award-list">
               {awards.map((a, i) => (
                 <li key={i}>
-                  <span className="date">{formatMonth(a.date)}</span>
+                  <div className="award-imgs">
+                    {(a.images ?? []).map((src) => (
+                      <img key={src} src={src} alt="" loading="lazy" />
+                    ))}
+                  </div>
                   <div>
-                    <strong>{a.title}</strong>
-                    <span>
-                      {a.recipients.join(', ')}
-                      {a.organization && ` · ${a.organization}`}
-                    </span>
+                    <span className="date">{formatMonth(a.date)}</span>
+                    <h3>{a.title}</h3>
+                    <p className="award-who">{a.recipients.join(', ')}</p>
+                    {a.organization && <p className="small muted">{a.organization}</p>}
                     {a.coverage && a.coverage.length > 0 && (
                       <details className="small">
-                        <summary>Press coverage ({a.coverage.length})</summary>
-                        <ul>
+                        <summary>Featured in {a.coverage.length} news outlets</summary>
+                        <ul className="inline-list">
                           {a.coverage.map((c) => (
                             <li key={c.url}>
                               <a href={c.url}>{c.outlet}</a>

@@ -1,27 +1,31 @@
 import type { Metadata } from 'next';
-import { gallery } from '@/lib/content';
+import { gallery, galleryAlbums } from '@/lib/content';
 import PageHeader from '../components/PageHeader';
 import Pending from '../components/Pending';
 
 export const metadata: Metadata = { title: 'Gallery' };
 
 export default function GalleryPage() {
+  const albums = galleryAlbums();
   return (
     <>
-      <PageHeader title="Gallery" />
+      <PageHeader title="Gallery" intro={`${gallery.length} photos, newest first. Click a photo to see it full size.`} />
       <section className="section">
         <div className="container">
           {gallery.length === 0 ? (
-            <Pending file="data/gallery.json" what="Photos (images go in public/images/gallery/)" />
+            <Pending file="data/gallery.json" what="Photos" />
           ) : (
-            <div className="gallery-grid">
-              {gallery.map((g) => (
-                <figure key={g.image}>
-                  <img src={g.image} alt={g.caption} loading="lazy" />
-                  <figcaption>
-                    {g.caption}
-                    {g.date && <span className="muted"> · {g.date}</span>}
-                  </figcaption>
+            <div className="albums">
+              {albums.map((a, i) => (
+                <figure key={i} className={`album${a.items.length > 2 ? ' wide' : ''}`}>
+                  <div className="album-grid">
+                    {a.items.map((g) => (
+                      <a key={g.image} href={g.image} target="_blank" rel="noopener">
+                        <img src={g.thumb} alt={a.caption} loading="lazy" width={480} height={480} />
+                      </a>
+                    ))}
+                  </div>
+                  {a.caption && <figcaption>{a.caption}</figcaption>}
                 </figure>
               ))}
             </div>

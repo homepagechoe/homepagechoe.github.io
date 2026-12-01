@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { publications, groupByYear, type Publication, type PublicationType } from '@/lib/content';
+import { publications, publicationCovers, groupByYear, type Publication, type PublicationType } from '@/lib/content';
 import PageHeader from '../components/PageHeader';
 import Pending from '../components/Pending';
 
@@ -16,7 +16,13 @@ const typeLabel: Record<PublicationType, string | null> = {
 function PubItem({ p }: { p: Publication }) {
   const href = p.doi ? `https://doi.org/${p.doi}` : p.url;
   return (
-    <li>
+    <li className={p.image ? 'has-img' : undefined}>
+      {p.image && (
+        <a className="pub-img" href={href ?? p.image}>
+          <img src={p.image} alt="" loading="lazy" />
+        </a>
+      )}
+      <div className="pub-body">
       {typeLabel[p.type] && <span className="tag">{typeLabel[p.type]}</span>}
       <p className="pub-title">{href ? <a href={href}>{p.title}</a> : p.title}</p>
       <p className="small">{p.authors}</p>
@@ -28,6 +34,19 @@ function PubItem({ p }: { p: Publication }) {
       )}
       {p.note && (
         <p className="small note">{p.noteUrl ? <a href={p.noteUrl}>{p.note}</a> : p.note}</p>
+      )}
+      {p.badges && p.badges.length > 0 && (
+        <div className="badges">
+          {p.badges.map((b) =>
+            b.url ? (
+              <a key={b.image} href={b.url}>
+                <img src={b.image} alt="" loading="lazy" />
+              </a>
+            ) : (
+              <img key={b.image} src={b.image} alt="" loading="lazy" />
+            ),
+          )}
+        </div>
       )}
       {p.coverage && p.coverage.length > 0 && (
         <details className="small">
@@ -41,6 +60,7 @@ function PubItem({ p }: { p: Publication }) {
           </ul>
         </details>
       )}
+      </div>
     </li>
   );
 }
@@ -61,6 +81,19 @@ export default function PublicationsPage() {
             <Pending file="data/publications.json" what="The publication list" />
           ) : (
             <>
+              {publicationCovers.length > 0 && (
+                <div className="covers" aria-label="Cover art">
+                  {publicationCovers.map((c) =>
+                    c.url ? (
+                      <a key={c.image} href={c.url}>
+                        <img src={c.image} alt="Journal cover featuring Choe Group research" loading="lazy" />
+                      </a>
+                    ) : (
+                      <img key={c.image} src={c.image} alt="Journal cover featuring Choe Group research" loading="lazy" />
+                    ),
+                  )}
+                </div>
+              )}
               <nav className="year-jump" aria-label="Jump to year">
                 {byYear.map(([year]) => (
                   <a key={year} href={`#y${year}`}>

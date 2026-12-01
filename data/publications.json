@@ -6,6 +6,7 @@
     "citation": "Nature Communications Accepted.",
     "year": 2026,
     "type": "article",
+    "image": "/images/publications/6111b0c33ce8417c84bf8329df2f41b8.jpg",
     "featured": false
   },
   {
@@ -15,6 +16,7 @@
     "citation": "Submitted. Preprint is available in ChemRxiv",
     "year": 2026,
     "type": "submitted",
+    "image": "/images/publications/113e9d6a64ec409e8e81ce84a6dcb456.jpg",
     "featured": false
   },
   {
@@ -24,6 +26,7 @@
     "citation": "Submitted. Preprint is available in ChemRxiv",
     "year": 2026,
     "type": "submitted",
+    "image": "/images/publications/2a74fbedd5924c178b8bee21f8ac0062.png",
     "featured": false
   },
   {
@@ -33,6 +36,7 @@
     "citation": "Submitted. Preprint is available in ChemRxiv",
     "year": 2026,
     "type": "submitted",
+    "image": "/images/publications/47b0c08d881d4b25952e219343bc9657.png",
     "featured": false
   },
   {
@@ -51,6 +55,7 @@
     "citation": "Biomacromolecules, 2026 27 (9): 6033–6043.",
     "year": 2026,
     "type": "article",
+    "image": "/images/publications/2740c04b68a9462a9690e6ef883a19bc.png",
     "featured": false
   },
   {
@@ -60,6 +65,7 @@
     "citation": "Angew. Chem. Int. Ed. 2026, e5786823.",
     "year": 2026,
     "type": "article",
+    "image": "/images/publications/7df380a9d0d844c88993edc6ba5aff20.jpg",
     "featured": false
   },
   {
@@ -69,6 +75,7 @@
     "citation": "Angew. Chem. Int. Ed. 2025, e22583",
     "year": 2025,
     "type": "article",
+    "image": "/images/publications/3b5e45517b364f039e7b990d5ab3aa35.jpg",
     "featured": false
   },
   {
@@ -78,6 +85,7 @@
     "citation": "Nat. Commun. 2025, 16, 7384",
     "year": 2025,
     "type": "article",
+    "image": "/images/publications/601f5d0151794d3daae2f4f8ff0dca21.png",
     "coverage": [
       {
         "outlet": "patentnews",
@@ -181,6 +189,7 @@
     "citation": "JACS Au 2025, 5, 3, 1460–1470",
     "year": 2025,
     "type": "article",
+    "image": "/images/publications/505ead76a99a415ab8ec411ef280006a.png",
     "coverage": [
       {
         "outlet": "asiae",
@@ -252,6 +261,7 @@
     "citation": "Chem. Eur. J. 2025, e202404189",
     "year": 2025,
     "type": "article",
+    "image": "/images/publications/0ab5a6a6f85743b4868703a6327282d8.png",
     "featured": false
   },
   {
@@ -261,6 +271,7 @@
     "citation": "Angew. Chem. Int. Ed. 2025, 64, 8, e202420379",
     "year": 2025,
     "type": "article",
+    "image": "/images/publications/06e2607efdd04d7ebc0bc90cfaaef3b4.jpg",
     "coverage": [
       {
         "outlet": "ksilbo",
@@ -380,6 +391,7 @@
     "citation": "Angew. Chem. Int. Ed. 2025, 64, e202417137",
     "year": 2025,
     "type": "article",
+    "image": "/images/publications/9ed52bec8d604114aea5546873f5adf1.png",
     "coverage": [
       {
         "outlet": "heraldcorp",
@@ -495,6 +507,7 @@
     "citation": "Chem 2025, 11, 1-14",
     "year": 2025,
     "type": "article",
+    "image": "/images/publications/78fab7ea333c49aead65909ab226a1fc.jpg",
     "featured": false
   },
   {
@@ -504,6 +517,7 @@
     "citation": "Adv. Funct. Mater. 2025, 35, 2413200",
     "year": 2025,
     "type": "article",
+    "image": "/images/publications/b9f137646e464177b3f6623fd39065b5.png",
     "coverage": [
       {
         "outlet": "amenews.kr",
@@ -625,6 +639,16 @@
     "type": "article",
     "note": "Featured in the Nobel Prize in Chemistry 2025 Collection",
     "noteUrl": "https://www.nature.com/collections/cjdfehjagc",
+    "image": "/images/publications/fc18a035d18448e9be7f31c7374175b9.png",
+    "badges": [
+      {
+        "image": "/images/publications/e11fcca09b5c459aa2e0f2785866c3a1.png"
+      },
+      {
+        "image": "/images/publications/64b13dec110b4d31aa83a6bb10f83570.png",
+        "url": "https://www.nature.com/collections/cjdfehjagc"
+      }
+    ],
     "coverage": [
       {
         "outlet": "EurekAlert!",
@@ -732,6 +756,7 @@
     "citation": "JACS Au, 2024, 4, 2539-2546",
     "year": 2024,
     "type": "article",
+    "image": "/images/publications/2fb72c22245341908fdbf47f708a344e.jpg",
     "featured": false
   },
   {
@@ -741,6 +766,7 @@
     "citation": "ACS Catal. 2024, 14, 8996-9007",
     "year": 2024,
     "type": "article",
+    "image": "/images/publications/4f4ce7a1809e44f192fc1c2fef7ac21b.jpg",
     "featured": false
   },
   {
@@ -751,6 +777,7 @@
     "year": 2024,
     "type": "article",
     "note": "Selected as Hot Paper and appeared in Hot Topic: Robotics",
+    "image": "/images/publications/d650ea1d05c340f4813bf192ebfe0d2e.png",
     "coverage": [
       {
         "outlet": "newsis",
@@ -898,6 +925,7 @@
     "citation": "ACS Catal. 2024, 14, 5077-5087",
     "year": 2024,
     "type": "article",
+    "image": "/images/publications/6eeae9a50b664519afa346014da169bc.webp",
     "featured": false
   },
   {
@@ -907,6 +935,7 @@
     "citation": "JACS Au 2024, 4, 1646-1653",
     "year": 2024,
     "type": "article",
+    "image": "/images/publications/c97f3aabcd294e59bf04dcad2130ddc3.webp",
     "featured": false
   },
   {
@@ -916,6 +945,7 @@
     "citation": "ACS Materials Lett. 2024, 6, 1151-1159",
     "year": 2024,
     "type": "article",
+    "image": "/images/publications/99b7ccf058634d079228e6606f6c7707.png",
     "featured": false
   },
   {
@@ -925,6 +955,7 @@
     "citation": "Nat. Commun. 2023, 14, 7938",
     "year": 2023,
     "type": "article",
+    "image": "/images/publications/37fbfcf117704c24b3092e41ec71bbbc.jpg",
     "coverage": [
       {
         "outlet": "betanews.net",
@@ -1064,6 +1095,7 @@
     "citation": "Angew. Chem. Int. Ed. 2023, e202314148",
     "year": 2023,
     "type": "article",
+    "image": "/images/publications/e15f157f6c7f48498b4f92add76749f3.jpg",
     "featured": false
   },
   {
@@ -1073,6 +1105,7 @@
     "citation": "Adv. Energy Mater. 2023, 13, 2300707",
     "year": 2023,
     "type": "article",
+    "image": "/images/publications/fe783a84a13d4dcb826cd36fcf02254a.jpg",
     "featured": false
   },
   {
@@ -1082,6 +1115,7 @@
     "citation": "ACS Appl. Nano Mater. 2023 6 7342-7350",
     "year": 2023,
     "type": "article",
+    "image": "/images/publications/3cc575285d794b0e85b02155c82a5d87.jpg",
     "featured": false
   },
   {
@@ -1091,6 +1125,7 @@
     "citation": "Trends Chem 2023 5 339-352",
     "year": 2023,
     "type": "article",
+    "image": "/images/publications/6ff13d8ecff24b3a8094b6a148973e67.png",
     "coverage": [
       {
         "outlet": "EurekAlert",
@@ -1178,6 +1213,7 @@
     "citation": "Small 2023, 2300218",
     "year": 2023,
     "type": "article",
+    "image": "/images/publications/3abe609e33ee47ea9e5b781f547deb15.jpg",
     "featured": false
   },
   {
@@ -1187,6 +1223,7 @@
     "citation": "Small 2023, 19, 2300036",
     "year": 2023,
     "type": "article",
+    "image": "/images/publications/4558d097b4bf4ac4aaa344d1b5cccd64.png",
     "coverage": [
       {
         "outlet": "UNIST News Center",
@@ -1227,6 +1264,14 @@
     "year": 2023,
     "type": "article",
     "note": "Inside Front Cover Art · Selected as WILEY Top Downloaded Article",
+    "noteUrl": "https://onlinelibrary.wiley.com/doi/10.1002/sstr.202370002",
+    "image": "/images/publications/1794839b3e1048359cb654e8d54bff15.png",
+    "badges": [
+      {
+        "image": "/images/publications/f4c4107610874dc392944c4edc9ea627.png",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/sstr.202370002"
+      }
+    ],
     "featured": false
   },
   {
@@ -1236,6 +1281,7 @@
     "citation": "Inorg. Chem. 2022, 61, 9702-9709.",
     "year": 2022,
     "type": "article",
+    "image": "/images/publications/3eeb19c6a2284066bc18df18684c375a.jpg",
     "featured": false
   },
   {
@@ -1245,6 +1291,7 @@
     "citation": "Nat Commun 13, 2421 (2022).",
     "year": 2022,
     "type": "article",
+    "image": "/images/publications/0b62ca8f8ca044709818cdd85d7d1449.png",
     "featured": false
   },
   {
@@ -1254,6 +1301,7 @@
     "citation": "J. Chem. Inf. Model. 2022, 62, 5, 1190–1198",
     "year": 2022,
     "type": "article",
+    "image": "/images/publications/4412bb782fb24b6eb2671cecfed1a8f1.jpg",
     "featured": false
   },
   {
@@ -1263,6 +1311,7 @@
     "citation": "Chem. 2022 8, 617-631",
     "year": 2022,
     "type": "article",
+    "image": "/images/publications/6c70b880d5a7465793ccd6f301c4b088.png",
     "coverage": [
       {
         "outlet": "Phys.org",
@@ -1374,6 +1423,7 @@
     "citation": "Commun. Chem. 2022, 5, 13",
     "year": 2022,
     "type": "article",
+    "image": "/images/publications/7e152ab4695f4b418452c5605e19ae13.png",
     "featured": false
   },
   {
@@ -1383,6 +1433,7 @@
     "citation": "Inorg. Chem. 2022, 61, 1881−1887",
     "year": 2022,
     "type": "article",
+    "image": "/images/publications/92e9a798cb124009a0828f176ce541bf.png",
     "featured": false
   },
   {
@@ -1392,6 +1443,7 @@
     "citation": "Eur. J. Inorg. Chem., 2022, e202100757.",
     "year": 2022,
     "type": "article",
+    "image": "/images/publications/51bc4f3f68ca43a4955bf908e5622105.png",
     "featured": false
   },
   {
@@ -1401,6 +1453,7 @@
     "citation": "Chem. Commun., 2021,57, 12147-12150",
     "year": 2021,
     "type": "article",
+    "image": "/images/publications/6978671aafb74d45842c9820108a679a.png",
     "featured": false
   },
   {
@@ -1410,6 +1463,7 @@
     "citation": "Porphyrin-based Supramolecular Architectures: From Hierarchy to Functions, RSC, 2022.",
     "year": 2021,
     "type": "book-chapter",
+    "image": "/images/publications/85c5a762ad4d4edebb78dbf23e9f3676.png",
     "featured": false
   },
   {
@@ -1420,6 +1474,7 @@
     "year": 2021,
     "type": "review",
     "url": "http://ebook.kcsnet.or.kr/ecatalog5.php?Dir=174&catimage=",
+    "image": "/images/publications/a65411b55ad742a98f100a023cedc478.png",
     "featured": false
   },
   {
@@ -1429,6 +1484,7 @@
     "citation": "Inorg. Chem. 2021, 60, 22, 16966–16976",
     "year": 2021,
     "type": "article",
+    "image": "/images/publications/736c7201436c472b9673a6485d5f1a26.png",
     "featured": false
   },
   {
@@ -1438,6 +1494,7 @@
     "citation": "ACS Appl. Nano Mater. 2021, 4, 10, 10068-10076",
     "year": 2021,
     "type": "article",
+    "image": "/images/publications/31c05c7604d341fb8021225d860bcfa1.png",
     "featured": false
   },
   {
@@ -1448,6 +1505,7 @@
     "year": 2021,
     "type": "review",
     "url": "https://www.stepi.re.kr/common/reportContent/Download.do?reIdx=11&orignlFileNm=5._%ec%83%81%c2%b7%ed%95%98%ec%88%98%eb%8f%84%ec%97%90_%ec%a1%b4%ec%9e%ac%ed%95%98%eb%8a%94_%eb%af%b8%eb%9f%89%ec%9d%98%ec%95%bd%eb%ac%bc%ec%a7%88_%eb%aa%a8%eb%8b%88%ed%84%b0%eb%a7%81_%ed%98%84%ed%99%a9%ea%b3%bc_%ea%b0%9c%ec%84%a0_%eb%b0%a9%ed%96%a5(%ea%b0%95%ec%9d%80%ec%98%81%2c_%ea%b3%b5%eb%b3%b4%ea%b2%bd%2c_%ec%b5%9c%ec%9b%90%ec%98%81)_137-168.pdf&contentIdx=5&cateCont=A0511&fileStreCours=%2fupload%2freport%2f&streFileNm=d1285e29-f4b5-4a12-af24-a88c2c3dbcbf.pdf",
+    "image": "/images/publications/2427d381c443441697ad8f008a063855.png",
     "featured": false
   },
   {
@@ -1457,6 +1515,7 @@
     "citation": "Inorg. Chem. 2021, 60, 14, 10249-10256",
     "year": 2021,
     "type": "article",
+    "image": "/images/publications/f6915726e6954d4b8727b601a8059f80.jpg",
     "featured": false
   },
   {
@@ -1466,6 +1525,7 @@
     "citation": "Matter. 2021, 4, 2460-2473",
     "year": 2021,
     "type": "article",
+    "image": "/images/publications/9654f0a138f14d4eb9e408baad9af3a5.png",
     "coverage": [
       {
         "outlet": "eurekalert.org",
@@ -1497,6 +1557,7 @@
     "citation": "Chem. Soc. Rev. 2021, 50, 528-555.",
     "year": 2021,
     "type": "article",
+    "image": "/images/publications/f8707fbc7e5f4ffe93c850304ec08100.png",
     "featured": false
   },
   {
@@ -1507,6 +1568,7 @@
     "year": 2021,
     "type": "article",
     "note": "Invited contribution to the Special Issue on the topic of \"Future Directions of Reticular Chemistry\"",
+    "image": "/images/publications/b88e74a1336e42b08eec342c8c91e2e2.png",
     "featured": false
   },
   {
@@ -1517,6 +1579,7 @@
     "year": 2020,
     "type": "article",
     "url": "https://www.sciencedirect.com/science/article/pii/S0010854519307180",
+    "image": "/images/publications/b4d32e5091db4405864b9596cf3874da.jpg",
     "featured": false
   },
   {
@@ -1526,6 +1589,7 @@
     "citation": "Angew. Chem. Int. Ed. 2020, 59, 14891–14895.",
     "year": 2020,
     "type": "article",
+    "image": "/images/publications/25826be8acb1408e9bb9ec8c83d81a35.png",
     "featured": false
   },
   {
@@ -1535,6 +1599,7 @@
     "citation": "Org. Biomol. Chem. 2020, 18, 3374–3381",
     "year": 2020,
     "type": "article",
+    "image": "/images/publications/1da45a6beacc42aa8c666a811797e7d1.jpg",
     "featured": false
   },
   {
@@ -1545,6 +1610,7 @@
     "year": 2020,
     "type": "article",
     "url": "https://www.sciencedirect.com/science/article/pii/S002228601931587X?via%3Dihub",
+    "image": "/images/publications/fdddaae093af495eab8d9b0fc402ac88.jpg",
     "featured": false
   },
   {
@@ -1554,6 +1620,7 @@
     "citation": "ACS Appl. Mater. Interfaces 2019, 11, 27512-27520.",
     "year": 2019,
     "type": "article",
+    "image": "/images/publications/f3a58239475d45f99286274a9ebaa7d5.png",
     "featured": false
   },
   {
@@ -1563,6 +1630,7 @@
     "citation": "Chem. Commun., 2019,55, 8832-8835.",
     "year": 2019,
     "type": "article",
+    "image": "/images/publications/5de445d4e1a24b499bc42ec29fb4d809.png",
     "featured": false
   },
   {
@@ -1572,6 +1640,7 @@
     "citation": "Chem, Sci, 2019, 10, 6157-6161.",
     "year": 2019,
     "type": "article",
+    "image": "/images/publications/9d7768e39e514e128c37f66a0d258343.png",
     "featured": false
   },
   {
@@ -1581,6 +1650,7 @@
     "citation": "J. Org. Chem. 2019, 84, 6737-6751.",
     "year": 2019,
     "type": "article",
+    "image": "/images/publications/dd3a1c9a052b4b77bef55d1888d7ccc6.png",
     "featured": false
   },
   {
@@ -1590,6 +1660,7 @@
     "citation": "Sci. Adv. 2019, 5, 5, eaav4119.",
     "year": 2019,
     "type": "article",
+    "image": "/images/publications/77d1cbd58d584492b9763cd120bfa00e.png",
     "coverage": [
       {
         "outlet": "mk.co.kr",
@@ -1621,6 +1692,7 @@
     "citation": "ACS Appl. Mater. Interfaces 2019, 11, 12639-12646.",
     "year": 2019,
     "type": "article",
+    "image": "/images/publications/275dedce70e24f6db792db0602b05690.png",
     "featured": false
   },
   {
@@ -1630,6 +1702,7 @@
     "citation": "Asian J. Org. Chem. 2018, 7, 2302-2308.",
     "year": 2018,
     "type": "article",
+    "image": "/images/publications/7eabafdafc534ebd8ed7179b1966430f.jpg",
     "featured": false
   },
   {
@@ -1639,6 +1712,7 @@
     "citation": "an invited book chapter in Elaboration and Applications of Metal-Organic Frameworks, World Scientific Publishers/Imperial College Press, 2018.",
     "year": 2018,
     "type": "book-chapter",
+    "image": "/images/publications/2d808dfbf017485baedbd3ef1e402213.png",
     "featured": false
   },
   {
@@ -1648,6 +1722,7 @@
     "citation": "ACS Appl. Mater. Interfaces 2018, 10, 10096.",
     "year": 2018,
     "type": "article",
+    "image": "/images/publications/bf1d91c700e9420388051cf68718e793.jpg",
     "featured": false
   },
   {
@@ -1657,6 +1732,7 @@
     "citation": "ACS Appl. Mater. Interfaces 2018, 10, 8685.",
     "year": 2018,
     "type": "article",
+    "image": "/images/publications/e1b3fc080f7a4d0396862748f70cf92e.jpg",
     "featured": false
   },
   {
@@ -1666,6 +1742,7 @@
     "citation": "Chem. Sci. 2017, 8, 7765.",
     "year": 2017,
     "type": "article",
+    "image": "/images/publications/de99dd44fe8b49058c5b0fa8ad8d3ec9.jpg",
     "featured": false
   },
   {
@@ -1676,6 +1753,7 @@
     "year": 2017,
     "type": "review",
     "url": "http://ebook.kcsnet.or.kr/ecatalog5.php?Dir=118&catimage=",
+    "image": "/images/publications/75db00e367d444839322d708eb931823.jpg",
     "featured": false
   },
   {
@@ -1685,6 +1763,7 @@
     "citation": "J. Am. Chem. Soc. 2017, 139, (35) 12121.",
     "year": 2017,
     "type": "article",
+    "image": "/images/publications/45dd6dea9fe84eee821c1f50fbbf3f02.jpg",
     "featured": false
   },
   {
@@ -1694,6 +1773,7 @@
     "citation": "Angew. Chem. Int. Ed. 2017, 56, 5007-5011.",
     "year": 2017,
     "type": "article",
+    "image": "/images/publications/3a168c271bec4b11aac61221b43d30bf.jpg",
     "featured": false
   },
   {
@@ -1703,6 +1783,7 @@
     "citation": "Nat. Commun. 2017. 8, 14070.",
     "year": 2017,
     "type": "article",
+    "image": "/images/publications/34b6caa20b7149598f3dac00888fedc8.png",
     "coverage": [
       {
         "outlet": "hankookilbo.com",
@@ -1734,6 +1815,7 @@
     "citation": "Cryst EngComm. 2012, 14, 6129.",
     "year": 2012,
     "type": "article",
+    "image": "/images/publications/e907e4282ec341d6969caaf12668835e.jpg",
     "featured": false
   },
   {
@@ -1743,6 +1825,7 @@
     "citation": "Cryst EngComm. 2012. 14, 3839 (Invited).",
     "year": 2012,
     "type": "article",
+    "image": "/images/publications/5283d940fd884ba0bac89c1fa9116586.gif",
     "featured": false
   },
   {
@@ -1752,6 +1835,7 @@
     "citation": "Dalton Trans., 2012,41, 3889 (Invited).",
     "year": 2012,
     "type": "article",
+    "image": "/images/publications/8fc2aa5756514dde961bae427db91926.gif",
     "featured": false
   },
   {
@@ -1761,6 +1845,7 @@
     "citation": "J. Am. Chem. Soc., 2011, 133 (38), 14848",
     "year": 2011,
     "type": "article",
+    "image": "/images/publications/bf40b633dfdf4c81b4b7261ace66410c.gif",
     "featured": false
   },
   {
@@ -1770,6 +1855,7 @@
     "citation": "J. Am. Chem. Soc. 2011, 133, 9984.",
     "year": 2011,
     "type": "article",
+    "image": "/images/publications/0cad93da4a57424d874f6506c5e4542a.gif",
     "featured": false
   },
   {
@@ -1779,6 +1865,7 @@
     "citation": "Inorg. Chem, 2010, 49, 10217.",
     "year": 2010,
     "type": "article",
+    "image": "/images/publications/4221fa119ef64abca36b7cca298469c2.gif",
     "featured": false
   },
   {
@@ -1788,6 +1875,7 @@
     "citation": "Phys. Chem. C. 2010, 114, 9408.",
     "year": 2010,
     "type": "article",
+    "image": "/images/publications/a0cf59ef53f04f12b59776079f5c3dee.gif",
     "featured": false
   },
   {
@@ -1797,6 +1885,7 @@
     "citation": "Cryst. Growth Des. 2010, 10, 171.",
     "year": 2010,
     "type": "article",
+    "image": "/images/publications/59ebd238abc94a8fbc56f165bd305eb5.gif",
     "featured": false
   },
   {
@@ -1806,6 +1895,7 @@
     "citation": "Inorg. Chem. 2009, 48, 9060.",
     "year": 2009,
     "type": "article",
+    "image": "/images/publications/315a64697a4443de9176cf6b3c4d3114.gif",
     "featured": false
   },
   {
@@ -1815,6 +1905,7 @@
     "citation": "Cryst. Growth Des. 2009, 9, 3327.",
     "year": 2009,
     "type": "article",
+    "image": "/images/publications/734f4f0dbf2041bab41e34e13ac650fe.gif",
     "featured": false
   },
   {
@@ -1824,6 +1915,7 @@
     "citation": "Cryst. Growth Des. 2009, 9, 1960.",
     "year": 2009,
     "type": "article",
+    "image": "/images/publications/63c56699b5a34920ba29a1c798665e37.gif",
     "featured": false
   },
   {
@@ -1833,6 +1925,7 @@
     "citation": "Inorg. Chem. 2009, 48, 426.",
     "year": 2009,
     "type": "article",
+    "image": "/images/publications/756e9e13ff5b448eab020825699824f4.gif",
     "featured": false
   },
   {
@@ -1842,6 +1935,7 @@
     "citation": "CrystEngComm, 2009, 11, 553.",
     "year": 2009,
     "type": "article",
+    "image": "/images/publications/880143b6f6a94addab4ab6edfb06a08b.gif",
     "featured": false
   },
   {
@@ -1851,6 +1945,7 @@
     "citation": "J. Chem. Crystallogr. 2009, 39, 229.",
     "year": 2009,
     "type": "article",
+    "image": "/images/publications/48d0efc67c404ff5b880720064cf2a30.gif",
     "featured": false
   },
   {
@@ -1860,6 +1955,7 @@
     "citation": "CrystEngComm.2008, 10, 824.",
     "year": 2008,
     "type": "article",
+    "image": "/images/publications/3122f361ebed4b22917df67ed72dc379.gif",
     "featured": false
   },
   {

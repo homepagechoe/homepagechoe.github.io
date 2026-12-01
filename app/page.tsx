@@ -13,43 +13,50 @@ export default function Home() {
           <div className="hero-text">
             <p className="eyebrow">{site.affiliation}</p>
             <h1>{site.tagline}</h1>
-            <p className="lead">{home.intro}</p>
+            <p className="hero-sub">{home.ledBy}</p>
             <div className="hero-actions">
-              <Link className="btn btn-primary" href="/research/">
+              <Link className="btn btn-light" href="/research/">
                 Our research
               </Link>
-              <Link className="btn btn-ghost" href="/publications/">
+              <Link className="btn btn-outline-light" href="/publications/">
                 Publications
               </Link>
             </div>
           </div>
           <figure className="hero-figure">
             {home.heroImage ? <img src={home.heroImage} alt="" /> : <Lattice />}
-            <figcaption>Placeholder — a VESTA render of a group structure will go here.</figcaption>
           </figure>
         </div>
       </section>
 
-      {home.highlight && (
-        <section className="highlight">
-          <div className="container">
-            <a href={home.highlight.url} className="highlight-link">
-              <span className="highlight-tag">Highlight</span>
-              {home.highlight.title}
-              <span aria-hidden="true"> →</span>
-            </a>
+      <section className="section welcome">
+        <div className="container welcome-grid">
+          <div>
+            <p className="eyebrow">{home.welcomeHeading}</p>
+            {home.intro.map((p, i) => (
+              <p key={i} className={i === 0 ? 'lead' : undefined}>
+                {p}
+              </p>
+            ))}
           </div>
-        </section>
-      )}
+          {home.highlight && (
+            <a href={home.highlight.url} className="highlight-card">
+              {home.highlight.image && <img src={home.highlight.image} alt={home.highlight.title} />}
+              <span className="highlight-tag">Highlight</span>
+              <span className="highlight-title">{home.highlight.title}</span>
+            </a>
+          )}
+        </div>
+      </section>
 
-      <section className="section">
+      <section className="section section-alt">
         <div className="container">
           <div className="section-head">
             <h2 className="section-title">Research</h2>
             <Link href="/research/">All research →</Link>
           </div>
           <div className="card-grid">
-            {research.map((r) => (
+            {research.themes.map((r) => (
               <Link key={r.id} href={`/research/#${r.id}`} className="card card-link">
                 <div className="card-art" aria-hidden="true" />
                 <h3>{r.title}</h3>
@@ -60,7 +67,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section section-alt">
+      <section className="section">
         <div className="container">
           <div className="section-head">
             <h2 className="section-title">Selected publications</h2>
@@ -70,6 +77,7 @@ export default function Home() {
             {featured.length > 0
               ? featured.map((p) => (
                   <article key={p.doi ?? p.title} className="card">
+                    {p.image && <img className="card-img" src={p.image} alt="" loading="lazy" />}
                     <p className="meta">{p.citation}</p>
                     <h3>{p.doi ? <a href={`https://doi.org/${p.doi}`}>{p.title}</a> : p.title}</h3>
                     <p className="authors">{p.authors}</p>
@@ -88,32 +96,28 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section-alt">
         <div className="container two-col">
           <div>
             <div className="section-head">
               <h2 className="section-title">Latest</h2>
               <Link href="/news/">All news →</Link>
             </div>
-            {latest.length > 0 ? (
-              <ul className="timeline">
-                {latest.map((n, i) => (
-                  <li key={i}>
-                    <span className="meta">
-                      {formatNewsDate(n)}, {n.date.slice(0, 4)}
-                    </span>
-                    {n.url ? <a href={n.url}>{n.text}</a> : n.text}
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <p className="muted">News and awards will appear here once migrated.</p>
-            )}
+            <ul className="timeline">
+              {latest.map((n, i) => (
+                <li key={i}>
+                  <span className="meta">
+                    {formatNewsDate(n)}, {n.date.slice(0, 4)}
+                  </span>
+                  {n.url ? <a href={n.url}>{n.text}</a> : n.text}
+                </li>
+              ))}
+            </ul>
           </div>
           <div className="join-card">
-            <h2 className="section-title">Join us</h2>
-            <p>{site.contact.joinUs}</p>
-            <Link className="btn btn-primary" href="/contact/">
+            <h2>{site.contact.joinUsTitle}</h2>
+            <p>{site.contact.joinUs[0]}</p>
+            <Link className="btn btn-light" href="/contact/">
               Contact
             </Link>
           </div>

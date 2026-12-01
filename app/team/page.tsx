@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { professor, currentGroups, alumniGroups, membersIn } from '@/lib/content';
+import { professor, currentGroups, alumniGroups, membersIn, groupPhotos } from '@/lib/content';
 import PageHeader from '../components/PageHeader';
 
 export const metadata: Metadata = { title: 'Team' };
@@ -12,10 +12,21 @@ export default function TeamPage() {
   return (
     <>
       <PageHeader title="Team" />
+      {groupPhotos.length > 0 && (
+        <section className="photo-strip" aria-label="Group photos">
+          {groupPhotos.map((g) => (
+            <img key={g.image} src={g.image} alt="Choe Group members" loading="lazy" />
+          ))}
+        </section>
+      )}
       <section className="section">
         <div className="container card-grid two">
           <Link href="/team/professor/" className="card card-link">
-            <div className="avatar lg" aria-hidden="true" />
+            {professor.photo ? (
+              <img className="avatar lg" src={professor.photo} alt={professor.name} />
+            ) : (
+              <div className="avatar lg" aria-hidden="true" />
+            )}
             <p className="meta">{professor.title}</p>
             <h3>{professor.name}</h3>
             <p>{professor.affiliations[0]}</p>

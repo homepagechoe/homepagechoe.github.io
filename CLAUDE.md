@@ -42,7 +42,21 @@ Content is kept out of the components, in `data/`. Types for every file are in `
   within a month, items show in file order. Awards are announced here as news too, but their record lives in `awards.json`.
 - `gallery.json` — `{image, caption, date?}`
 
-Edit content in these files, not in `app/`. Images go in `public/images/<category>/`.
+Also:
+- `team/group-photos.json` — group photo strip on Team/Members; `publication-covers.json` — cover art row on Publications.
+- `home.json` — `intro` is a list of paragraphs; `site.json` → `contact.joinUs` likewise.
+- A current member with `interests` gets a personal page at `/team/members/<name-slug>/`.
+
+Edit content in these files, not in `app/`. Images go in `public/images/<category>/` and are referenced as `/images/...`.
+
+### Images from the old Wix site
+`scripts/wix-assets.tsv` lists every image copied from the Wix site (url, fallback url, target path).
+`.github/workflows/import-wix-assets.yml` downloads any listed file that is missing, commits it and redeploys.
+It runs when that file changes. To add a new image normally, just commit it under `public/images/`.
+
+## Colors
+The palette comes from the group's Nature Materials cover (Dec 2026): tokens are at the top of `app/globals.css`
+(`--night`, `--accent`, `--steel`, `--ice`, …). Text tokens meet WCAG AA contrast; keep it that way when adjusting.
 
 ### Publication schema
 ```json

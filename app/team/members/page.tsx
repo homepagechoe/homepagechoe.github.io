@@ -1,16 +1,18 @@
 import type { Metadata } from 'next';
-import { currentGroups, alumniGroups, membersIn, formatMonth, type Member } from '@/lib/content';
+import Link from 'next/link';
+import { currentGroups, alumniGroups, membersIn, formatMonth, groupPhotos, slugify, type Member } from '@/lib/content';
 import PageHeader from '../../components/PageHeader';
 import LinkList from '../../components/LinkList';
 
 export const metadata: Metadata = { title: 'Members' };
 
 function CurrentCard({ m }: { m: Member }) {
+  const profile = m.interests ? `/team/members/${slugify(m.name)}/` : null;
   return (
     <article className="person">
-      {m.photo ? <img className="avatar" src={m.photo} alt={m.name} /> : <div className="avatar" aria-hidden="true" />}
+      {m.photo ? <img className="avatar photo" src={m.photo} alt={m.name} loading="lazy" /> : <div className="avatar" aria-hidden="true" />}
       <div>
-        <h3>{m.name}</h3>
+        <h3>{profile ? <Link href={profile}>{m.name}</Link> : m.name}</h3>
         {(m.start || m.program) && (
           <p className="meta">
             {m.start ? formatMonth(m.start) : ''}
@@ -65,6 +67,13 @@ export default function MembersPage() {
   return (
     <>
       <PageHeader title="Members" />
+      {groupPhotos.length > 0 && (
+        <section className="photo-strip" aria-label="Group photos">
+          {groupPhotos.map((g) => (
+            <img key={g.image} src={g.image} alt="Choe Group members" loading="lazy" />
+          ))}
+        </section>
+      )}
       <section className="section">
         <div className="container stack">
           {currentGroups.map((g) => {

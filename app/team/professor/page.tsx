@@ -13,7 +13,7 @@ export default function ProfessorPage() {
         <div className="container profile">
           <aside className="profile-side">
             {professor.photo ? (
-              <img className="avatar xl" src={professor.photo} alt={professor.name} />
+              <img className="portrait" src={professor.photo} alt={professor.name} />
             ) : (
               <div className="avatar xl" aria-hidden="true" />
             )}

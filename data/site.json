@@ -4,17 +4,26 @@
   "affiliation": "Department of Chemistry, UNIST",
   "pi": "Prof. Wonyoung Choe",
   "contact": {
-    "email": "choe@unist.ac.kr",
-    "phone": "+82-52-217-2546",
+    "heading": "Professor Wonyoung Choe",
     "address": [
-      "Natural Science Bldg. (108), Office 701-7",
-      "Ulsan National Institute of Science and Technology (UNIST)",
-      "50 UNIST-gil, Ulsan 44919, Republic of Korea"
+      "Department of Chemistry",
+      "Ulsan National Institute of Science and Technology",
+      "Natural Science Bldg (Bldg 108), Office 701-7",
+      "50, UNIST-gil, Ulsan 44919, Republic of Korea"
     ],
-    "joinUs": "We welcome students and researchers interested in chemistry, materials discovery and AI-driven experimentation. Please contact Prof. Wonyoung Choe by email."
+    "phone": "+82-52-217-2546",
+    "email": "choe@unist.ac.kr",
+    "joinUsTitle": "Join us!",
+    "joinUs": [
+      "If you are passionate about chemistry, materials discovery, and the idea of embedding algorithms directly into the experimental process, our group may be the right place for you. We seek motivated students and researchers who want to go beyond trial-and-error and help build adaptive, reproducible closed-loop workflows that accelerate how new materials are designed, validated, and refined from fundamental principles to real-world function.",
+      "We welcome talented and driven researchers who are excited to work at the interface of chemistry, AI, and autonomous discovery.",
+      "For inquiries, please contact Prof. Wonyoung Choe at choe@unist.ac.kr."
+    ]
   },
   "links": {
     "x": "https://x.com/ChoeGroup",
     "polyview": "https://homepagechoe.wixsite.com/polyview"
-  }
+  },
+  "logo": "/images/home/logo.png",
+  "xHandle": "@Choe Group"
 }

@@ -5,32 +5,34 @@ import PageHeader from '../components/PageHeader';
 export const metadata: Metadata = { title: 'Contact' };
 
 export default function ContactPage() {
+  const c = site.contact;
   return (
     <>
       <PageHeader title="Contact" />
       <section className="section">
         <div className="container contact-grid">
           <div>
-            <h2>{site.pi}</h2>
-            <p className="muted">{site.affiliation}</p>
+            <h2>{c.heading}</h2>
             <address>
-              {site.contact.address.map((line) => (
+              {c.address.map((line) => (
                 <span key={line}>{line}</span>
               ))}
             </address>
             <dl className="facts">
-              <dt>Phone</dt>
-              <dd>{site.contact.phone}</dd>
+              <dt>Tel</dt>
+              <dd>{c.phone}</dd>
               <dt>Email</dt>
               <dd>
-                <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>
+                <a href={`mailto:${c.email}`}>{c.email}</a>
               </dd>
             </dl>
           </div>
           <div className="join-card">
-            <h2>Join us</h2>
-            <p>{site.contact.joinUs}</p>
-            <a className="btn btn-primary" href={`mailto:${site.contact.email}`}>
+            <h2>{c.joinUsTitle}</h2>
+            {c.joinUs.map((p, i) => (
+              <p key={i}>{p}</p>
+            ))}
+            <a className="btn btn-light" href={`mailto:${c.email}`}>
               Email Prof. Choe
             </a>
           </div>

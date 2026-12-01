@@ -10,6 +10,8 @@ import publicationsJson from '@/data/publications.json';
 import awardsJson from '@/data/awards.json';
 import newsJson from '@/data/news.json';
 import galleryJson from '@/data/gallery.json';
+import groupPhotosJson from '@/data/team/group-photos.json';
+import coversJson from '@/data/publication-covers.json';
 
 export type Links = {
   scholar?: string;
@@ -28,6 +30,39 @@ export type ResearchTheme = {
   summary: string;
   image: string | null;
 };
+
+export type Research = {
+  overviewImage: string | null; // the research figure from the Wix Research page
+  themes: ResearchTheme[];
+};
+
+export type Home = {
+  welcomeHeading: string;
+  intro: string[]; // paragraphs
+  ledBy: string;
+  heroImage: string | null;
+  highlight: { title: string; url: string; image: string | null } | null;
+};
+
+export type Site = {
+  name: string;
+  tagline: string;
+  affiliation: string;
+  pi: string;
+  logo?: string;
+  xHandle?: string;
+  contact: {
+    heading: string;
+    address: string[];
+    phone: string;
+    email: string;
+    joinUsTitle: string;
+    joinUs: string[];
+  };
+  links: { x: string; polyview: string };
+};
+
+export type ImageLink = { image: string; url?: string };
 
 export type Professor = {
   name: string;
@@ -68,6 +103,8 @@ export type Member = {
   note?: string;
   awards?: string[];
   links?: Links;
+  interests?: string[]; // shown on a personal page, if any
+  profilePhoto?: string;
 };
 
 export type PublicationType = 'article' | 'review' | 'book-chapter' | 'preprint' | 'submitted';
@@ -82,7 +119,8 @@ export type Publication = {
   note?: string; // e.g. "Inside Front Cover Art", "Selected as Hot Paper"
   noteUrl?: string;
   url?: string; // only when there is no DOI
-  image?: string;
+  image?: string; // graphical abstract / cover thumbnail
+  badges?: ImageLink[]; // extra images, e.g. a collection badge
   featured?: boolean;
   coverage?: Coverage[];
 };
@@ -92,7 +130,7 @@ export type Award = {
   title: string;
   organization: string;
   recipients: string[];
-  image?: string;
+  images?: string[];
   coverage?: Coverage[];
 };
 
@@ -102,18 +140,20 @@ export type NewsItem = {
   type: 'event' | 'member' | 'paper';
   text: string;
   url?: string;
+  linkText?: string; // headline of the linked article
+  detail?: string[]; // extra paragraphs, e.g. award certificate wording
   image?: string;
 };
 
 export type GalleryItem = {
-  image: string;
+  image: string; // full size
+  thumb: string; // square thumbnail
   caption: string;
-  date?: string;
 };
 
-export const site = siteJson;
-export const home = homeJson;
-export const research = researchJson as ResearchTheme[];
+export const site = siteJson as Site;
+export const home = homeJson as Home;
+export const research = researchJson as Research;
 export const professor = professorJson as Professor;
 export const members = membersJson as Member[];
 export const publications = (publicationsJson as Publication[]).slice().sort((a, b) => b.year - a.year);
@@ -121,6 +161,23 @@ export const awards = (awardsJson as Award[]).slice().sort((a, b) => b.date.loca
 // Newest month first; items within a month keep the order of the file.
 export const news = (newsJson as NewsItem[]).slice().sort((a, b) => b.date.localeCompare(a.date));
 export const gallery = galleryJson as GalleryItem[];
+export const groupPhotos = groupPhotosJson as ImageLink[];
+export const publicationCovers = coversJson as ImageLink[];
+
+// Gallery photos grouped into albums: consecutive photos with the same caption.
+export function galleryAlbums(): { caption: string; items: GalleryItem[] }[] {
+  const albums: { caption: string; items: GalleryItem[] }[] = [];
+  for (const g of gallery) {
+    const last = albums[albums.length - 1];
+    if (last && last.caption === g.caption) last.items.push(g);
+    else albums.push({ caption: g.caption, items: [g] });
+  }
+  return albums;
+}
+
+export function slugify(name: string): string {
+  return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
 
 export const currentGroups: { id: MemberGroup; label: string }[] = [
   { id: 'postdoc', label: 'Postdoctoral researchers' },

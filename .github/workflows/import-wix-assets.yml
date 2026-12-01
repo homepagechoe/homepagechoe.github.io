@@ -1,0 +1,56 @@
+name: Import Wix assets
+
+# One-off import of the images from the old Wix site.
+# Runs when scripts/wix-assets.tsv changes: downloads every listed file that is
+# not in the repository yet, commits them, then starts a fresh deploy.
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/wix-assets.tsv']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: import-wix-assets
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download listed files
+        run: |
+          grep -v '^#' scripts/wix-assets.tsv | while IFS=$'\t' read -r url fallback path; do
+            [ -s "$path" ] || printf '%s %s %s\n' "$url" "$fallback" "$path"
+          done > todo.txt
+          echo "Files to download: $(wc -l < todo.txt)"
+          fetch() {
+            mkdir -p "$(dirname "$3")"
+            curl -fsSL --retry 3 --max-time 180 "$1" -o "$3" \
+              || curl -fsSL --retry 3 --max-time 180 "$2" -o "$3" \
+              || { rm -f "$3"; echo "FAILED $3"; }
+          }
+          export -f fetch
+          xargs -P 8 -n 3 bash -c 'fetch "$@"' _ < todo.txt | tee failed.txt
+          echo "Failed: $(grep -c FAILED failed.txt || true)"
+          rm -f todo.txt failed.txt
+          du -sh public/images
+
+      - name: Commit downloaded files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/images
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Import images from the Wix site"
+          git push
+
+      - name: Redeploy the site with the new images
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref main

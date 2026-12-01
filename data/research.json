@@ -1,0 +1,20 @@
+[
+  {
+    "id": "reticular-materials",
+    "title": "Reticular materials",
+    "summary": "Designing porous frameworks — MOFs, COFs, ZIFs and metal–organic polyhedra — from the topology up.",
+    "image": null
+  },
+  {
+    "id": "algorithm-guided-discovery",
+    "title": "Algorithm-guided discovery",
+    "summary": "Screening vast spaces of virtual structures to find the few worth making in the lab.",
+    "image": null
+  },
+  {
+    "id": "closed-loop-experimentation",
+    "title": "Closed-loop experimentation",
+    "summary": "Feeding experimental results straight back into the models that choose the next experiment.",
+    "image": null
+  }
+]

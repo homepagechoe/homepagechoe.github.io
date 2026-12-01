@@ -1,0 +1,21 @@
+{
+  "name": "Choe Group",
+  "tagline": "Physical AI for Transformative Materials Discovery",
+  "affiliation": "Department of Chemistry, UNIST",
+  "pi": "Prof. Wonyoung Choe",
+  "intro": "We discover functional materials by pairing algorithms with the lab bench. Our work centers on reticular materials such as metal–organic frameworks, covalent organic frameworks and zeolitic imidazolate frameworks, and on closed-loop workflows in which experimental data feeds directly back into design decisions.",
+  "contact": {
+    "email": "choe@unist.ac.kr",
+    "phone": "+82-52-217-2546",
+    "address": [
+      "Natural Science Bldg. (108), Office 701-7",
+      "Ulsan National Institute of Science and Technology (UNIST)",
+      "50 UNIST-gil, Ulsan 44919, Republic of Korea"
+    ]
+  },
+  "links": {
+    "x": "https://x.com/ChoeGroup",
+    "scholar": "https://scholar.google.com/citations?user=7XWSAaMAAAAJ",
+    "orcid": "https://orcid.org/0000-0003-0957-1187"
+  }
+}

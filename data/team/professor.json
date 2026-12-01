@@ -1,0 +1,41 @@
+{
+  "name": "Wonyoung Choe",
+  "title": "Professor",
+  "photo": null,
+  "affiliations": [
+    "Department of Chemistry",
+    "Graduate School of Artificial Intelligence",
+    "Graduate School of Carbon Neutrality",
+    "Department of Mechanical Engineering"
+  ],
+  "office": "Bldg. 108, Rm. 701-7",
+  "lab": "Bldg. 108, Rm. 704",
+  "email": "choe@unist.ac.kr",
+  "links": {
+    "scholar": "https://scholar.google.com/citations?user=7XWSAaMAAAAJ",
+    "orcid": "https://orcid.org/0000-0003-0957-1187",
+    "x": "https://x.com/chem571",
+    "bluesky": "https://bsky.app/profile/chem571.bsky.social"
+  },
+  "appointments": [
+    { "position": "Professor", "institution": "Ulsan National Institute of Science and Technology" },
+    { "position": "Associate Professor", "institution": "Ulsan National Institute of Science and Technology" },
+    { "position": "Assistant Professor", "institution": "University of Nebraska-Lincoln" },
+    { "position": "Post-Doc", "institution": "Lawrence Livermore National Laboratory" },
+    { "position": "Post-Doc", "institution": "Iowa State University and Ames Laboratory" }
+  ],
+  "education": [
+    { "degree": "B.S., M.S.", "field": "Chemistry", "institution": "Seoul National University" },
+    { "degree": "Ph.D.", "field": "Inorganic Chemistry", "institution": "University of Michigan" }
+  ],
+  "awards": [
+    { "date": "2025-10", "title": "김시중 학술상", "organization": "Korean Chemical Society" },
+    { "date": "2024-11", "title": "한국결정학회 학술상", "organization": "Korea Crystallography Symposium" },
+    { "date": "2022-05", "title": "2021년 우수교원포상", "organization": "Ulsan National Institute of Science and Technology" },
+    { "date": "2021-11", "title": "환경부장관 표창장", "organization": "Ministry of Environment" },
+    { "date": "2021-11", "title": "환경기술개발 최우수성과", "organization": "Ministry of Environment" },
+    { "date": "2021-01", "title": "2021 건강한 연구실", "organization": "Ministry of Science and ICT, National Research Foundation of Korea" },
+    { "date": "2020-07", "title": "KCS 무기분과 우수연구상", "organization": "Korean Chemical Society Inorganic Chemistry Division" },
+    { "date": "2019-03", "title": "Undergraduate Research Program Award", "organization": "The Korea Foundation for the Advancement of Science and Creativity" }
+  ]
+}

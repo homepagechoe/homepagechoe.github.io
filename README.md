@@ -5,15 +5,19 @@
 ## 내용 수정하기
 글과 목록은 코드가 아니라 `data/` 폴더의 파일에 들어 있습니다.
 
-| 바꾸고 싶은 것 | 파일 |
-|---|---|
-| 연구실 소개, 연락처, 링크 | `data/site.json` |
-| 연구 분야 | `data/research.json` |
-| 논문 목록 | `data/publications.json` |
-| 구성원 | `data/members.json` |
-| 소식·수상 | `data/news.json` |
+| 메뉴 | 바꾸고 싶은 것 | 파일 |
+|---|---|---|
+| (공통) | 연구실 이름, 태그라인, 연락처, Join us 문구, 하단 링크 | `data/site.json` |
+| Home | 소개문, 첫 화면 이미지, 하이라이트 배너 | `data/home.json` |
+| Research | 연구 분야 | `data/research.json` |
+| Team › Wonyoung Choe | 소속, 경력, 학력, 수상 | `data/team/professor.json` |
+| Team › Members | 현 구성원, 졸업생 | `data/team/members.json` |
+| Publications | 논문 목록 | `data/publications.json` |
+| Awards & Honors | 수상 | `data/awards.json` |
+| News | 소식 (수상은 자동으로 함께 표시) | `data/news.json` |
+| Gallery | 사진 | `data/gallery.json` |
 
-이미지는 `public/images/`에 넣습니다.
+이미지는 `public/images/` 아래 메뉴별 폴더(`home`, `research`, `team`, `publications`, `awards`, `gallery`)에 넣습니다.
 
 GitHub 웹에서 파일을 열어 연필 아이콘으로 수정하고 커밋하면, 몇 분 뒤 사이트에 자동으로 반영됩니다. 반영 상태는 저장소의 **Actions** 탭에서 볼 수 있습니다.
 

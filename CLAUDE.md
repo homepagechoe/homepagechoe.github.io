@@ -9,15 +9,37 @@ Published at https://homepagechoe.github.io/ by GitHub Pages.
 - No web fonts loaded from Google at build time; use the system font stack in `app/globals.css` unless fonts are self-hosted in `public/fonts`.
 - `trailingSlash: true` — internal links end with `/` (e.g. `/publications/`).
 
-## Where content lives
-Content is kept out of the components, in `data/`:
-- `data/site.json` — name, tagline, intro, contact, links
-- `data/research.json` — research themes shown on the home page
-- `data/publications.json` — publication list (see schema below)
-- `data/members.json` — people
-- `data/news.json` — news and awards (one list; awards are news items with `"type": "award"`)
+## Site map (mirrors the original Wix menu)
+| Route | Page | Data |
+|---|---|---|
+| `/` | Home | `data/home.json`, plus research, featured publications, latest news/awards |
+| `/research/` | Research | `data/research.json` |
+| `/team/` | Team overview | professor + member counts |
+| `/team/professor/` | Wonyoung Choe | `data/team/professor.json` |
+| `/team/members/` | Members (current + alumni) | `data/team/members.json` |
+| `/publications/` | Publications by year | `data/publications.json` |
+| `/awards/` | Awards & Honors | `data/awards.json` |
+| `/news/` | News (news + awards merged) | `data/news.json`, `data/awards.json` |
+| `/gallery/` | Gallery | `data/gallery.json` |
+| `/contact/` | Contact, Join us | `data/site.json` |
 
-Edit content in these files, not in `app/`. Images go in `public/images/`.
+The Wix "More" menu is gone: Polyview and X are footer links; the Twitter Feed page was dropped.
+
+## Where content lives
+Content is kept out of the components, in `data/`. Types for every file are in `lib/content.ts`; pages import from there.
+- `site.json` — name, tagline, affiliation, contact, join-us text, footer links
+- `home.json` — intro text, hero image, highlight banner
+- `research.json` — research themes
+- `team/professor.json` — affiliations, office, links, appointments, education, awards
+- `team/members.json` — one flat list; each person has a `group`:
+  `postdoc`, `graduate`, `undergraduate` (current) / `phd`, `ms`, `former-postdoc`, `former-researcher`, `hs-intern` (alumni).
+  A person who held two roles (e.g. Ph.D. then postdoc) has one entry per role.
+- `publications.json` — see schema below
+- `awards.json` — `{date, title, organization, recipients[], image?, coverage[]}`
+- `news.json` — `{date, type, text, url?, image?}`. Do not copy awards here; the News page merges `awards.json` in.
+- `gallery.json` — `{image, caption, date?}`
+
+Edit content in these files, not in `app/`. Images go in `public/images/<category>/`.
 
 ### Publication schema
 ```json

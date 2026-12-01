@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { site } from '@/lib/content';
 import SiteHeader from './components/SiteHeader';
 import SiteFooter from './components/SiteFooter';
+import RouteFade from './components/RouteFade';
 // Self-hosted fonts (bundled at build time, no external font server):
 // Montserrat for headings, Source Sans 3 for body text, Pretendard for Korean.
 import '@fontsource-variable/montserrat';
@@ -25,6 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader name={site.name} />
         <main id="top">{children}</main>
         <SiteFooter />
+        <RouteFade />
       </body>
     </html>
   );

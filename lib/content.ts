@@ -36,12 +36,19 @@ export type Research = {
   themes: ResearchTheme[];
 };
 
+export type Highlight = {
+  tag: string; // small label above the title, e.g. "Cover"
+  title: string;
+  caption: string | null;
+  image: string | null;
+  url: string | null;
+};
+
 export type Home = {
   welcomeHeading: string;
   intro: string[]; // paragraphs
   ledBy: string;
-  heroImage: string | null;
-  highlight: { title: string; url: string; image: string | null } | null;
+  highlights: Highlight[]; // cards next to the welcome text, e.g. a journal cover
 };
 
 export type Site = {
@@ -53,6 +60,7 @@ export type Site = {
   xHandle?: string;
   contact: {
     heading: string;
+    photo?: string; // shown as a circle next to the heading
     address: string[];
     phone: string;
     email: string;
@@ -63,6 +71,9 @@ export type Site = {
 };
 
 export type ImageLink = { image: string; url?: string };
+
+// First page of a featured paper, shown in the 3 × 2 grid on Publications.
+export type PublicationCover = { image: string; doi?: string; url?: string };
 
 export type Professor = {
   name: string;
@@ -162,7 +173,11 @@ export const awards = (awardsJson as Award[]).slice().sort((a, b) => b.date.loca
 export const news = (newsJson as NewsItem[]).slice().sort((a, b) => b.date.localeCompare(a.date));
 export const gallery = galleryJson as GalleryItem[];
 export const groupPhotos = groupPhotosJson as ImageLink[];
-export const publicationCovers = coversJson as ImageLink[];
+export const publicationCovers = coversJson as PublicationCover[];
+
+export function publicationByDoi(doi: string | undefined): Publication | undefined {
+  return doi ? publications.find((p) => p.doi === doi) : undefined;
+}
 
 // Gallery photos grouped into albums: consecutive photos with the same caption.
 export function galleryAlbums(): { caption: string; items: GalleryItem[] }[] {

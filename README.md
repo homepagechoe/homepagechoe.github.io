@@ -8,7 +8,7 @@
 | 메뉴 | 바꾸고 싶은 것 | 파일 |
 |---|---|---|
 | (공통) | 연구실 이름, 태그라인, 연락처, Join us 문구, 하단 링크 | `data/site.json` |
-| Home | 소개문, 첫 화면 이미지, 하이라이트 배너 | `data/home.json` |
+| Home | 소개문, 하이라이트 카드(커버·노벨 컬렉션) | `data/home.json` |
 | Research | 연구 분야 | `data/research.json` |
 | Team › Wonyoung Choe | 소속, 경력, 학력, 수상 | `data/team/professor.json` |
 | Team › Members | 현 구성원, 졸업생 | `data/team/members.json` |

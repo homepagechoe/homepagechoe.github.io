@@ -29,7 +29,7 @@ export default function SiteHeader({ name }: { name: string }) {
   const isActive = (href: string) => pathname === href || pathname.startsWith(href);
 
   return (
-    <header className="site-header">
+    <header className={pathname === '/' ? 'site-header on-dark' : 'site-header'}>
       <div className="container header-inner">
         <Link href="/" className="wordmark">
           {name}

@@ -1,5 +1,12 @@
 import type { Metadata } from 'next';
-import { publications, publicationCovers, groupByYear, type Publication, type PublicationType } from '@/lib/content';
+import {
+  publications,
+  publicationCovers,
+  publicationByDoi,
+  groupByYear,
+  type Publication,
+  type PublicationType,
+} from '@/lib/content';
 import PageHeader from '../components/PageHeader';
 import Pending from '../components/Pending';
 
@@ -82,17 +89,23 @@ export default function PublicationsPage() {
           ) : (
             <>
               {publicationCovers.length > 0 && (
-                <div className="covers" aria-label="Featured papers">
-                  {publicationCovers.map((c) =>
-                    c.url ? (
-                      <a key={c.image} href={c.url}>
-                        <img src={c.image} alt="First page of a featured paper" loading="lazy" />
+                <section className="covers" aria-label="Featured papers">
+                  {publicationCovers.slice(0, 6).map((c) => {
+                    const p = publicationByDoi(c.doi);
+                    const href = c.doi ? `https://doi.org/${c.doi}` : c.url;
+                    return (
+                      <a key={c.image} className="cover" href={href}>
+                        <img src={c.image} alt={p ? `First page of “${p.title}”` : 'First page of a featured paper'} loading="lazy" />
+                        {p && (
+                          <span className="cover-caption">
+                            <span className="cover-title">{p.title}</span>
+                            <em>{p.citation}</em>
+                          </span>
+                        )}
                       </a>
-                    ) : (
-                      <img key={c.image} src={c.image} alt="First page of a featured paper" loading="lazy" />
-                    ),
-                  )}
-                </div>
+                    );
+                  })}
+                </section>
               )}
               <nav className="year-jump" aria-label="Jump to year">
                 {byYear.map(([year]) => (

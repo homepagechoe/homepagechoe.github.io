@@ -29,8 +29,8 @@ The Wix "More" menu is gone: Polyview and X are footer links; the Twitter Feed p
 
 ## Where content lives
 Content is kept out of the components, in `data/`. Types for every file are in `lib/content.ts`; pages import from there.
-- `site.json` — name, tagline, affiliation, contact, join-us text, footer links
-- `home.json` — intro text, hero image, highlight banner
+- `site.json` — name, tagline, affiliation, contact (with `photo`, shown as a circle), join-us text, footer links
+- `home.json` — intro text, `highlights` (cards next to the intro: the Nature Materials cover, the Nobel collection)
 - `research.json` — research themes
 - `team/professor.json` — affiliations, office, links, appointments, education, awards
 - `team/members.json` — one flat list; each person has a `group`:
@@ -43,7 +43,9 @@ Content is kept out of the components, in `data/`. Types for every file are in `
 - `gallery.json` — `{image, caption, date?}`
 
 Also:
-- `team/group-photos.json` — group photo strip on Team/Members; `publication-covers.json` — cover art row on Publications.
+- `team/group-photos.json` — group photo strip on Team/Members.
+- `publication-covers.json` — first pages of 6 featured papers `{image, doi}`, shown 3 × 2 on Publications
+  (and on Home until papers are marked `featured`). Title and citation come from `publications.json` by DOI.
 - `home.json` — `intro` is a list of paragraphs; `site.json` → `contact.joinUs` likewise.
 - A current member with `interests` gets a personal page at `/team/members/<name-slug>/`.
 
@@ -53,6 +55,16 @@ Edit content in these files, not in `app/`. Images go in `public/images/<categor
 `scripts/wix-assets.tsv` lists every image copied from the Wix site (url, fallback url, target path).
 `.github/workflows/import-wix-assets.yml` downloads any listed file that is missing, commits it and redeploys.
 It runs when that file changes. To add a new image normally, just commit it under `public/images/`.
+
+## Home page: 3D framework
+`app/page.tsx` wraps the content in `app/components/home/HomeExperience.tsx`, which loads `mof-scene.ts` (three.js) on demand.
+- The scene is a pillared layered MOF after the Nature Materials cover: square-grid layers, pillars, white guest spheres.
+- Scroll drives the camera: from outside the crystal (hero) it dives into an interlayer channel during the first screen,
+  then flies along it. The framework repeats along z, so the channel never ends.
+- Clicking a link to another page from Home plays a "warp" down the channel; `app/components/RouteFade.tsx` (in the layout)
+  covers the jump with light and fades out on the new page.
+- Without WebGL, or with `prefers-reduced-motion`, a still of the cover art (`public/images/home/cover-art.jpg`) is shown.
+- Only Home has these effects; other pages are plain. Keep text on Home inside `.glass` panels so it stays readable.
 
 ## Colors
 The palette comes from the group's Nature Materials cover (Dec 2026): tokens are at the top of `app/globals.css`

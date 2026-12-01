@@ -11,21 +11,24 @@ export default function ContactPage() {
       <PageHeader title="Contact" />
       <section className="section">
         <div className="container contact-grid">
-          <div>
-            <h2>{c.heading}</h2>
-            <address>
-              {c.address.map((line) => (
-                <span key={line}>{line}</span>
-              ))}
-            </address>
-            <dl className="facts">
-              <dt>Tel</dt>
-              <dd>{c.phone}</dd>
-              <dt>Email</dt>
-              <dd>
-                <a href={`mailto:${c.email}`}>{c.email}</a>
-              </dd>
-            </dl>
+          <div className="contact-card">
+            {c.photo && <img className="round-photo" src={c.photo} alt="Prof. Wonyoung Choe" />}
+            <div>
+              <h2>{c.heading}</h2>
+              <address>
+                {c.address.map((line) => (
+                  <span key={line}>{line}</span>
+                ))}
+              </address>
+              <dl className="facts">
+                <dt>Tel</dt>
+                <dd>{c.phone}</dd>
+                <dt>Email</dt>
+                <dd>
+                  <a href={`mailto:${c.email}`}>{c.email}</a>
+                </dd>
+              </dl>
+            </div>
           </div>
           <div className="join-card">
             <h2>{c.joinUsTitle}</h2>

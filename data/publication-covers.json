@@ -1,24 +1,26 @@
 [
   {
-    "image": "/images/publications/covers/93a3a72b8c264ba4803e8420b699213b.png"
+    "image": "/images/publications/covers/93a3a72b8c264ba4803e8420b699213b.png",
+    "doi": "10.1038/s41467-025-62247-2"
   },
   {
-    "image": "/images/publications/covers/b7bd635955d44cc6b145a0f4cceb524a.jpg"
+    "image": "/images/publications/covers/b7bd635955d44cc6b145a0f4cceb524a.jpg",
+    "doi": "10.1002/anie.202420379"
   },
   {
-    "image": "/images/publications/covers/ff24738768244719b761b9cd8b704a63.jpg"
+    "image": "/images/publications/covers/ff24738768244719b761b9cd8b704a63.jpg",
+    "doi": "10.1002/anie.202417137"
   },
   {
-    "image": "/images/publications/covers/77ed171332064e6aa86c86ccd16f6f09.png"
+    "image": "/images/publications/covers/77ed171332064e6aa86c86ccd16f6f09.png",
+    "doi": "10.1002/adfm.202413200"
   },
   {
-    "image": "/images/publications/covers/b1a8be3454984807aaa640a108bb1888.png"
+    "image": "/images/publications/covers/b1a8be3454984807aaa640a108bb1888.png",
+    "doi": "10.1038/s44160-024-00638-x"
   },
   {
-    "image": "/images/publications/covers/339a2009ef7342ed8959eb4ddc900879.jpg"
-  },
-  {
-    "image": "/images/publications/covers/9f6d6388233940f5bcae56925319c9e8.png",
-    "url": "https://www.cell.com/matter/fulltext/S2590-2385(21)00219-8"
+    "image": "/images/publications/covers/339a2009ef7342ed8959eb4ddc900879.jpg",
+    "doi": "10.1002/anie.202404061"
   }
 ]

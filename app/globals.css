@@ -10,7 +10,25 @@
   --node: #1d3557;
   --radius: 14px;
   --max: 1120px;
-  --font: system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', Roboto, sans-serif;
+  --font-korean: 'Pretendard Variable', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic';
+  --font: 'Source Sans 3 Variable', var(--font-korean), system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-heading: 'Montserrat Variable', var(--font-korean), system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+h1,
+h2,
+h3,
+.wordmark,
+.nav-list,
+.btn,
+.eyebrow,
+.meta,
+.year,
+.tag,
+.highlight-tag,
+.year-jump,
+.footer-inner strong {
+  font-family: var(--font-heading);
 }
 
 * {
@@ -26,6 +44,7 @@ body {
   font-family: var(--font);
   color: var(--ink);
   background: var(--bg);
+  font-size: 17px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
 }
@@ -465,6 +484,37 @@ code {
   border-bottom: 1px solid var(--line);
 }
 
+.timeline.dated li {
+  display: flex;
+  gap: 20px;
+}
+
+.timeline.dated .date {
+  flex: 0 0 90px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+  font-family: var(--font-heading);
+  padding-top: 2px;
+}
+
+.inline-list {
+  list-style: none;
+  padding: 0 !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+}
+
+.note {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.doi {
+  font-style: normal;
+}
+
 .entry-list {
   list-style: none;
   margin: 0 0 40px;
@@ -892,8 +942,13 @@ address {
     padding: 56px 0;
   }
 
-  .entry-list.dated li {
+  .entry-list.dated li,
+  .timeline.dated li {
     flex-direction: column;
     gap: 2px;
+  }
+
+  .timeline.dated .date {
+    flex-basis: auto;
   }
 }

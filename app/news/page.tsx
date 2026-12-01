@@ -1,48 +1,49 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { news, awards, formatMonth } from '@/lib/content';
+import { news, formatNewsDate, type NewsItem } from '@/lib/content';
 import PageHeader from '../components/PageHeader';
 import Pending from '../components/Pending';
 
 export const metadata: Metadata = { title: 'News' };
 
-// Awards live in data/awards.json and are merged in here, so the Wix site's
-// duplicate entries (same award on both pages) only need to be written once.
 export default function NewsPage() {
-  const items = [
-    ...news.map((n) => ({ date: n.date, text: n.text, url: n.url, kind: 'News' })),
-    ...awards.map((a) => ({ date: a.date, text: `${a.title} — ${a.recipients.join(', ')}`, url: undefined, kind: 'Award' })),
-  ].sort((a, b) => b.date.localeCompare(a.date));
-
-  const byYear = new Map<string, typeof items>();
-  for (const it of items) {
+  const byYear = new Map<string, NewsItem[]>();
+  for (const it of news) {
     const y = it.date.slice(0, 4);
     byYear.set(y, [...(byYear.get(y) ?? []), it]);
   }
+  const years = [...byYear.keys()];
 
   return (
     <>
-      <PageHeader title="News" intro="Group news, events and awards." />
+      <PageHeader title="News" intro="Conferences, talks, new members, graduations and other group news." />
       <section className="section">
         <div className="container">
-          {items.length === 0 ? (
-            <Pending file="data/news.json" what="The news timeline (2012–2026)" />
+          {news.length === 0 ? (
+            <Pending file="data/news.json" what="The news timeline" />
           ) : (
-            [...byYear.entries()].map(([year, list]) => (
-              <div key={year} className="year-block">
-                <h2 className="year">{year}</h2>
-                <ul className="timeline">
-                  {list.map((n, i) => (
-                    <li key={i}>
-                      <span className="meta">
-                        {formatMonth(n.date)} · {n.kind}
-                      </span>
-                      {n.url ? <a href={n.url}>{n.text}</a> : n.text}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))
+            <>
+              <nav className="year-jump" aria-label="Jump to year">
+                {years.map((y) => (
+                  <a key={y} href={`#y${y}`}>
+                    {y}
+                  </a>
+                ))}
+              </nav>
+              {years.map((year) => (
+                <div key={year} id={`y${year}`} className="year-block">
+                  <h2 className="year">{year}</h2>
+                  <ul className="timeline dated">
+                    {byYear.get(year)!.map((n, i) => (
+                      <li key={i}>
+                        <span className="date">{formatNewsDate(n)}</span>
+                        <span>{n.url ? <a href={n.url}>{n.text}</a> : n.text}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </>
           )}
           <p className="muted small">
             See also <Link href="/awards/">Awards &amp; Honors</Link>.

@@ -21,7 +21,8 @@ export default function AwardsPage() {
                   <div>
                     <strong>{a.title}</strong>
                     <span>
-                      {a.recipients.join(', ')} · {a.organization}
+                      {a.recipients.join(', ')}
+                      {a.organization && ` · ${a.organization}`}
                     </span>
                     {a.coverage && a.coverage.length > 0 && (
                       <details className="small">

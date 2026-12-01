@@ -6,20 +6,22 @@ Published at https://homepagechoe.github.io/ by GitHub Pages.
 ## Stack
 - Next.js (App Router) with **static export** (`output: 'export'` in `next.config.mjs`). Never remove it: GitHub Pages can only serve static files.
 - No server features: no API routes, no server actions, no `next/image` optimization, no runtime data fetching. Everything is resolved at build time.
-- No web fonts loaded from Google at build time; use the system font stack in `app/globals.css` unless fonts are self-hosted in `public/fonts`.
+- Fonts are self-hosted from npm packages imported in `app/layout.tsx` (never load fonts from Google at runtime):
+  Montserrat (`@fontsource-variable/montserrat`) for headings, Source Sans 3 (`@fontsource-variable/source-sans-3`) for body text,
+  Pretendard (`pretendard`) for Korean. The stacks are `--font-heading` and `--font` in `app/globals.css`.
 - `trailingSlash: true` — internal links end with `/` (e.g. `/publications/`).
 
 ## Site map (mirrors the original Wix menu)
 | Route | Page | Data |
 |---|---|---|
-| `/` | Home | `data/home.json`, plus research, featured publications, latest news/awards |
+| `/` | Home | `data/home.json`, plus research, featured publications, latest news |
 | `/research/` | Research | `data/research.json` |
 | `/team/` | Team overview | professor + member counts |
 | `/team/professor/` | Wonyoung Choe | `data/team/professor.json` |
 | `/team/members/` | Members (current + alumni) | `data/team/members.json` |
 | `/publications/` | Publications by year | `data/publications.json` |
 | `/awards/` | Awards & Honors | `data/awards.json` |
-| `/news/` | News (news + awards merged) | `data/news.json`, `data/awards.json` |
+| `/news/` | News timeline by year | `data/news.json` |
 | `/gallery/` | Gallery | `data/gallery.json` |
 | `/contact/` | Contact, Join us | `data/site.json` |
 
@@ -35,8 +37,9 @@ Content is kept out of the components, in `data/`. Types for every file are in `
   `postdoc`, `graduate`, `undergraduate` (current) / `phd`, `ms`, `former-postdoc`, `former-researcher`, `hs-intern` (alumni).
   A person who held two roles (e.g. Ph.D. then postdoc) has one entry per role.
 - `publications.json` — see schema below
-- `awards.json` — `{date, title, organization, recipients[], image?, coverage[]}`
-- `news.json` — `{date, type, text, url?, image?}`. Do not copy awards here; the News page merges `awards.json` in.
+- `awards.json` — `{date, title, organization, recipients[], image?, coverage[]}`; `date` is `YYYY-MM-DD` or `YYYY-MM`.
+- `news.json` — `{date: "YYYY-MM", day?: "21" | "15–20", type: event|member|paper, text, url?}`. Newest month first;
+  within a month, items show in file order. Awards are announced here as news too, but their record lives in `awards.json`.
 - `gallery.json` — `{image, caption, date?}`
 
 Edit content in these files, not in `app/`. Images go in `public/images/<category>/`.
@@ -45,14 +48,19 @@ Edit content in these files, not in `app/`. Images go in `public/images/<categor
 ```json
 {
   "doi": "10.1038/s41467-025-62247-2",
-  "title": "…",
-  "authors": "…",
-  "journal": "Nature Communications",
+  "title": "Isoreticular Moiré Metal-Organic Frameworks with Quasiperiodicity",
+  "authors": "Kim, J.; Lee, J.; …; Choe, W.",
+  "citation": "Nat. Commun. 2025, 16, 7384",
   "year": 2025,
   "type": "article",
+  "note": "optional, e.g. Inside Front Cover Art",
+  "noteUrl": "optional link for the note",
+  "url": "optional, only when there is no DOI",
+  "coverage": [{ "outlet": "phys.org", "url": "https://…" }],
   "featured": false
 }
 ```
+- Migrated from the Wix site on 2026-12-02: 103 entries (1988–2026); 31 have no DOI (pre-2009 papers, Korean articles, submitted manuscripts).
 - `doi` is the unique key; never add two entries with the same DOI.
 - `type`: `article` | `review` | `book-chapter` | `preprint` | `submitted`.
 - `featured: true` puts the paper on the home page (keep it to 3).

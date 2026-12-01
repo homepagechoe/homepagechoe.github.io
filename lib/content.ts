@@ -76,11 +76,12 @@ export type Publication = {
   doi: string | null;
   title: string;
   authors: string;
-  journal: string;
+  citation: string; // journal, volume, pages as written by the group, e.g. "Nat. Commun. 2025, 16, 7384"
   year: number;
-  volume?: string;
-  pages?: string;
   type: PublicationType;
+  note?: string; // e.g. "Inside Front Cover Art", "Selected as Hot Paper"
+  noteUrl?: string;
+  url?: string; // only when there is no DOI
   image?: string;
   featured?: boolean;
   coverage?: Coverage[];
@@ -96,8 +97,9 @@ export type Award = {
 };
 
 export type NewsItem = {
-  date: string; // YYYY-MM or YYYY-MM-DD
-  type: 'group' | 'event' | 'member' | 'paper';
+  date: string; // YYYY-MM
+  day?: string; // "21", "15–20", optional
+  type: 'event' | 'member' | 'paper';
   text: string;
   url?: string;
   image?: string;
@@ -116,6 +118,7 @@ export const professor = professorJson as Professor;
 export const members = membersJson as Member[];
 export const publications = (publicationsJson as Publication[]).slice().sort((a, b) => b.year - a.year);
 export const awards = (awardsJson as Award[]).slice().sort((a, b) => b.date.localeCompare(a.date));
+// Newest month first; items within a month keep the order of the file.
 export const news = (newsJson as NewsItem[]).slice().sort((a, b) => b.date.localeCompare(a.date));
 export const gallery = galleryJson as GalleryItem[];
 
@@ -147,9 +150,17 @@ export function groupByYear<T extends { year: number }>(items: T[]): [number, T[
   return [...map.entries()].sort((a, b) => b[0] - a[0]);
 }
 
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+// "2025-10" -> "Oct 2025", "2025-10-23" -> "Oct 23, 2025"
 export function formatMonth(date: string): string {
-  const [y, m] = date.split('-');
+  const [y, m, d] = date.split('-');
   if (!m) return y;
-  const names = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  return `${names[Number(m) - 1]} ${y}`;
+  return d ? `${MONTHS[Number(m) - 1]} ${Number(d)}, ${y}` : `${MONTHS[Number(m) - 1]} ${y}`;
+}
+
+// News date: "Oct 22–24" (year shown by the section heading) or "Oct" when no day is given.
+export function formatNewsDate(item: { date: string; day?: string }): string {
+  const m = MONTHS[Number(item.date.split('-')[1]) - 1];
+  return item.day ? `${m} ${item.day}` : m;
 }

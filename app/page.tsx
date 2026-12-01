@@ -1,15 +1,10 @@
 import Link from 'next/link';
-import { site, home, research, publications, awards, news, formatMonth } from '@/lib/content';
+import { site, home, research, publications, news, formatNewsDate } from '@/lib/content';
 import Lattice from './components/Lattice';
 
 export default function Home() {
   const featured = publications.filter((p) => p.featured).slice(0, 3);
-  const latest = [
-    ...awards.map((a) => ({ date: a.date, text: a.title, kind: 'Award' })),
-    ...news.map((n) => ({ date: n.date, text: n.text, kind: 'News' })),
-  ]
-    .sort((a, b) => b.date.localeCompare(a.date))
-    .slice(0, 4);
+  const latest = news.slice(0, 4);
 
   return (
     <>
@@ -75,9 +70,7 @@ export default function Home() {
             {featured.length > 0
               ? featured.map((p) => (
                   <article key={p.doi ?? p.title} className="card">
-                    <p className="meta">
-                      {p.journal} · {p.year}
-                    </p>
+                    <p className="meta">{p.citation}</p>
                     <h3>{p.doi ? <a href={`https://doi.org/${p.doi}`}>{p.title}</a> : p.title}</h3>
                     <p className="authors">{p.authors}</p>
                   </article>
@@ -107,9 +100,9 @@ export default function Home() {
                 {latest.map((n, i) => (
                   <li key={i}>
                     <span className="meta">
-                      {formatMonth(n.date)} · {n.kind}
+                      {formatNewsDate(n)}, {n.date.slice(0, 4)}
                     </span>
-                    {n.text}
+                    {n.url ? <a href={n.url}>{n.text}</a> : n.text}
                   </li>
                 ))}
               </ul>

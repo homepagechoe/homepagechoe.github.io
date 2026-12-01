@@ -1,1 +1,2063 @@
-[]
+[
+  {
+    "doi": null,
+    "title": "Realizing a Long-Missing Uniform Tiling in Metal-Organic Frameworks via Node-Linker Matching",
+    "authors": "Lee, H.K.; Nam, J.; Lee, J.H.; Jang, S.Y.; Moon. D.; Kim, M.; Choe, W.; Moon, H.R.",
+    "citation": "Nature Communications Accepted.",
+    "year": 2026,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Surface Decoration with Li Ions Enables Superprotonic Conductivity in Zr-Based Metal-Organic Polyhedra",
+    "authors": "Ju, E.; Lee, B. G.; Park, T. H.; Park, D.; Kim, J.; Oh, H.; Myung, C. W.; Lim, D.-W.; Choe, W.",
+    "citation": "Submitted. Preprint is available in ChemRxiv",
+    "year": 2026,
+    "type": "submitted",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Outer-Sphere Modulation of Zr-based Metal-Organic Frameworks for Nerve Agent Detoxification",
+    "authors": "Nam, D.; Ju, E.; Kim, S.; Bae, T.; Nam, J.; Park, G.; Kim, Y.; Shin, H. T.; Yoon, J. H.; Kim, M.; Lee, C. Y.; Park, S. S.; Kim, J.; Choe, W.",
+    "citation": "Submitted. Preprint is available in ChemRxiv",
+    "year": 2026,
+    "type": "submitted",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Fluidic Actuation in a 2D Metal–Organic Framework",
+    "authors": "Jin, E.; Nam, J.; Kim, J.C.; Kang, H.; Lee, J.H.; Kim, J.K.; Kim, C.U.; Kwak, S.K.; Choe, W.",
+    "citation": "Submitted. Preprint is available in ChemRxiv",
+    "year": 2026,
+    "type": "submitted",
+    "featured": false
+  },
+  {
+    "doi": "10.1038/s41467-026-77602-0",
+    "title": "A programmable organosulfate platform for concurrent molecular sequence and topology control",
+    "authors": "Kim, M.P.; Ok, Y.G.; Kayal, S.; Kim, J.: Ju, E.; Hwang, C.; Lee, W.; Choe. W., Chun, J.H.; Yu, Y.; Hong, S.Y.",
+    "citation": "Nat. Commun. 2026.",
+    "year": 2026,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acs.biomac.6c00899",
+    "title": "Coordination-Driven Programming of MOF Stability via Targeting Protein Corona Engineering for Hypoxia-Relieving Sonodynamic Therapy",
+    "authors": "Sim, Y.J.; Yang, G.S.; Nam, J.; Baek, S.; Yoon, J.H.; Lee, J.H.; Lee, H.K.; Lee, J.W.; Choi, E.S.; Kim, G.; Choe, W.; Ryu, J.H.",
+    "citation": "Biomacromolecules, 2026 27 (9): 6033–6043.",
+    "year": 2026,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1002/anie.5786823",
+    "title": "Iterative Synthesis of Pentacene Derivatives with Continuous Boron–Oxygen Bonds",
+    "authors": "Jeong, S.; Kim, S. I.; Lee, J. H.; Kim, H.; Jang, J.; Kim, J.; Choe, W.; Min. S. K.; Park, Y. S.",
+    "citation": "Angew. Chem. Int. Ed. 2026, e5786823.",
+    "year": 2026,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1002/anie.202522583",
+    "title": "A Structure-Defined Cu(I) Dual-Atom Catalyst with a Cu2N6 Motif in a Metal-Organic Framework for CO Electroreduction",
+    "authors": "Park, J.; Park, N.; Chen, W.-S.; Park, S.; Cho, S.; Jin, E.; Lee, J. H.; Kim, W.; Choe, W.; Cheng, M.-J.; Kwon, Y.; Moon, H.R.",
+    "citation": "Angew. Chem. Int. Ed. 2025, e22583",
+    "year": 2025,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1038/s41467-025-62247-2",
+    "title": "Isoreticular Moiré Metal-Organic Frameworks with Quasiperiodicity",
+    "authors": "Kim, J.; Lee, J.; Cho, C.; Nam, J.; Ji, B.; Cho, H.; Shin, H.T.; Sivanesan, D.; Park, S.S.; Kim, J.; Choe, W.",
+    "citation": "Nat. Commun. 2025, 16, 7384",
+    "year": 2025,
+    "type": "article",
+    "coverage": [
+      {
+        "outlet": "patentnews",
+        "url": "https://www.e-patentnews.com/13240"
+      },
+      {
+        "outlet": "veritas-a",
+        "url": "https://www.veritas-a.com/news/articleView.html?idxno=567594"
+      },
+      {
+        "outlet": "metroseoul",
+        "url": "https://www.metroseoul.co.kr/article/20250818500515"
+      },
+      {
+        "outlet": "asiae",
+        "url": "https://www.asiae.co.kr/article/2025081809214465196"
+      },
+      {
+        "outlet": "nocutnews",
+        "url": "https://mus.nocutnews.co.kr/news/6386490"
+      },
+      {
+        "outlet": "fnnews",
+        "url": "https://www.fnnews.com/news/202508141425356742"
+      },
+      {
+        "outlet": "newsworks",
+        "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=807609"
+      },
+      {
+        "outlet": "nate",
+        "url": "https://news.nate.com/view/20250818n03536"
+      },
+      {
+        "outlet": "ulsanilbo",
+        "url": "http://www.ulsanilbo.co.kr/news/articleView.html?idxno=101314"
+      },
+      {
+        "outlet": "yna",
+        "url": "https://www.yna.co.kr/amp/view/AKR20250818091200057"
+      },
+      {
+        "outlet": "kyilbo",
+        "url": "http://www.kyilbo.com/355530"
+      },
+      {
+        "outlet": "edaily",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=01958166642268632&mediaCodeNo=257"
+      },
+      {
+        "outlet": "ksilbo",
+        "url": "https://v.daum.net/v/20250819004430709"
+      },
+      {
+        "outlet": "sportschosun",
+        "url": "https://www.sportschosun.com/life/2025-08-18/202508180000000000015815#_ace"
+      },
+      {
+        "outlet": "amenews",
+        "url": "http://www.amenews.kr/news/view.php?idx=63450"
+      },
+      {
+        "outlet": "heraldcorp",
+        "url": "https://biz.heraldcorp.com/article/10555570"
+      },
+      {
+        "outlet": "e-donga",
+        "url": "https://edu.donga.com/news/articleView.html?idxno=93554"
+      },
+      {
+        "outlet": "eurekalert",
+        "url": "https://www.eurekalert.org/news-releases/1094493"
+      },
+      {
+        "outlet": "scienmang",
+        "url": "https://scienmag.com/twisted-bilayer-mofs-unlock-tailored-moire-patterns-driving-breakthroughs-in-twistronics-and-quantum-materials/"
+      },
+      {
+        "outlet": "nanowerk",
+        "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=67393.php"
+      },
+      {
+        "outlet": "bioengineer.org",
+        "url": "https://bioengineer.org/twisted-bilayer-mofs-unlock-tailored-moire-patterns-driving-breakthroughs-in-twistronics-and-quantum-materials/"
+      },
+      {
+        "outlet": "phys.org",
+        "url": "https://phys.org/news/2025-08-customized-moir-patterns-stacked-metal.html"
+      },
+      {
+        "outlet": "UNIST News Center",
+        "url": "https://news.unist.ac.kr/twisted-bilayer-mofs-enable-customized-moire-length-scales-paving-the-way-for-advances-in-twistronics-and-quantum-materials/"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "doi": "10.1021/jacsau.5c00077",
+    "title": "Data-Driven Search Algorithm for Discovery of Synthesizable Zeolitic Imidazolate Frameworks",
+    "authors": "Lee, S.; Jeong, H.; Jung, S.; Kim, Y.; Cho, E.; Nam, J.; Yang, D.C.; Oh, H.; Choe, W.",
+    "citation": "JACS Au 2025, 5, 3, 1460–1470",
+    "year": 2025,
+    "type": "article",
+    "coverage": [
+      {
+        "outlet": "asiae",
+        "url": "https://www.asiae.co.kr/article/2025042409344062682"
+      },
+      {
+        "outlet": "heraldcrop",
+        "url": "https://biz.heraldcorp.com/article/10472599"
+      },
+      {
+        "outlet": "yna",
+        "url": "https://www.yna.co.kr/view/AKR20250424077400057"
+      },
+      {
+        "outlet": "nate",
+        "url": "https://news.nate.com/view/20250424n09045"
+      },
+      {
+        "outlet": "UNIST News Center",
+        "url": "https://news.unist.ac.kr/from-millions-of-virtual-structures-to-three-real-breakthroughs/"
+      },
+      {
+        "outlet": "newstree",
+        "url": "https://www.newstree.kr/newsView/ntr202504240003"
+      },
+      {
+        "outlet": "etnews",
+        "url": "https://www.etnews.com/20250424000167"
+      },
+      {
+        "outlet": "dhinsight",
+        "url": "https://www.dhinsight.co.kr/news/articleView.html?idxno=12933"
+      },
+      {
+        "outlet": "e-donga",
+        "url": "https://edu.donga.com/news/articleView.html?idxno=86251"
+      },
+      {
+        "outlet": "jeonpa",
+        "url": "http://www.jeonpa.co.kr/news/articleView.html?idxno=197382"
+      },
+      {
+        "outlet": "patentnews",
+        "url": "https://www.e-patentnews.com/12719"
+      },
+      {
+        "outlet": "newsis",
+        "url": "https://www.newsis.com/view/NISX20250424_0003151757"
+      },
+      {
+        "outlet": "ujnews",
+        "url": "https://www.ujnews.co.kr/news/newsview.php?ncode=1065592352933895"
+      },
+      {
+        "outlet": "newstong",
+        "url": "https://www.newstong.co.kr/view3.aspx?seq=13593500&allSeq=27&txtSearch=&cate=0&cnt=-5&subCate=2&order=default&newsNo=1"
+      },
+      {
+        "outlet": "phys.org",
+        "url": "https://phys.org/news/2025-04-driven-algorithm-yields-unique-zifs.html?deviceType=desktop"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "doi": "10.1002/chem.202404189",
+    "title": "Achieving Precise Control Over the Molecular Periphery of Dibenzoixenes Through Modular Synthesis",
+    "authors": "Shin, S.; Kim, H.; Ha, J. H.; Eun, K. Y.; Kim, J.; Kim, Y.; Choe, W.; Kang, S. J.; Min, S. K.; Bielawski, C. W.; Park, Y. S.",
+    "citation": "Chem. Eur. J. 2025, e202404189",
+    "year": 2025,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1002/anie.202420379",
+    "title": "High-Entropy Zeolitic Imidazolate Frameworks for Dynamic Hydrogen Isotope Separation",
+    "authors": "Nam, J.; Cho, C.; Jung, S.; Jung, M.; Kim, Y.; Hong, Y.; Lee, S.; Oh, H.; Choe, W.",
+    "citation": "Angew. Chem. Int. Ed. 2025, 64, 8, e202420379",
+    "year": 2025,
+    "type": "article",
+    "coverage": [
+      {
+        "outlet": "ksilbo",
+        "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1019234"
+      },
+      {
+        "outlet": "ujeil",
+        "url": "http://www.ujeil.com/news/articleView.html?idxno=361294"
+      },
+      {
+        "outlet": "ulsanpress",
+        "url": "https://www.ulsanpress.net/news/articleView.html?idxno=543873"
+      },
+      {
+        "outlet": "busan",
+        "url": "https://mobile.busan.com/view/busan/view.php?code=2025012319251093701"
+      },
+      {
+        "outlet": "amenews",
+        "url": "http://amenews.kr/m/view.php?idx=60523"
+      },
+      {
+        "outlet": "metroseoul",
+        "url": "http://www.metroseoul.co.kr/article/20250123500590"
+      },
+      {
+        "outlet": "dongascience",
+        "url": "https://www.dongascience.com/news/view/69711"
+      },
+      {
+        "outlet": "newsworks",
+        "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=782155"
+      },
+      {
+        "outlet": "todayenergy",
+        "url": "https://www.todayenergy.kr/news/articleView.html?idxno=279064"
+      },
+      {
+        "outlet": "yna",
+        "url": "https://www.yna.co.kr/view/AKR20250123113400057?input=1195m"
+      },
+      {
+        "outlet": "heraldcorp",
+        "url": "https://biz.heraldcorp.com/article/10405832?ref=naver"
+      },
+      {
+        "outlet": "energy-news",
+        "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=210102"
+      },
+      {
+        "outlet": "e-science",
+        "url": "https://www.e-science.co.kr/news/articleView.html?idxno=101323"
+      },
+      {
+        "outlet": "sedaily",
+        "url": "https://www.sedaily.com/NewsView/2GNSZHPHU6"
+      },
+      {
+        "outlet": "news1",
+        "url": "https://www.news1.kr/local/ulsan/5670261"
+      },
+      {
+        "outlet": "newspim",
+        "url": "https://www.newspim.com/news/view/20250123000050"
+      },
+      {
+        "outlet": "widedaily",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=257623"
+      },
+      {
+        "outlet": "nocutnews",
+        "url": "https://n.news.naver.com/article/079/0003984950?sid=102"
+      },
+      {
+        "outlet": "etnews",
+        "url": "https://n.news.naver.com/article/030/0003278703?sid=102"
+      },
+      {
+        "outlet": "newsis",
+        "url": "https://n.news.naver.com/article/003/0013031996?sid=102"
+      },
+      {
+        "outlet": "asiae",
+        "url": "https://n.news.naver.com/article/277/0005537487?sid=102"
+      },
+      {
+        "outlet": "veritas-a",
+        "url": "http://www.veritas-a.com/news/articleView.html?idxno=540291"
+      },
+      {
+        "outlet": "electimes",
+        "url": "https://www.electimes.com/news/articleView.html?idxno=349612"
+      },
+      {
+        "outlet": "viva100",
+        "url": "https://www.viva100.com/article/20250126500155"
+      },
+      {
+        "outlet": "UNIST News Center",
+        "url": "https://news.unist.ac.kr/kor/20250123-2/"
+      },
+      {
+        "outlet": "businesskorea",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=234318"
+      },
+      {
+        "outlet": "phys.org",
+        "url": "https://phys.org/news/2025-02-high-entropy-mof-enables-efficient.htm"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "doi": "10.1002/anie.202417137",
+    "title": "Pore Structure Modulation in Kirigamic Zeolitic Imidazolate Framework",
+    "authors": "Nam, J.; Jin, E.; Abylgazina, L.; Getzschmann, J.; Xue, W.; Lee, H.K.; Oh, H.; Moon, H.R.; Henke, S.; Schneemann, A.; Choe, W.",
+    "citation": "Angew. Chem. Int. Ed. 2025, 64, e202417137",
+    "year": 2025,
+    "type": "article",
+    "coverage": [
+      {
+        "outlet": "heraldcorp",
+        "url": "https://biz.heraldcorp.com/article/10021219?ref=naver"
+      },
+      {
+        "outlet": "asiae",
+        "url": "https://view.asiae.co.kr/article/2024122309461619437"
+      },
+      {
+        "outlet": "energy-news",
+        "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=209068"
+      },
+      {
+        "outlet": "news1",
+        "url": "https://www.news1.kr/local/ulsan/5639946"
+      },
+      {
+        "outlet": "nocutnews",
+        "url": "https://www.nocutnews.co.kr/news/6265700?utm_source=naver&utm_medium=article&utm_campaign=20241223090550"
+      },
+      {
+        "outlet": "veritas-a",
+        "url": "https://www.veritas-a.com/news/articleView.html?idxno=536464"
+      },
+      {
+        "outlet": "sedaily",
+        "url": "https://www.sedaily.com/NewsView/2DI8E5V760"
+      },
+      {
+        "outlet": "newstree",
+        "url": "https://www.newstree.kr/newsView/ntr202412230005"
+      },
+      {
+        "outlet": "todayenergy",
+        "url": "https://www.todayenergy.kr/news/articleView.html?idxno=277919"
+      },
+      {
+        "outlet": "yna",
+        "url": "https://www.yna.co.kr/view/AKR20241223066200057?input=1195m"
+      },
+      {
+        "outlet": "e-science",
+        "url": "https://www.e-science.co.kr/news/articleView.html?idxno=100706"
+      },
+      {
+        "outlet": "metroseoul",
+        "url": "http://www.metroseoul.co.kr/article/20241223500403"
+      },
+      {
+        "outlet": "dongascience",
+        "url": "https://www.dongascience.com/news/view/69151"
+      },
+      {
+        "outlet": "electimes",
+        "url": "https://www.electimes.com/news/articleView.html?idxno=348204"
+      },
+      {
+        "outlet": "ulsanpress",
+        "url": "https://www.ulsanpress.net/news/articleView.html?idxno=542019"
+      },
+      {
+        "outlet": "ksilbo",
+        "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1016884"
+      },
+      {
+        "outlet": "amenews",
+        "url": "http://amenews.kr/m/view.php?idx=60153"
+      },
+      {
+        "outlet": "e-patentnews",
+        "url": "http://m.e-patentnews.com/12193"
+      },
+      {
+        "outlet": "koreabizwire",
+        "url": "http://koreabizwire.com/scientists-develop-foldable-nano-material-inspired-by-kirigami-paper-art/301625#google_vignette"
+      },
+      {
+        "outlet": "miragenews",
+        "url": "https://www.miragenews.com/science-unveils-foldable-molecular-pathways-1387068/#google_vignette"
+      },
+      {
+        "outlet": "sciencedaily",
+        "url": "http://ct.moreover.com/?a=55712899762&p=1pl&v=1&x=8ya9aoWYtkXeMHHTLUJRqQ"
+      },
+      {
+        "outlet": "phys.org",
+        "url": "https://phys.org/news/2025-01-foldable-molecular-paths-mimic-paper.html"
+      },
+      {
+        "outlet": "bioengineer",
+        "url": "https://bioengineer.org/exploring-the-science-of-foldable-molecular-pathways/"
+      },
+      {
+        "outlet": "azom",
+        "url": "https://www.azom.com/news.aspx?newsID=64085"
+      },
+      {
+        "outlet": "eurekalert",
+        "url": "https://www.eurekalert.org/news-releases/1069525"
+      },
+      {
+        "outlet": "UNIST News Center",
+        "url": "https://news.unist.ac.kr/kor/20241223-2/"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "doi": "10.1016/j.chempr.2024.08.019",
+    "title": "Anisotropy-Guided Interface Molecular Engineering for Stable Blue Electroluminescence",
+    "authors": "Hwang, E.; Jo, U.; Kim, J.; Roh, D.-H.; Kim, S. C.; Kim, M.; Ki, H.-C.; Choe, W.; Lee, J. Y.; Kwon, T.-H.",
+    "citation": "Chem 2025, 11, 1-14",
+    "year": 2025,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1002/adfm.202413200",
+    "title": "Programmable Merged-Net Porphyrinic Metal-Organic Frameworks for Water Sorption",
+    "authors": "Lee, J.; Park, D.; Jin, E.; Lee, S.; Lee, J.; Oh, H.; Choe, W.",
+    "citation": "Adv. Funct. Mater. 2025, 35, 2413200",
+    "year": 2025,
+    "type": "article",
+    "coverage": [
+      {
+        "outlet": "amenews.kr",
+        "url": "https://amenews.kr/news/view.php?idx=59196&sm=w_total&stx=%EC%88%98%EB%B6%84+%ED%9D%A1%EC%B0%A9&stx2=&w_section1=&sdate=&edate="
+      },
+      {
+        "outlet": "asiae.co.kr",
+        "url": "https://cm.asiae.co.kr/article/2024101708325923630"
+      },
+      {
+        "outlet": "estas.kr",
+        "url": "https://estas.kr/EstasHtml/science/1802?sfl=wr_subject&stx=%EC%B4%88%EA%B3%A0%EC%B8%B5+%EA%B1%B4%EB%AC%BC+%EC%84%A4%EA%B3%84+%EC%9B%90%EB%A6%AC+%EC%A0%81%EC%9A%A9%ED%95%9C+&sop=and"
+      },
+      {
+        "outlet": "dongascience.com",
+        "url": "https://m.dongascience.com/news.php?idx=67980"
+      },
+      {
+        "outlet": "nate.com",
+        "url": "https://m.news.nate.com/view/20241017n06830"
+      },
+      {
+        "outlet": "newspann.com",
+        "url": "https://newspann.com/bbs/board.php?bo_table=science&wr_id=2796"
+      },
+      {
+        "outlet": "phys.org",
+        "url": "https://phys.org/news/2024-10-leveraging-skyscraper-architecture-porosity-stability.html"
+      },
+      {
+        "outlet": "sisain.net",
+        "url": "http://sisain.net/View.aspx?No=3408195"
+      },
+      {
+        "outlet": "busan.com",
+        "url": "https://www.busan.com/view/busan/view.php?code=2024101720162976799"
+      },
+      {
+        "outlet": "e-patentnews.com",
+        "url": "https://www.e-patentnews.com/11913"
+      },
+      {
+        "outlet": "e-science.co.kr",
+        "url": "https://www.e-science.co.kr/news/articleView.html?idxno=91071"
+      },
+      {
+        "outlet": "eurekalert.org",
+        "url": "https://www.eurekalert.org/news-releases/1061810"
+      },
+      {
+        "outlet": "gwnews.co.kr",
+        "url": "https://www.gwnews.co.kr/NewsList/science/1708"
+      },
+      {
+        "outlet": "heungduk.co.kr",
+        "url": "https://www.heungduk.co.kr/newsList/science/1701"
+      },
+      {
+        "outlet": "jcntv.co.kr",
+        "url": "https://www.jcntv.co.kr/m/News108774"
+      },
+      {
+        "outlet": "koit.co.kr",
+        "url": "https://www.koit.co.kr/news/articleView.html?idxno=125936"
+      },
+      {
+        "outlet": "ksilbo.co.kr",
+        "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1011116"
+      },
+      {
+        "outlet": "miragenews.com",
+        "url": "https://www.miragenews.com/skyscraper-design-inspires-metal-organic-1340098/"
+      },
+      {
+        "outlet": "news1.kr",
+        "url": "https://www.news1.kr/local/ulsan/5571114"
+      },
+      {
+        "outlet": "newsis.com",
+        "url": "https://www.newsis.com/view/?id=NISX20241017_0002923426&pc_view=1"
+      },
+      {
+        "outlet": "sedaily.com",
+        "url": "https://www.sedaily.com/NewsView/2DFLQP84KA"
+      },
+      {
+        "outlet": "skyjournal.co.kr",
+        "url": "https://www.skyjournal.co.kr/SkyjList/science/2000"
+      },
+      {
+        "outlet": "sisaday.com",
+        "url": "https://sisaday.com/bbs/board.php?bo_table=science&wr_id=3316"
+      },
+      {
+        "outlet": "ulsanpress.net",
+        "url": "https://www.ulsanpress.net/news/articleView.html?idxno=537525"
+      },
+      {
+        "outlet": "veritas-a.com",
+        "url": "https://www.veritas-a.com/news/articleView.html?idxno=524251"
+      },
+      {
+        "outlet": "yna.co.kr",
+        "url": "https://www.yna.co.kr/view/AKR20241017135900057"
+      },
+      {
+        "outlet": "unist.ac.kr",
+        "url": "https://news.unist.ac.kr/leveraging-skyscraper-architecture-for-breakthroughs-in-metal-organic-framework-design/"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "doi": "10.1038/s44160-024-00638-x",
+    "title": "Up–down approach for expanding the chemical space of metal–organic frameworks",
+    "authors": "Kim, J.; Nam, D.; Cho, H.J.; Cho, E.; Sivanesan, D.; Cho, C.; Lee, J.; Kim, J.; Choe, W.",
+    "citation": "Nat. Synth. 2024, 3, 1518-1528",
+    "year": 2024,
+    "type": "article",
+    "note": "Featured in the Nobel Prize in Chemistry 2025 Collection",
+    "noteUrl": "https://www.nature.com/collections/cjdfehjagc",
+    "coverage": [
+      {
+        "outlet": "EurekAlert!",
+        "url": "https://www.eurekalert.org/news-releases/1056890"
+      },
+      {
+        "outlet": "phys.org",
+        "url": "https://phys.org/news/2024-09-strategy-advances-discovery-metal-frameworks.html"
+      },
+      {
+        "outlet": "FollowTheScience",
+        "url": "https://followthescience.online/the-up-down-approach-revolutionizing-the-creation-of-metal-organic-frameworks/"
+      },
+      {
+        "outlet": "mindfulmatter24",
+        "url": "https://mindfulmatter24.com/the-up-down-approach-a-game-changer-in-metal-organic-framework-design/"
+      },
+      {
+        "outlet": "msn",
+        "url": "https://www.msn.com/en-us/news/technology/novel-design-strategy-advances-discovery-of-metal-organic-frameworks/ar-AA1q3JQI"
+      },
+      {
+        "outlet": "MirageNews",
+        "url": "https://www.miragenews.com/design-breakthrough-transforms-metal-organic-1334336/"
+      },
+      {
+        "outlet": "newsis",
+        "url": "https://www.newsis.com/view/NISX20240910_0002882079"
+      },
+      {
+        "outlet": "news1",
+        "url": "https://www.news1.kr/local/ulsan/5537172"
+      },
+      {
+        "outlet": "electimes",
+        "url": "https://www.electimes.com/news/articleView.html?idxno=342982"
+      },
+      {
+        "outlet": "inews24",
+        "url": "https://www.inews24.com/view/1761784"
+      },
+      {
+        "outlet": "asiae",
+        "url": "https://www.asiae.co.kr/article/2024091009091298598"
+      },
+      {
+        "outlet": "energy-news",
+        "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=205720"
+      },
+      {
+        "outlet": "koit",
+        "url": "https://www.koit.co.kr/news/articleView.html?idxno=125298&replyAll=&reply_sc_order_by=I"
+      },
+      {
+        "outlet": "e4dsnews",
+        "url": "https://www.e4ds.com/sub_view.asp?ch=6&t=0&idx=19691"
+      },
+      {
+        "outlet": "sisain",
+        "url": "http://sisain.net/View.aspx?No=3363483"
+      },
+      {
+        "outlet": "heraldcorp",
+        "url": "https://v.daum.net/v/20240910105541411"
+      },
+      {
+        "outlet": "patentnews",
+        "url": "https://www.e-patentnews.com/11788"
+      },
+      {
+        "outlet": "jcntv",
+        "url": "https://www.jcntv.co.kr/News108222"
+      },
+      {
+        "outlet": "metroseoul",
+        "url": "https://www.metroseoul.co.kr/article/20240910500384"
+      },
+      {
+        "outlet": "Yonhapnews",
+        "url": "https://m.yna.co.kr/amp/view/AKR20240910051900057"
+      },
+      {
+        "outlet": "chosun",
+        "url": "https://sports.chosun.com/amp/article.amp.htm?id=202409100000000000010006&ServiceDate=20240910"
+      },
+      {
+        "outlet": "ujnews",
+        "url": "https://m.ujnews.co.kr/news/newsview.php?ncode=1065590263360735"
+      },
+      {
+        "outlet": "ulsanpress",
+        "url": "https://www.ulsanpress.net/news/articleView.html?idxno=535497"
+      },
+      {
+        "outlet": "UNIST News Center",
+        "url": "https://news.unist.ac.kr/breakthrough-design-strategy-revolutionizes-discovery-of-metal-organic-frameworks/"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "doi": "10.1021/jacsau.4c00285",
+    "title": "Parsimonious Topology Based on Frank-Kasper Polyhedra in Metal–Organic Frameworks",
+    "authors": "Lee, S.; Lee, S.; Kwak, Y.; Yousaf, M.; Cho, E.; Moon, H.R.; Cho, S.J.;Park, N.; Choe, W.",
+    "citation": "JACS Au, 2024, 4, 2539-2546",
+    "year": 2024,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acscatal.4c01189",
+    "title": "Chemo- and Regioselective Nickel-Catalyzed Reductive 1,4-Alkylarylation of 1,3-Enynes through an L2NiAr Intermediate",
+    "authors": "Jeon, J.H.; Kim, G.H.; Lee, H.S.; Kim, D.H.; Lee, S.; Choe, W.; Jung, B.; Rohde, J.-U. Hong, S.Y.",
+    "citation": "ACS Catal. 2024, 14, 8996-9007",
+    "year": 2024,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1002/anie.202404061",
+    "title": "Zeolitic Imidazolate Frameworks as Solid-State Nanomachines",
+    "authors": "Nam, J.; Kim, S.; Jin, E.; Lee, S.; Cho, H.J.; Min, S.K.; Choe, W.",
+    "citation": "Angew. Chem. Int. Ed. 2024, 63, e202404061",
+    "year": 2024,
+    "type": "article",
+    "note": "Selected as Hot Paper and appeared in Hot Topic: Robotics",
+    "coverage": [
+      {
+        "outlet": "newsis",
+        "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20240627_0002788776"
+      },
+      {
+        "outlet": "energy newspaper",
+        "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=203842"
+      },
+      {
+        "outlet": "sedaily",
+        "url": "https://n.news.naver.com/article/011/0004358642?sid=102"
+      },
+      {
+        "outlet": "nocutnews",
+        "url": "https://m.nocutnews.co.kr/news/6167949"
+      },
+      {
+        "outlet": "electimes",
+        "url": "https://www.electimes.com/news/articleViewAmp.html?idxno=339321"
+      },
+      {
+        "outlet": "news1",
+        "url": "https://www.news1.kr/amp/articles/?5460710"
+      },
+      {
+        "outlet": "newsworks",
+        "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=757300"
+      },
+      {
+        "outlet": "Bioengineer.org",
+        "url": "https://bioengineer.org/how-scientists-build-rotatory-machines-with-molecules/"
+      },
+      {
+        "outlet": "EurekAlert!",
+        "url": "https://www.eurekalert.org/news-releases/1049519"
+      },
+      {
+        "outlet": "MirageNews",
+        "url": "https://www.miragenews.com/scientists-construct-rotatory-machines-using-1264383/"
+      },
+      {
+        "outlet": "koit",
+        "url": "https://www.koit.co.kr/news/articleView.html?idxno=123423"
+      },
+      {
+        "outlet": "asiae",
+        "url": "https://view.asiae.co.kr/article/2024062708403139714"
+      },
+      {
+        "outlet": "etnews",
+        "url": "https://www.etnews.com/20240627000241"
+      },
+      {
+        "outlet": "veritas-a",
+        "url": "https://www.veritas-a.com/news/articleView.html?idxno=510549"
+      },
+      {
+        "outlet": "yna",
+        "url": "https://www.yna.co.kr/view/AKR20240627113200057"
+      },
+      {
+        "outlet": "nate",
+        "url": "https://m.news.nate.com/view/20240627n22239?mid=m05&list=recent&cpcd="
+      },
+      {
+        "outlet": "dongascience",
+        "url": "https://www.dongascience.com/news.php?idx=66184"
+      },
+      {
+        "outlet": "nanowerk",
+        "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=65441.php"
+      },
+      {
+        "outlet": "e-patentnews",
+        "url": "https://www.e-patentnews.com/11475"
+      },
+      {
+        "outlet": "astronomer",
+        "url": "http://www.astronomer.rocks/news/articleView.html?idxno=90930"
+      },
+      {
+        "outlet": "iusm",
+        "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1042336"
+      },
+      {
+        "outlet": "ujeil",
+        "url": "http://www.ujeil.com/news/articleView.html?idxno=350008"
+      },
+      {
+        "outlet": "ulsanpress",
+        "url": "https://www.ulsanpress.net/news/articleView.html?idxno=530769"
+      },
+      {
+        "outlet": "phys.org",
+        "url": "https://phys.org/news/2024-06-scientists-rotatory-machines-molecules.html"
+      },
+      {
+        "outlet": "ScienMag",
+        "url": "https://scienmag.com/how-scientists-build-rotatory-machines-with-molecules/"
+      },
+      {
+        "outlet": "lenta.ru",
+        "url": "https://lenta.ru/news/2024/06/28/molecular/"
+      },
+      {
+        "outlet": "unipress",
+        "url": "https://www.unipress.co.kr/news/articleView.html?idxno=10667"
+      },
+      {
+        "outlet": "lifeboat",
+        "url": "https://lifeboat.com/blog/2024/06/how-scientists-build-rotatory-machines-with-molecules"
+      },
+      {
+        "outlet": "kipost",
+        "url": "https://www.kipost.net/news/articleView.html?idxno=320000"
+      },
+      {
+        "outlet": "amenews",
+        "url": "https://amenews.kr/m/view.php?idx=57999"
+      },
+      {
+        "outlet": "MirageNews-2",
+        "url": "https://www.miragenews.com/research-reveals-scientists-building-molecular-1269327/"
+      },
+      {
+        "outlet": "UNIST News Center",
+        "url": "https://news.unist.ac.kr/new-study-unveils-how-scientists-build-rotatory-machines-with-molecules/"
+      },
+      {
+        "outlet": "nnpc",
+        "url": "https://www.nnpc.re.kr/bbs/board.php?bo_table=04_02_01_02_01&wr_id=20491&sst=wr_hit&sod=desc&sop=and&page=258"
+      },
+      {
+        "outlet": "msn",
+        "url": "https://www.msn.com/en-us/news/technology/how-scientists-build-rotatory-machines-with-molecules/ar-BB1oZLht"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acscatal.4c00109",
+    "title": "Nickel-Catalyzed Mono- and Dihydrosilylation of Aliphatic Alkynes in Aqueous and Aerobic Conditions",
+    "authors": "Lee, C.; Jeon, J.H.; Lee, S.; Choe, W.; Kwak, J.; Seo, S.; Hong, S.Y.; Jung, G.",
+    "citation": "ACS Catal. 2024, 14, 5077-5087",
+    "year": 2024,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/jacsau.4c00128",
+    "title": "Isolation and Reactivity of Arylnickel(II) Complexes in Nickel-Catalyzed Borylation of Aryl Fluorosulfates",
+    "authors": "Sahoo, M.K.; Lee, J.W.; Lee, S.; Choe, W.; Jung, B.; Kwak, J.; Hong, S.Y.",
+    "citation": "JACS Au 2024, 4, 1646-1653",
+    "year": 2024,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acsmaterialslett.3c01486",
+    "title": "Unveiling Energy Transfer Mechanisms in Nanographene-Incorporated Metal-Organic Frameworks",
+    "authors": "Lee, J.; Hwang, E.; Kim, T.I.; Jin, E.; Cho, E.; Park, Y.S.; Min, S.K.; Kwon, T.-H.; Choe, W.",
+    "citation": "ACS Materials Lett. 2024, 6, 1151-1159",
+    "year": 2024,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1038/s41467-023-43647-8",
+    "title": "Origamic Metal-Organic Framework Toward Mechanical Metamaterial",
+    "authors": "Jin, E.; Lee, I. S.; Yang, D. C.; Moon, D.; Nam, J.; Cho, H.; Kang, E.; Lee, J.; Noh, H.-J.; Min, S. K.; Choe, W.",
+    "citation": "Nat. Commun. 2023, 14, 7938",
+    "year": 2023,
+    "type": "article",
+    "coverage": [
+      {
+        "outlet": "betanews.net",
+        "url": "https://www.betanews.net/article/1455098"
+      },
+      {
+        "outlet": "asiae.co.kr",
+        "url": "https://view.asiae.co.kr/article/2023121909090831264"
+      },
+      {
+        "outlet": "newsis.com",
+        "url": "https://www.newsis.com/view/?id=NISX20231219_0002563022&cID=10814&pID=10800"
+      },
+      {
+        "outlet": "miragenews.com",
+        "url": "https://www.miragenews.com/molecular-origami-revolutionizes-dynamic-1146569/"
+      },
+      {
+        "outlet": "veritas-a.com",
+        "url": "https://www.veritas-a.com/news/articleView.html?idxno=487780#_DYAD"
+      },
+      {
+        "outlet": "Naver News",
+        "url": "https://n.news.naver.com/article/018/0005640102?sid=105"
+      },
+      {
+        "outlet": "gukjenews.com",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=2881656"
+      },
+      {
+        "outlet": "yna.co.kr",
+        "url": "https://www.yna.co.kr/view/AKR20231219077600057?input=1195m"
+      },
+      {
+        "outlet": "etnews.com",
+        "url": "https://www.etnews.com/20231219000084"
+      },
+      {
+        "outlet": "dhnews.co.kr",
+        "url": "https://dhnews.co.kr/news/view/1065578048570609"
+      },
+      {
+        "outlet": "sedaily.com",
+        "url": "https://www.sedaily.com/NewsView/29YKMD3RL2"
+      },
+      {
+        "outlet": "amenews.kr",
+        "url": "https://amenews.kr/news/view.php?idx=56030"
+      },
+      {
+        "outlet": "dongascience.com",
+        "url": "https://www.dongascience.com/news.php?idx=62966"
+      },
+      {
+        "outlet": "electimes.com",
+        "url": "https://www.electimes.com/news/articleView.html?idxno=330477"
+      },
+      {
+        "outlet": "newstree.kr",
+        "url": "https://www.newstree.kr/newsView/ntr202312190004"
+      },
+      {
+        "outlet": "etoday.co.kr",
+        "url": "https://www.etoday.co.kr/news/view/2313247"
+      },
+      {
+        "outlet": "eurekalert.org",
+        "url": "https://www.eurekalert.org/news-releases/1029337"
+      },
+      {
+        "outlet": "scienmag.com",
+        "url": "https://scienmag.com/unveiling-molecular-origami-a-breakthrough-in-dynamic-materials/"
+      },
+      {
+        "outlet": "eroun.net",
+        "url": "https://www.eroun.net/news/articleView.html?idxno=39534"
+      },
+      {
+        "outlet": "ksilbo.co.kr",
+        "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=987859"
+      },
+      {
+        "outlet": "Naver News",
+        "url": "https://n.news.naver.com/article/138/0002163333?sid=105"
+      },
+      {
+        "outlet": "industrynews.co.kr",
+        "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=51887"
+      },
+      {
+        "outlet": "Naver News",
+        "url": "https://n.news.naver.com/article/016/0002241174?sid=105"
+      },
+      {
+        "outlet": "Naver News",
+        "url": "https://n.news.naver.com/article/082/0001247411?sid=101"
+      },
+      {
+        "outlet": "Naver News",
+        "url": "https://n.news.naver.com/article/001/0014398579?sid=105"
+      },
+      {
+        "outlet": "Naver News",
+        "url": "https://n.news.naver.com/article/366/0000956202?sid=105"
+      },
+      {
+        "outlet": "iusm.co.kr",
+        "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1030380"
+      },
+      {
+        "outlet": "metroseoul.co.kr",
+        "url": "https://m.metroseoul.co.kr/article/20231219500145"
+      },
+      {
+        "outlet": "unist.ac.kr",
+        "url": "https://news.unist.ac.kr/unveiling-molecular-origami-a-breakthrough-in-dynamic-materials/"
+      },
+      {
+        "outlet": "labmanager.com",
+        "url": "https://www.labmanager.com/a-breakthrough-in-dynamic-materials-31526"
+      },
+      {
+        "outlet": "nanowerk.com",
+        "url": "https://www.nanowerk.com/spotlight/spotid=64213.php"
+      },
+      {
+        "outlet": "chemie.de",
+        "url": "https://www.chemie.de/news/1182328/molekulares-origami-ein-durchbruch-bei-dynamischen-materialien.html"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "doi": "10.1002/anie.202314148",
+    "title": "Increasing Chemical Diversity of B2N2 Anthracene Derivatives by Introducing Continuous Multiple Boron-Nitrogen Units",
+    "authors": "Jeong, S; Park, E.; Kim, J.; Park, S. B.; Kim, S. H.; Choe, W.; Kim, J.; Park, Y. S.",
+    "citation": "Angew. Chem. Int. Ed. 2023, e202314148",
+    "year": 2023,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1002/aenm.202300707",
+    "title": "Full-Hexacyanometallate Aqueous Redox Flow Batteries Exceeding 1.5 V in an Aqueous Solution",
+    "authors": "Jang, J.E.; Kim, R.A.; Jayasubramaniyan, S.; Lee, C.; Choi, J.; Lee, Y.; Kang, S.; Rye, J.; Lee, S.W.; Cho, J.; Lee, D.W.; Song, H.K.; Choe, W.; Seo, D.H.; Lee, H.W.",
+    "citation": "Adv. Energy Mater. 2023, 13, 2300707",
+    "year": 2023,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acsanm.3c00472",
+    "title": "Targeted Adsorptive Removal of Nonsteroidal Anti-inflammatory Drugs for Water Purification Using Nanoporous Zr-based Metal-Organic Framework Microcubes",
+    "authors": "Cho, H. J.; Kang, E.; Kim, S.; Yang, D. C.; Nam, J.; Jin, E.; Lee, J.; Choe, W.",
+    "citation": "ACS Appl. Nano Mater. 2023 6 7342-7350",
+    "year": 2023,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1016/j.trechm.2023.02.009",
+    "title": "Evolution of Zr Nodes in Metal-Organic Frameworks",
+    "authors": "Nam, D.; Kim, J.; Choe, W.",
+    "citation": "Trends Chem 2023 5 339-352",
+    "year": 2023,
+    "type": "article",
+    "coverage": [
+      {
+        "outlet": "EurekAlert",
+        "url": "https://www.eurekalert.org/news-releases/984973"
+      },
+      {
+        "outlet": "Phys.Org",
+        "url": "https://phys.org/news/2023-04-discovery-crucial-clue-carbon-neutral-porous.html"
+      },
+      {
+        "outlet": "UNIST",
+        "url": "https://news.unist.ac.kr/discovery-of-crucial-clue-to-accelerate-development-of-carbon-neutral-porous-materials/"
+      },
+      {
+        "outlet": "Mirage News",
+        "url": "https://www.miragenews.com/crucial-clue-found-to-speed-up-carbon-neutral-982655/"
+      },
+      {
+        "outlet": "Science Daily",
+        "url": "https://www.sciencedaily.com/releases/2023/04/230404114212.htm"
+      },
+      {
+        "outlet": "Kyungsang ilbo",
+        "url": "http://www.ksilbo.co.kr/news/articleView.html?idxno=966418"
+      },
+      {
+        "outlet": "asiae",
+        "url": "https://view.asiae.co.kr/article/2023040515075071318"
+      },
+      {
+        "outlet": "busan ilbo",
+        "url": "https://www.busan.com/view/busan/view.php?code=2023040510174531205"
+      },
+      {
+        "outlet": "patentnews",
+        "url": "https://www.e-patentnews.com/9427"
+      },
+      {
+        "outlet": "iusm",
+        "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1012330"
+      },
+      {
+        "outlet": "newsis",
+        "url": "https://newsis.com/view/?id=NISX20230405_0002254441&cID=10814&pID=10800"
+      },
+      {
+        "outlet": "heraldcorp",
+        "url": "http://news.heraldcorp.com/view.php?ud=20230405000498"
+      },
+      {
+        "outlet": "metroseoul",
+        "url": "https://www.metroseoul.co.kr/article/20230405500256"
+      },
+      {
+        "outlet": "ujeil",
+        "url": "http://www.ujeil.com/news/articleView.html?idxno=324772"
+      },
+      {
+        "outlet": "veritas-a",
+        "url": "http://www.veritas-a.com/news/articleView.html?idxno=452207"
+      },
+      {
+        "outlet": "betanews",
+        "url": "https://www.betanews.net/article/1403934"
+      },
+      {
+        "outlet": "ulsanpress",
+        "url": "https://www.ulsanpress.net/news/articleView.html?idxno=501847"
+      },
+      {
+        "outlet": "IT Times",
+        "url": "http://www.ittimes.com/news/articleView.html?idxno=1353"
+      },
+      {
+        "outlet": "Insight energy",
+        "url": "http://www.inenews.kr/news/articleView.html?idxno=3399"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "doi": "10.1002/smll.202300218",
+    "title": "Protein-precoated surface of metal-organic framework nanoparticles for targeted delivery",
+    "authors": "Oh, J. Y.; Choi, E.; Jana, B.; Go, E. M.; Jin, S.; Jin, E.; Lee, J.; Bae, J.-h.; Yang, G.; Kwak, S. K.; Choe, W.; Ryu, J.-H.",
+    "citation": "Small 2023, 2300218",
+    "year": 2023,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1002/smll.202300036",
+    "title": "Unveiling Hidden Zeolitic Imidazolate Frameworks Guided by Intuition-Based Geometrical Factors",
+    "authors": "Lee, S.; Nam, D.; Yang, D. C.; Choe, W.",
+    "citation": "Small 2023, 19, 2300036",
+    "year": 2023,
+    "type": "article",
+    "coverage": [
+      {
+        "outlet": "UNIST News Center",
+        "url": "https://news.unist.ac.kr/kor/20230302/"
+      },
+      {
+        "outlet": "Newsis",
+        "url": "https://www.newsis.com/view/?id=NISX20230302_0002210951"
+      },
+      {
+        "outlet": "Kyungsangilbo",
+        "url": "http://www.ksilbo.co.kr/news/articleView.html?idxno=963155"
+      },
+      {
+        "outlet": "Yonhap News Agency",
+        "url": "https://www.yna.co.kr/view/AKR20230302147900057"
+      },
+      {
+        "outlet": "Busan ilbo",
+        "url": "https://www.busan.com/view/busan/view.php?code=2023030212272864603"
+      },
+      {
+        "outlet": "metro",
+        "url": "https://www.metroseoul.co.kr/article/20230302500200"
+      },
+      {
+        "outlet": "The Korea Economic Daily",
+        "url": "https://www.hankyung.com/it/article/202303023341Y"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "doi": "10.1002/sstr.202200087",
+    "title": "Nanozyme based on Porphyrinic Metal-Organic Framework for Electrocatalytic CO2 Reduction",
+    "authors": "Lee, J.; Choi, H.; Mun, J.; Jin, E.; Lee, S.; Nam, J.; Umer, M.; Cho, J.; Lee, G.; Kwon, Y.; Choe, W.",
+    "citation": "Small Struct. 2023, 4, 2200087.",
+    "year": 2023,
+    "type": "article",
+    "note": "Inside Front Cover Art · Selected as WILEY Top Downloaded Article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acs.inorgchem.2c01171",
+    "title": "Understanding the Structural Collapse during Activation of Metal–Organic Frameworks with Copper Paddlewheels",
+    "authors": "Mohamed, S. A.; Kim, Y.; Lee, J.; Choe, W.; Kim, J.",
+    "citation": "Inorg. Chem. 2022, 61, 9702-9709.",
+    "year": 2022,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1038/s41467-022-30086-0",
+    "title": "Rapid access to polycyclic N-heteroarenes from unactivated, simple azines via a base-promoted Minisci-type annulation",
+    "authors": "Lee, L.; Kim, G.; Jeon, J.; Jeong, S.; Lee, S.; Park, J.; Lee, D.; Kwon, Y.; Seo, J.; Chun, J.; Kang, S.; Choe, W.; Rohde, J.; Hong, S.;",
+    "citation": "Nat Commun 13, 2421 (2022).",
+    "year": 2022,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acs.jcim.1c01297",
+    "title": "Mining Insights on Metal-Organic Framework Synthesis from Scientific Literature Texts",
+    "authors": "Park, H.; Kang, Y.; Choe, W.; Kim, J.",
+    "citation": "J. Chem. Inf. Model. 2022, 62, 5, 1190–1198",
+    "year": 2022,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1016/j.chempr.2022.02.008",
+    "title": "Topology-Guided Roadmap for Reticular Chemistry of Metal-Organic Polyhedra",
+    "authors": "Kim, J.; Choe, W.",
+    "citation": "Chem. 2022 8, 617-631",
+    "year": 2022,
+    "type": "article",
+    "coverage": [
+      {
+        "outlet": "Phys.org",
+        "url": "https://phys.org/news/2022-03-roadmap-functional-porous-materials.html"
+      },
+      {
+        "outlet": "EurekAlert",
+        "url": "https://www.eurekalert.org/news-releases/946024"
+      },
+      {
+        "outlet": "UNIST News Center",
+        "url": "http://news.unist.ac.kr/roadmap-for-finding-new-functional-porous-materials/"
+      },
+      {
+        "outlet": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2022/03/220310114309.htm"
+      },
+      {
+        "outlet": "AZO Materials",
+        "url": "https://www.azom.com/news.aspx?newsID=58510"
+      },
+      {
+        "outlet": "News Central Site",
+        "url": "https://newscentral.site/roadmap-for-finding-new-functional-porous-mat/"
+      },
+      {
+        "outlet": "Samachar Central",
+        "url": "https://samacharcentral.com/roadmap-for-finding-new-functional-porous-materials/"
+      },
+      {
+        "outlet": "MyDroll",
+        "url": "https://mydroll.com/roadmap-for-finding-new-functional-porous-materials/"
+      },
+      {
+        "outlet": "VERVE TIMES",
+        "url": "https://vervetimes.com/roadmap-for-finding-new-functional-porous-materials/"
+      },
+      {
+        "outlet": "TECHIAI",
+        "url": "https://techiai.com/roadmap-for-finding-new-functional-porous-materials/"
+      },
+      {
+        "outlet": "Channel969",
+        "url": "https://channel969.com/roadmap-for-locating-new-practical-porous-supplies/"
+      },
+      {
+        "outlet": "News Prepare",
+        "url": "https://newsprepare.com/2022/03/11/identifying-new-functional-porous-materials/"
+      },
+      {
+        "outlet": "Travors",
+        "url": "https://travors.com/healthandscience/roadmap-for-finding-new-functional-porous-materials/"
+      },
+      {
+        "outlet": "Get Articles Today",
+        "url": "https://getarticlestoday.com/identifying-new-functional-porous-materials/science/"
+      },
+      {
+        "outlet": "NH News",
+        "url": "https://news.nasahindi.com/2022/03/11/figuring-out-new-purposeful-porous-supplies/"
+      },
+      {
+        "outlet": "ZIMFOCUS",
+        "url": "https://www.zimfocus.co.zw/index.php/2022/03/11/researchers-present-an-outline-to-identify-new-functional-porous-materials-azom/"
+      },
+      {
+        "outlet": "Nanowerk",
+        "url": "https://www.nanowerk.com/nanotechnology-news2/newsid=60007.php"
+      },
+      {
+        "outlet": "Fuzzy Skunk",
+        "url": "https://fuzzyskunk.com/healthandscience/roadmap-for-finding-new-functional-porous-materials/"
+      },
+      {
+        "outlet": "Movieshere",
+        "url": "https://movieshere.movs.world/healthandscience/roadmap-for-finding-new-functional-porous-materials/"
+      },
+      {
+        "outlet": "News100",
+        "url": "https://news100.org/2022/03/10/roadmap-for-finding-new-functional-porous-materials/"
+      },
+      {
+        "outlet": "Essential News",
+        "url": "https://essentialcosmeticshop.com/researchers-present-an-outline-to-identify-new-functional-porous-materials/"
+      },
+      {
+        "outlet": "ZIPE-EDUCATION",
+        "url": "https://zipe-education.com/roadmap-for-finding-new-functional-porous-materials/"
+      },
+      {
+        "outlet": "gamersgrade",
+        "url": "https://gamersgrade.com/roadmap-for-finding-new-functional-porous-materials/"
+      },
+      {
+        "outlet": "Mirage",
+        "url": "https://www.miragenews.com/roadmap-for-finding-new-functional-porous-741056/"
+      },
+      {
+        "outlet": "Genius Interactive",
+        "url": "https://geniusinteractive.org/roadmap-for-locating-new-practical-porous-supplies/"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "doi": "10.1038/s42004-022-00633-3",
+    "title": "Synthesis of α,β-unsaturated ketones through nickel-catalysed aldehyde-free hydroacylation of alkynes",
+    "authors": "Rhlee, J. H.; Maiti, S.; Lee, J. W.; Lee, H. S.; Bakhtiyorzoda, I. A.; Lee, S.; Park, J.; Kang, S. J.; Kim, Y. S.; Seo, J. K.; Myung, K.; Choe, W.; Hong, S. Y.",
+    "citation": "Commun. Chem. 2022, 5, 13",
+    "year": 2022,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acs.inorgchem.1c02908",
+    "title": "Modulating Energetic Characteristics of Multicomponent 1D Coordination Polymers: Interplay of Metal-Ligand Coordination Modes",
+    "authors": "Cho, H.; Kim, Y.; Lee, S.; Kwon, K.; Yoo, H. W.; Moon, H. R.; Choe, W.",
+    "citation": "Inorg. Chem. 2022, 61, 1881−1887",
+    "year": 2022,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1002/ejic.202100757",
+    "title": "Tetrazole-Based Energetic Metal-Organic Frameworks:Impacts of Metals and Ligands on Explosive Properties",
+    "authors": "Cho, S.; Kim, Y.; Lee, S.; Cho, H; Park, J.; Hong, D. H.; Kwon, K.; Yoo, H. -W.; Choe, W.; Moon, H. R.",
+    "citation": "Eur. J. Inorg. Chem., 2022, e202100757.",
+    "year": 2022,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1039/D1CC04785J",
+    "title": "PN-doped tetraphenylnaphthalene: A straightforward synthetic strategy analogous to BN-annulation",
+    "authors": "Park, J.; Kim, S. J.; Kwon, H.; Jin, E.; Yoon, K.; Shadman, S.; Choe, W.; Kim, J.; Park, Y. S.",
+    "citation": "Chem. Commun., 2021,57, 12147-12150",
+    "year": 2021,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1039/9781839164934-00106",
+    "title": "Design of Porphyrinic Metal–Organic Frameworks",
+    "authors": "Lee, S.; Choe, W.",
+    "citation": "Porphyrin-based Supramolecular Architectures: From Hierarchy to Functions, RSC, 2022.",
+    "year": 2021,
+    "type": "book-chapter",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "신개념 다공성 고체, 금속-유기 다면체의 최신 현황과 전망",
+    "authors": "Kim, J.; Choe, W.",
+    "citation": "화학세계 (Korean Chemical Society Magazine), 2021, 61(11), 28-35.",
+    "year": 2021,
+    "type": "review",
+    "url": "http://ebook.kcsnet.or.kr/ecatalog5.php?Dir=174&catimage=",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acs.inorgchem.1c01890",
+    "title": "Impact of Zr6 Node in a Metal-Organic Framework for Adsorptive Removal of Antibiotics from Water",
+    "authors": "Cho, H.J.; Kang, E.; Kim, S.; Yang, D.C.; Nam, J.; Jin, E.; Choe, W.",
+    "citation": "Inorg. Chem. 2021, 60, 22, 16966–16976",
+    "year": 2021,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acsanm.1c01450",
+    "title": "Adsorptive Removal of Industrial Dye by Nanoporous Zr porphyrinic Metal-Organic Framework Microcubes",
+    "authors": "Jin, E.; Kim, J.; Nam, J.; Yang, D.C.; Jeong, H.; Kim, S.; Kang, E.; Cho, H.J.; Choe, W.",
+    "citation": "ACS Appl. Nano Mater. 2021, 4, 10, 10068-10076",
+    "year": 2021,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "상하수도에 존재하는 미량의약물질 모니터링 현황과 개선 방향",
+    "authors": "Kang, E.; Kong, B.; Choe, W.",
+    "citation": "과학기술정책, 2021, 4(1), 137-168",
+    "year": 2021,
+    "type": "review",
+    "url": "https://www.stepi.re.kr/common/reportContent/Download.do?reIdx=11&orignlFileNm=5._%ec%83%81%c2%b7%ed%95%98%ec%88%98%eb%8f%84%ec%97%90_%ec%a1%b4%ec%9e%ac%ed%95%98%eb%8a%94_%eb%af%b8%eb%9f%89%ec%9d%98%ec%95%bd%eb%ac%bc%ec%a7%88_%eb%aa%a8%eb%8b%88%ed%84%b0%eb%a7%81_%ed%98%84%ed%99%a9%ea%b3%bc_%ea%b0%9c%ec%84%a0_%eb%b0%a9%ed%96%a5(%ea%b0%95%ec%9d%80%ec%98%81%2c_%ea%b3%b5%eb%b3%b4%ea%b2%bd%2c_%ec%b5%9c%ec%9b%90%ec%98%81)_137-168.pdf&contentIdx=5&cateCont=A0511&fileStreCours=%2fupload%2freport%2f&streFileNm=d1285e29-f4b5-4a12-af24-a88c2c3dbcbf.pdf",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acs.inorgchem.1c00653",
+    "title": "Role of Zr6 Metal Nodes in Zr-Based Metal-Organic Frameworks for Catalytic Detoxification of Pesticides",
+    "authors": "Nam, D.; Kim, Y.; Kim, M.; Nam, J.; Kim, S.; Jin, E.; Lee, C. Y.; Choe, W.",
+    "citation": "Inorg. Chem. 2021, 60, 14, 10249-10256",
+    "year": 2021,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1016/j.matt.2021.04.027",
+    "title": "Multivariate Porous Platform Based on Metal-Organic Polyhedra with Controllable Functionality Assembly",
+    "authors": "Nam, D.; Kim, J.; Hwang, E.; Nam, J.; Jeong, H.; Kwon, T.-H.; Choe, W.",
+    "citation": "Matter. 2021, 4, 2460-2473",
+    "year": 2021,
+    "type": "article",
+    "coverage": [
+      {
+        "outlet": "eurekalert.org",
+        "url": "https://www.eurekalert.org/pub_releases/2021-05/unio-sbf052421.php"
+      },
+      {
+        "outlet": "azom.com",
+        "url": "https://www.azom.com/news.aspx?newsID=56191"
+      },
+      {
+        "outlet": "dailyadvent.com",
+        "url": "https://www.dailyadvent.com/news/eaf9164e694a6bde893f601ead40ce82-Synthetic-breakthrough-for-controlling-functional-group-assembly-over-chaotic-mixing"
+      },
+      {
+        "outlet": "unist.ac.kr",
+        "url": "https://news.unist.ac.kr/kor/210527-1/"
+      },
+      {
+        "outlet": "sedaily.com",
+        "url": "https://www.sedaily.com/NewsVIew/22MIVC3BI8"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "doi": "10.1039/D0CS00443J",
+    "title": "The Rise of Metal-Organic Polyhedra",
+    "authors": "Lee, S.; Jeong, H.; Nam, D.; Lah, M.; Choe, W.",
+    "citation": "Chem. Soc. Rev. 2021, 50, 528-555.",
+    "year": 2021,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1007/s12274-020-2830-9",
+    "title": "Discovery of Zr-Based Metal-Organic Polygon: Unveiling New Design Opportunities in Reticular Chemistry",
+    "authors": "Kim, J.; Nam, D.; Kitagawa, H.; Lim, D.-W.; Choe, W.",
+    "citation": "Nano Res. 2021, 14, 392–397.",
+    "year": 2021,
+    "type": "article",
+    "note": "Invited contribution to the Special Issue on the topic of \"Future Directions of Reticular Chemistry\"",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Metal-Organic Frameworks as Advanced Adsorbents for Pharmaceutical and Personal Care Products",
+    "authors": "Jin, E.; Lee, S.; Kang, E.; Kim Y.; Choe, W.",
+    "citation": "Coord. Chem. Rev. 2020. 425. 213526.",
+    "year": 2020,
+    "type": "article",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0010854519307180",
+    "featured": false
+  },
+  {
+    "doi": "10.1002/anie.202004049",
+    "title": "Unveiling 79-Year-Old Ixene and its BN-Doped Derivative",
+    "authors": "Pati, P. B.; Jin, E.; Kim, Y.; Kim, Y.; Mun, J.; Kim, S. J.; Kang, S. J.; Choe, W.; Lee, G.; Shin, H.-J.; Park, Y. S.",
+    "citation": "Angew. Chem. Int. Ed. 2020, 59, 14891–14895.",
+    "year": 2020,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1039/D0OB00579G",
+    "title": "Chemo- and Regioselective Click Reactions through Nickel-Catalyzed Azide–Alkyne Cycloaddition",
+    "authors": "Kim, W. G.; Baek, S.; Jeong, S. Y.; Nam, D.; Jeon, J. H.; Choe, W.; Baik, M.-H.; Hong, S. Y.",
+    "citation": "Org. Biomol. Chem. 2020, 18, 3374–3381",
+    "year": 2020,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Trivalent Copper and Indium Heterometallic Complex with Dithiocarbamate and Iodide Ligands",
+    "authors": "Lee, H.; Jung, S.; Cha, J.; Nam, D.; Choe, W.; Jung, D.",
+    "citation": "J. Mol. Struct. 2020, 1204. 127478.",
+    "year": 2020,
+    "type": "article",
+    "url": "https://www.sciencedirect.com/science/article/pii/S002228601931587X?via%3Dihub",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acsami.9b05736",
+    "title": "MOF X Biopolymer: Collaborative Combination of Metal-Organic Framework and Biopolymer for Advanced Anticancer Therapy",
+    "authors": "Kim, K.; Lee, S.; Jin, E.; Palanikumar, L.; Lee, J. H.; Kim, J. C.; Nam, J. S.; Kwon, T.-H.; Kwak, S. K.; Choe, W.; Ryu, J.-H.",
+    "citation": "ACS Appl. Mater. Interfaces 2019, 11, 27512-27520.",
+    "year": 2019,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1039/C9CC02819F",
+    "title": "Tuning of the flexibility in metal-organic frameworks based on pendant arm macrocycles",
+    "authors": "Jeoung, S.; Lee, S.; Lee, J. H.; Lee, S.; Choe, W.; Moon, D.; Moon, H. R.",
+    "citation": "Chem. Commun., 2019,55, 8832-8835.",
+    "year": 2019,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1039/C9SC00513G",
+    "title": "Formation of Trigons in a Metal-Organic Framework: The Role of Metal-Organic Polyhedron Subunits as Meta-Atoms",
+    "authors": "Lee, J.; Choi, J. S.; Jeong, N. C.; Choe. W.",
+    "citation": "Chem, Sci, 2019, 10, 6157-6161.",
+    "year": 2019,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acs.joc.9b00470",
+    "title": "Chemoselective Trifluoroethylation Reactions of Quinazolinones and Identification of Photostabiliy",
+    "authors": "Maiti, S.; Kim, J.; Park, J.-H.; Nam, D.; Lee, J.B.; Kim, Y,-J.; Kee, J.-M.; Seo, J. K.; Myung, K.; Rohde. J.-U.; Choe, W.; Kwon, O,-H.; Hong, S. Y.",
+    "citation": "J. Org. Chem. 2019, 84, 6737-6751.",
+    "year": 2019,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1126/sciadv.aav4119",
+    "title": "Metal-Organic Framework based on Hinged Cube Tessellation as Transformable Mechanical Metamaterial",
+    "authors": "Jin, E.; Lee, I. S.; Kim, D.; Lee, H.; Jang, W.-D.; Lah, M. S.; Min, S. K.; Choe, W.",
+    "citation": "Sci. Adv. 2019, 5, 5, eaav4119.",
+    "year": 2019,
+    "type": "article",
+    "coverage": [
+      {
+        "outlet": "mk.co.kr",
+        "url": "http://www.mk.co.kr/news/it/view/2019/05/310894"
+      },
+      {
+        "outlet": "heraldcorp.com",
+        "url": "http://biz.heraldcorp.com/view.php?ud=20190513000030"
+      },
+      {
+        "outlet": "dongascience.donga.com",
+        "url": "http://dongascience.donga.com/news/view/28633"
+      },
+      {
+        "outlet": "yna.co.kr",
+        "url": "https://www.yna.co.kr/view/AKR20190512017900057?input=1195m"
+      },
+      {
+        "outlet": "edaily.co.kr",
+        "url": "https://www.edaily.co.kr/news/read?newsId=01528486622488264&mediaCodeNo=257"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acsami.9b01026",
+    "title": "MOP X MOF: Collaborative Combination of Metal-Organic Polyhedra and Metal-Organic Framework for Proton Conductivity",
+    "authors": "Lee, J.; Lim, D.-W.; Dekura, S.; Kitagawa, H.; Choe. W.",
+    "citation": "ACS Appl. Mater. Interfaces 2019, 11, 12639-12646.",
+    "year": 2019,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1002/ajoc.201800399",
+    "title": "Organic Phototransistors Based on Self‐Assembled Microwires of n‐Type Distyrylbenzene Derivative",
+    "authors": "Lee, Y. H.; Shin, D.-S.; Kim, D. Y.; Nam, D.; Choe, W.; Hong, S. Y.; Oh, J. H.",
+    "citation": "Asian J. Org. Chem. 2018, 7, 2302-2308.",
+    "year": 2018,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1142/10616",
+    "title": "Postsynthetic Linker Exchange in Metal-Organic Frameworks",
+    "authors": "S. Lee, W. Choe*.",
+    "citation": "an invited book chapter in Elaboration and Applications of Metal-Organic Frameworks, World Scientific Publishers/Imperial College Press, 2018.",
+    "year": 2018,
+    "type": "book-chapter",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acsami.7b19349",
+    "title": "Molecular Engineered Safer Organic Battery through the Incorporation of Flame Retarding Organophosphonate Moiety",
+    "authors": "Lee, H. H.; Nam, D.; Kim, C.-K.; Kim, K.; Lee, Y.; Ahn, Y. J.; Lee, J. B.; Kwak, J. H.; Choe, W.; Choi. N.-S.; Hong, S. Y.",
+    "citation": "ACS Appl. Mater. Interfaces 2018, 10, 10096.",
+    "year": 2018,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/acsami.7b18836",
+    "title": "Porous Zr6L3 Metallocage with Synergetic Binding Centers for CO2",
+    "authors": "Lee, S.; Lee, J. H.; Kim, J. C.; Lee, S.; Kwak, S. K.; Choe, W.",
+    "citation": "ACS Appl. Mater. Interfaces 2018, 10, 8685.",
+    "year": 2018,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1039/C7SC03847J",
+    "title": "Cross-linking Zr-based Metal-Organic Polyhedra via Postsynthetic Polymerization",
+    "authors": "Nam, D.; Huh, J.; Lee, J.; Kwak, J. H.; Jeong, H. Y.; Choi, K.; Choe, W.",
+    "citation": "Chem. Sci. 2017, 8, 7765.",
+    "year": 2017,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "다공성물질의 형태 변화 : 최근 연구 동향과 향후 전망",
+    "authors": "Lee, J. Y.; Choe, W.",
+    "citation": "화학세계 (Korean Chemical Society Magazine) 2017, May issue",
+    "year": 2017,
+    "type": "review",
+    "url": "http://ebook.kcsnet.or.kr/ecatalog5.php?Dir=118&catimage=",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/jacs.7b06338",
+    "title": "Nickel-Catalyzed Azide–Alkyne Cycloaddition To Access 1,5-Disubstituted 1,2,3-Triazoles in Air and Water",
+    "authors": "Kim, W. G.; Kang, M. E.; Lee, J. B.; Jeon, M. H.; Lee, S.; Lee, J.; Choi, B.; Cal, P. M. S. D.; Kang, S.; Kee, J.-M.; Bernardes, G. J. L.; Rohde, J.-U.; Choe, W.; Hong, S. Y.",
+    "citation": "J. Am. Chem. Soc. 2017, 139, (35) 12121.",
+    "year": 2017,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1002/anie.201700405",
+    "title": "An Annulative Synthetic Strategy for Building Triphenylene Frameworks by Multiple C-H Bond Activations",
+    "authors": "Mathew, B. P.; Yang, H. J.; Kim, J.; Lee, J. B.; Kim, Y.-T.; Lee, S.; Lee, C. Y.; Choe, W.; Myung, K.; Park, J.-U.; Hong, S. Y.",
+    "citation": "Angew. Chem. Int. Ed. 2017, 56, 5007-5011.",
+    "year": 2017,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1038/ncomms14070",
+    "title": "Evolution of form in metal-organic frameworks",
+    "authors": "Lee, J. Y.; Kwak, J. H.; Choe, W.",
+    "citation": "Nat. Commun. 2017. 8, 14070.",
+    "year": 2017,
+    "type": "article",
+    "coverage": [
+      {
+        "outlet": "hankookilbo.com",
+        "url": "http://www.hankookilbo.com/m/v/46838618585f4b94ae15ca90a496b9c0"
+      },
+      {
+        "outlet": "donga.com",
+        "url": "http://edu.donga.com/?p=article&ps=view&at_no=20170105105228593264"
+      },
+      {
+        "outlet": "unist.ac.kr",
+        "url": "http://news.unist.ac.kr/kor/20170105-01/"
+      },
+      {
+        "outlet": "gukjenews.com",
+        "url": "http://www.gukjenews.com/news/articleView.html?idxno=626039"
+      },
+      {
+        "outlet": "veritas-a.com",
+        "url": "https://www.veritas-a.com:448/news/articleView.html?idxno=71511"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "doi": "10.1039/C2CE25545F",
+    "title": "Stepwise Pillar Insertion into Metal-Organic Frameworks: A Sequential Self-Assembly Approach",
+    "authors": "Burnett, B. J.; Choe, W.",
+    "citation": "Cryst EngComm. 2012, 14, 6129.",
+    "year": 2012,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1039/C2CE06692K",
+    "title": "Recent advances in porphyrinic metal–organic frameworks: materials design, synthetic strategies, and emerging applications",
+    "authors": "Burnett, B. J.; Choe, W.",
+    "citation": "Cryst EngComm. 2012. 14, 3839 (Invited).",
+    "year": 2012,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1039/C2DT12103D",
+    "title": "Sequential Self-Assembly in Metal-Organic Frameworks",
+    "authors": "Burnett, B. J.; D.; Barron, P. M.; Choe, W.",
+    "citation": "Dalton Trans., 2012,41, 3889 (Invited).",
+    "year": 2012,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/ja2032822",
+    "title": "“Nanoscale Lattice Fence” in a Metal–Organic Framework: Interplay between Hinged Topology and Highly Anisotropic Thermal Response",
+    "authors": "DeVries, L. D.; Barron, P. M.; Hurley, E. P.; Hu, C,; Choe ,W.",
+    "citation": "J. Am. Chem. Soc., 2011, 133 (38), 14848",
+    "year": 2011,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/ja201911v",
+    "title": "Stepwise Synthesis of Metal–Organic Frameworks: Replacement of Structural Organic Linkers",
+    "authors": "Burnett, B. J.; Barron, P. M.; Hu, C.; Choe, W.",
+    "citation": "J. Am. Chem. Soc. 2011, 133, 9984.",
+    "year": 2011,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/ic101459j",
+    "title": "A Bioinspired Synthetic Approach for Building Metal−Organic Frameworks with Accessible Metal Centers",
+    "authors": "Barron, P. M.; Wray, C. A.; Hu, C.; Guo, Z.; Choe, W.",
+    "citation": "Inorg. Chem, 2010, 49, 10217.",
+    "year": 2010,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/jp1012957",
+    "title": "Self-Assembly and Properties of Nonmetalated Tetraphenyl-Porphyrin on Metal Substrates",
+    "authors": "Rojas, G.; Chen. X.; Bravo, C.; Kim, J.; Kim, J. –S.; Dowben, P.; Gao, Y.; Zeng, X.C.; Choe, W.; Enders, A. J.",
+    "citation": "Phys. Chem. C. 2010, 114, 9408.",
+    "year": 2010,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/cg900816h",
+    "title": "An Interdigitated Metalloporphyrin Framework: Two-Dimensional Tessellation, Framework Flexibility, and Selective Guest Accommodation",
+    "authors": "Choi, E.-Y.; DeVries, L. D.; Novotny, R. W.; Hu, C.; Choe, W.",
+    "citation": "Cryst. Growth Des. 2010, 10, 171.",
+    "year": 2010,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/ic9009916",
+    "title": "Metal−Organic Framework Assembled from T-Shaped and Octahedral Nodes: A Mixed-Linker Strategy To Create a Rare Anatase TiO2 Topology",
+    "authors": "Verduzco, J. M.; Chung, H.; Hu, C.; Choe, W.",
+    "citation": "Inorg. Chem. 2009, 48, 9060.",
+    "year": 2009,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/cg900220g",
+    "title": "Structural Variation in Porphyrin Pillared Homologous Series: Influence of Distinct Coordination Centers for Pillars on Framework Topology",
+    "authors": "Chung, H.; Barron, P. M.; Novotny, R. W.; Son, H.-T.; Hu, C.; Choe, W.",
+    "citation": "Cryst. Growth Des. 2009, 9, 3327.",
+    "year": 2009,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/cg801267m",
+    "title": "Highly Tunable Heterometallic Frameworks Constructed from Paddle-Wheel Units and Metalloporphyrins",
+    "authors": "Barron, P. M; Son, H. –T.",
+    "citation": "Cryst. Growth Des. 2009, 9, 1960.",
+    "year": 2009,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1021/ic801677y",
+    "title": "Pillared Porphyrin Homologous Series: Intergrowth in Metal−Organic Frameworks",
+    "authors": "Choi, E.-Y. Barron, P. M.; Novotny, R. W. Son, H. –T.; Hu, C.; Choe, W.",
+    "citation": "Inorg. Chem. 2009, 48, 426.",
+    "year": 2009,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1039/B819707P",
+    "title": "Highly tunable metal–organic frameworks with open metal centers",
+    "authors": "Choi, E.-Y.; Wray, C. A.; Hu, C.; Choe, W.",
+    "citation": "CrystEngComm, 2009, 11, 553.",
+    "year": 2009,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1007/s10870-008-9474-z",
+    "title": "Classification of Structural Motifs in Porphyrinic Coordination Polymers Assembled from Porphyrin Building Units, 5,10,15,20-Tetrapyridylporphyrin and Its Derivatives",
+    "authors": "DeVries, L. D; Choe, W.",
+    "citation": "J. Chem. Crystallogr. 2009, 39, 229.",
+    "year": 2009,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": "10.1039/B720035H",
+    "title": "A mixed-linker porphyrin framework with CdI2-type topology",
+    "authors": "Choi, E. –Y.; Barron, P. M.; Novotny, R. W.; Hu, C.; Kwon, Y.-K.; Choe, W.",
+    "citation": "CrystEngComm.2008, 10, 824.",
+    "year": 2008,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Hollow and Solid Spherical Magnetostrictive Particulate Composites",
+    "authors": "Nersessian, N.; Or, S. W.; Carman,* G. P.; Choe, W.; Radousky, H. B.",
+    "citation": "J. Appl. Phys. 2004, 96(6), 3362.",
+    "year": 2004,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Forced Volume Magnetostriction in Composite Gd5Si2Ge2",
+    "authors": "Nersessian, N.; Or, S. W.; Carman,* G. P.; McCall, S.; Choe, W.; Radousky, H. B.; Pecharsky, V. K.; Pecharsky, A. O.",
+    "citation": "Proceedings of SPIE-The International Society for Optical Engineering 2004, 5387, 64.",
+    "year": 2004,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Gd5Si2Ge2 Composite for Magnetostrictive Actuator Applications",
+    "authors": "Nersessian, N.; Or, S. W.; Carman,* G. P.; McCall, S. K.; Choe, W.; Radousky, H. B.; McElfresh, M. W.; Pecharsky, V. K.; Pecharsky, A.O.",
+    "citation": "Appl. Phys. Lett. 2004, 84(23), 4801.",
+    "year": 2004,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Temperature- and Magnetic-Field-Induced Phase Transformation in Bulk and Composite Gd5Si2Ge2",
+    "authors": "Nersessian, N.; Or, S. W.; Carman,* G. P.; Choe, W.; Radousky, H. B.; Pecharsky, V. K.; Pecharsky, A. O.",
+    "citation": "Proceedings of SPIE-The International Society for Optical Engineering 2003, 5053, 25.",
+    "year": 2003,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Phase Transformation Driven by Valence Electron Concentration: Tuning the Interslab Bond Distances in Gd5GaxGe4-x",
+    "authors": "Mozharivskyj, Y.; Choe, W.; Pecharsky, A. O.; Miller,* G. J.",
+    "citation": "J. Am. Chem. Soc. 2003, 125, 15183.",
+    "year": 2003,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Nanoscale Zippers in Gd5(SixGe1-x)4: Symmetry and Chemical influences on the Molecular Zipping Action",
+    "authors": "Choe, W.; Miller,* G. J.; Pecharsky, A. O.",
+    "citation": "Inorg. Chem. 2003, 42, 8223.",
+    "year": 2003,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Anisotropy and Large Magnetoresistance in the Narrow-Gap Semiconductor FeSb2",
+    "authors": "Petrovic, C.; Kim, J. W.; Bud'ko, S. L.; Goldman, A. I.; Canfield,* P. C.; Choe, W.; Miller, G. J.",
+    "citation": "Phys. Rev. B 2003, 67, 155205.",
+    "year": 2003,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Nanoscale Zippers in Crystalline Solids: Structural Variation in the Magnetocaloric Material Gd2Si1.5Ge2.5",
+    "authors": "Choe, W.; Miller,* G. J.; Meyers, J.; Chumbley, S.",
+    "citation": "Chem. Mater. 2003, 15, 1413.",
+    "year": 2003,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Gd2AlGe2: An Almost Zintl Phase and a New Stacking Variant of the W2CoB2 Type",
+    "authors": "Choe, W.; McWhoter, S.; Miller,* G. J.",
+    "citation": "Z. Anorg. Alleg. Chem. 2002, 628, 1575.",
+    "year": 2002,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Structure and Bonding around the Zintl Border",
+    "authors": "Miller,* G. J.; Lee, C.-S.; Choe, W.",
+    "citation": "In Inorganic Chemistry Highlights, VCH, 2002.",
+    "year": 2002,
+    "type": "book-chapter",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Microstructural Analysis of Twinned Beta-Gd5Si2Ge2",
+    "authors": "Meyers, J.; Chumbley,* S.; Choe, W.; Miller, G. J.",
+    "citation": "Phy. Rev. B 2002, 66, 012106",
+    "year": 2002,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Crystal Structure and Magnetism of Gd2MgGe2",
+    "authors": "Choe, W.; Levin, E. M.; Miller,* G. J.",
+    "citation": "J. Alloys Compd. 2001, 329, 121.",
+    "year": 2001,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Making and Breaking Covalent Bonds across the Magnetic Transition in the Giant Magnetocaloric Material Gd5Si2Ge2",
+    "authors": "Choe, W.; Pecharsky,* V. K.; Miller, G. J.; Pecharsky, A. O.; Gschneidner, K. A. Jr.; Young, V. G. Jr.",
+    "citation": "Phy. Rev. Lett. 2000, 84, 4617.",
+    "year": 2000,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Persistent Honeycomb Structures in Porus and Other Two Component Solids",
+    "authors": "Kiang, Y. –H.; Lee,* S.; Xu, Z.; S. Choe, W.; Gardner, G. B.",
+    "citation": "Adv. Mater. 2000, 12, 767.",
+    "year": 2000,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Coordination Networks of C3v and C2v Phenylacetylene Nitrile and Silver(I) Salts: Interplay of Ligand Symmetry and Molecular Dipole moments in the Solid State",
+    "authors": "Choe, W.; Xu, Z.; Kiang, Y. –H.; Lee,* S.",
+    "citation": "Chem. Mater. 1999, 11, 1776.",
+    "year": 1999,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Synthesis and Structure of Three Copper Tellurides: BaDyCuTe3, K1.5Dy2Cu2.5Te5, and Acentric K0.5Ba0.5DyCu1.5Te3",
+    "authors": "Huang, F.; Choe, W.; Lee,* S.",
+    "citation": "Chem. Mater. 1998, 10, 1320.",
+    "year": 1998,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Synthesis and Structure of New Cd-Bi-S Homologous Series: A Study in Intergrowth and the Control of Twinning Patterns",
+    "authors": "Choe, W.; Lee,* S.; O'Connell, P.; Covey, A.",
+    "citation": "Chem. Mater. 1997, 9, 2025.",
+    "year": 1997,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Large Porous Organic and Coordination Extended Solids",
+    "authors": "Venkataraman, D.; Gardner, G.; Covey, A.; Rudalevige, T.; Choe, W.; Wu, Z.; Zhang, J.; Moore, J. S.; Lee,* S.",
+    "citation": "Polym. Prepr. (Am. Chem. Soc., Div. Polym. Chem.) 1995, 36(1), 556.",
+    "year": 1995,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "A Spectroscopic Study on the Existence of Copper(3+) or Peroxide in the Superconducting YBa2Cu3-xCoxO7 phase",
+    "authors": "Choy,* J. H.; Choe, W. Y.; Jung, D. Y.",
+    "citation": "J. Phys. Chem. Solids 1991, 52(3), 545.",
+    "year": 1991,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Preparation, Structure, and Photoemission Studies on the High Temperature Superconductor YBa2Cu3-xNixO7",
+    "authors": "Choy,* J. H.; Choe, W. Y.",
+    "citation": "Bull. Korean Chem. Soc. 1990, 11, 379.",
+    "year": 1990,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Preparation of 90 K Superconductor Yttrium Barium Copper Oxide, YBa2Cu3O7 via Oxide Precursors Barium Copper Oxide (BaCuO2) and Yttrium Copper Oxide, Y2Cu2O5",
+    "authors": "Choy,* J. H.; Choe, W. Y.; Choi, Q. W.",
+    "citation": "Mater. Res. Bull. 1989, 24, 867.",
+    "year": 1989,
+    "type": "article",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Determination of the Copper Valency and the Oxygen Deficiency in the High-Tc Superconductor Yttrium Barium Copper Oxide (YBa2Cu3O7)",
+    "authors": "Choy,* J. H.; Choi, S. Y.; Byeon, S. H.; Chun, S. H.; Hong, S. T.; Jung, D. Y.; Choe, W. Y.; Park, Y. W.",
+    "citation": "Bull. Korean Chem. Soc. 1988, 9, 289.",
+    "year": 1988,
+    "type": "article",
+    "featured": false
+  }
+]

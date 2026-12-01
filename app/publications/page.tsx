@@ -82,14 +82,14 @@ export default function PublicationsPage() {
           ) : (
             <>
               {publicationCovers.length > 0 && (
-                <div className="covers" aria-label="Cover art">
+                <div className="covers" aria-label="Featured papers">
                   {publicationCovers.map((c) =>
                     c.url ? (
                       <a key={c.image} href={c.url}>
-                        <img src={c.image} alt="Journal cover featuring Choe Group research" loading="lazy" />
+                        <img src={c.image} alt="First page of a featured paper" loading="lazy" />
                       </a>
                     ) : (
-                      <img key={c.image} src={c.image} alt="Journal cover featuring Choe Group research" loading="lazy" />
+                      <img key={c.image} src={c.image} alt="First page of a featured paper" loading="lazy" />
                     ),
                   )}
                 </div>

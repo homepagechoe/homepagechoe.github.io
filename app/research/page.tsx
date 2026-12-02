@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { research } from '@/lib/content';
+import { research, site } from '@/lib/content';
 import PageHeader from '../components/PageHeader';
 
 export const metadata: Metadata = { title: 'Research' };
@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: 'Research' };
 export default function ResearchPage() {
   return (
     <>
-      <PageHeader title="Research" intro="Physical AI for Transformative Materials Discovery" />
+      <PageHeader title="Research" intro={site.tagline} />
       {research.overviewImage && (
         <section className="section">
           <div className="container">

@@ -1205,6 +1205,18 @@ address {
   }
 }
 
+/* No blinking text caret where someone clicks on plain text (it shows when the
+   browser's caret browsing is on). The site has no text fields; any added later keep theirs. */
+body {
+  caret-color: transparent;
+}
+
+input,
+textarea,
+[contenteditable='true'] {
+  caret-color: auto;
+}
+
 /* ---------------------------------------------------------------------------
    Home: a 3D framework behind the content (app/components/home). The camera
    dives into the crystal and flies along a channel as the page scrolls.

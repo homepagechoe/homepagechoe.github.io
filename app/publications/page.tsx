@@ -1,6 +1,9 @@
 import type { Metadata } from 'next';
 import {
   publications,
+  submittedPublications,
+  acceptedPublications,
+  publishedPublications,
   publicationCovers,
   publicationByDoi,
   groupByYear,
@@ -17,17 +20,31 @@ const typeLabel: Record<PublicationType, string | null> = {
   review: 'Review',
   'book-chapter': 'Book chapter',
   preprint: 'Preprint',
-  submitted: 'Submitted',
+  submitted: null, // shown under their own headings
+  accepted: null,
 };
+
+// Journal name for papers without a figure, e.g. "J. Appl. Phys." from "J. Appl. Phys. 2004, 96(6), 3362."
+function journalOf(citation: string) {
+  const text = citation.replace(/^(an invited book chapter in|in)\s+/i, '');
+  const cut = text.search(/\b(19|20)\d\d\b/);
+  const name = (cut > 0 ? text.slice(0, cut) : text).replace(/[\s,;:]+$/, '');
+  return name.length > 44 ? `${name.slice(0, 42).trim()}…` : name;
+}
 
 function PubItem({ p }: { p: Publication }) {
   const href = p.doi ? `https://doi.org/${p.doi}` : p.url;
   return (
-    <li className={p.image ? 'has-img' : undefined}>
-      {p.image && (
+    <li className="has-img">
+      {p.image ? (
         <a className="pub-img" href={href ?? p.image}>
           <img src={p.image} alt="" loading="lazy" />
         </a>
+      ) : (
+        <span className="pub-img pub-tile" aria-hidden="true">
+          <span className="pub-tile-journal">{journalOf(p.citation)}</span>
+          <span className="pub-tile-year">{p.year}</span>
+        </span>
       )}
       <div className="pub-body">
       {typeLabel[p.type] && <span className="tag">{typeLabel[p.type]}</span>}
@@ -36,6 +53,11 @@ function PubItem({ p }: { p: Publication }) {
       {p.citation && (
         <p className="small muted">
           <em>{p.citation}</em>
+          {p.preprint && (
+            <>
+              . {p.preprint.label}: <a href={p.preprint.url}>{p.preprint.id}</a>
+            </>
+          )}
           {p.doi && <span className="doi"> · DOI {p.doi}</span>}
         </p>
       )}
@@ -72,19 +94,38 @@ function PubItem({ p }: { p: Publication }) {
   );
 }
 
+function PubBlock({ id, title, list }: { id: string; title: string | number; list: Publication[] }) {
+  return (
+    <div id={id} className="year-block">
+      <h2 className="year">
+        {title} <span className="count">{list.length}</span>
+      </h2>
+      <ol className="pub-list">
+        {list.map((p) => (
+          <PubItem key={p.doi ?? p.title} p={p} />
+        ))}
+      </ol>
+    </div>
+  );
+}
+
 export default function PublicationsPage() {
-  const byYear = groupByYear(publications);
-  const withDoi = publications.filter((p) => p.doi).length;
+  // Submitted, then accepted, then the published papers by year.
+  const pending = [
+    { id: 'submitted', title: 'Submitted', list: submittedPublications },
+    { id: 'accepted', title: 'Accepted', list: acceptedPublications },
+  ].filter((g) => g.list.length > 0);
+  const byYear = groupByYear(publishedPublications);
 
   return (
     <>
       <PageHeader
         title="Publications"
-        intro={`${publications.length} publications, newest first. ${withDoi} are linked by DOI.`}
+        intro={`${publications.length} publications: ${submittedPublications.length} submitted, ${acceptedPublications.length} accepted and ${publishedPublications.length} published, newest first.`}
       />
       <section className="section">
         <div className="container">
-          {byYear.length === 0 ? (
+          {publications.length === 0 ? (
             <Pending file="data/publications.json" what="The publication list" />
           ) : (
             <>
@@ -108,23 +149,22 @@ export default function PublicationsPage() {
                 </section>
               )}
               <nav className="year-jump" aria-label="Jump to year">
+                {pending.map((g) => (
+                  <a key={g.id} href={`#${g.id}`}>
+                    {g.title}
+                  </a>
+                ))}
                 {byYear.map(([year]) => (
                   <a key={year} href={`#y${year}`}>
                     {year}
                   </a>
                 ))}
               </nav>
+              {pending.map((g) => (
+                <PubBlock key={g.id} {...g} />
+              ))}
               {byYear.map(([year, list]) => (
-                <div key={year} id={`y${year}`} className="year-block">
-                  <h2 className="year">
-                    {year} <span className="count">{list.length}</span>
-                  </h2>
-                  <ol className="pub-list">
-                    {list.map((p) => (
-                      <PubItem key={p.doi ?? p.title} p={p} />
-                    ))}
-                  </ol>
-                </div>
+                <PubBlock key={year} id={`y${year}`} title={year} list={list} />
               ))}
             </>
           )}

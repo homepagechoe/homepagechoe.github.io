@@ -26,7 +26,7 @@ function HighlightCard({ h, i }: { h: Highlight; i: number }) {
       </span>
     </>
   );
-  const cls = `h-highlight reveal${h.tag === 'Cover' ? ' is-cover' : ''}`;
+  const cls = `h-highlight reveal${h.tall ? ' is-cover' : ''}`;
   return h.url ? (
     <a href={h.url} className={cls} style={delay(i + 1)}>
       {body}

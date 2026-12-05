@@ -30,7 +30,7 @@ The Wix "More" menu is gone: Polyview and X are footer links; the Twitter Feed p
 ## Where content lives
 Content is kept out of the components, in `data/`. Types for every file are in `lib/content.ts`; pages import from there.
 - `site.json` — name, tagline, affiliation, contact (with `photo`, shown as a circle), join-us text, footer links
-- `home.json` — intro text, `highlights` (cards next to the intro: the Nature Materials cover, the Nobel collection)
+- `home.json` — intro text, `highlights` (cards next to the intro: the group's cover art, the Nobel collection; `tall: true` for a portrait image)
 - `research.json` — research themes
 - `team/professor.json` — affiliations, office, links, appointments, education, awards
 - `team/members.json` — one flat list; each person has a `group`:
@@ -58,7 +58,7 @@ It runs when that file changes. To add a new image normally, just commit it unde
 
 ## Home page: 3D framework
 `app/page.tsx` wraps the content in `app/components/home/HomeExperience.tsx`, which loads `mof-scene.ts` (three.js) on demand.
-- The scene is a pillared layered MOF after the Nature Materials cover: square-grid layers, pillars, white guest spheres.
+- The scene is a pillared layered MOF after the group's cover art (fluidic actuation paper): square-grid layers, pillars, white guest spheres.
 - Scroll drives the camera: from outside the crystal (hero) it dives into an interlayer channel during the first screen,
   then flies along it. The framework repeats along z, so the channel never ends.
 - Clicking a link to another page from Home plays a "warp" down the channel; `app/components/RouteFade.tsx` (in the layout)
@@ -67,7 +67,8 @@ It runs when that file changes. To add a new image normally, just commit it unde
 - Only Home has these effects; other pages are plain. Keep text on Home inside `.glass` panels so it stays readable.
 
 ## Colors
-The palette comes from the group's Nature Materials cover (Dec 2026): tokens are at the top of `app/globals.css`
+The palette comes from the group's cover art for the fluidic-actuation paper (Nat. Mater., accepted). It is the group's own
+artwork, not an official journal cover: never add a journal masthead to it. Tokens are at the top of `app/globals.css`
 (`--night`, `--accent`, `--steel`, `--ice`, …). Text tokens meet WCAG AA contrast; keep it that way when adjusting.
 
 ### Publication schema
@@ -82,13 +83,21 @@ The palette comes from the group's Nature Materials cover (Dec 2026): tokens are
   "note": "optional, e.g. Inside Front Cover Art",
   "noteUrl": "optional link for the note",
   "url": "optional, only when there is no DOI",
+  "preprint": { "label": "Preprint", "id": "10.26434/chemrxiv-…", "url": "https://doi.org/…" },
   "coverage": [{ "outlet": "phys.org", "url": "https://…" }],
   "featured": false
 }
 ```
-- Migrated from the Wix site on 2026-12-02: 103 entries (1988–2026); 31 have no DOI (pre-2009 papers, Korean articles, submitted manuscripts).
+- Migrated from the Wix site on 2026-12-02: 103 entries (1988–2026); 31 had no DOI (pre-2009 papers, Korean articles, submitted manuscripts).
+  2026-12-05: 105 entries; the 22 papers from 1988–2004 still have no figure.
 - `doi` is the unique key; never add two entries with the same DOI.
-- `type`: `article` | `review` | `book-chapter` | `preprint` | `submitted`.
+- `type`: `article` | `review` | `book-chapter` | `preprint` | `submitted` | `accepted`.
+- Order on the page: **Submitted** first, then **Accepted**, then the published papers by year (newest first).
+  When a paper is published, change `type` to `article`, add the DOI and the citation.
+- `preprint` is shown after the citation as "{label}: {id}" with a link, e.g. "Nat. Mater. 2026, accepted. Preprint: 10.26434/…".
+- Authors: † marks co-first authors and * corresponding authors, as the group writes them.
+- `image` is the figure on the left. Without one, the page shows a tile with the journal and year; replace it with a real
+  figure (TOC graphic or Fig. 1) when one is available.
 - `featured: true` puts the paper on the home page (keep it to 3).
 - Exclude Angewandte German-edition duplicates (`10.1002/ange.*`) when the `anie` DOI exists.
 

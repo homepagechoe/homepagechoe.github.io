@@ -7,11 +7,12 @@
   "ledBy": "Led by Prof. Wonyoung Choe (UNIST).",
   "highlights": [
     {
-      "tag": "Cover",
-      "title": "Nature Materials, December 2026",
-      "caption": "Solvent-driven actuation — cover art by the Choe Group",
-      "image": "/images/home/nature-materials-2026-12.jpg",
-      "url": null
+      "tag": "Cover art",
+      "tall": true,
+      "title": "Fluidic actuation in a 2D-connected metal–organic framework",
+      "caption": "Nat. Mater. 2026, accepted · Art by the Choe Group",
+      "image": "/images/home/fluidic-actuation-cover-art.jpg",
+      "url": "https://doi.org/10.26434/chemrxiv-2025-4dtb2"
     },
     {
       "tag": "Highlight",

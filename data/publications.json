@@ -1,9 +1,35 @@
 [
   {
     "doi": null,
-    "title": "Realizing a Long-Missing Uniform Tiling in Metal-Organic Frameworks via Node-Linker Matching",
-    "authors": "Lee, H.K.; Nam, J.; Lee, J.H.; Jang, S.Y.; Moon. D.; Kim, M.; Choe, W.; Moon, H.R.",
-    "citation": "Nature Communications Accepted.",
+    "title": "The Rise of Zirconium Metal–Organic Polyhedra",
+    "authors": "Nam, J.†; Kim, S.†; Ju, E.; Moon, S.; Choe, W.*",
+    "citation": "Submitted",
+    "year": 2026,
+    "type": "submitted",
+    "url": "https://arxiv.org/abs/2611.18217",
+    "preprint": {
+      "label": "Preprint is available in arXiv",
+      "id": "2611.18217",
+      "url": "https://arxiv.org/abs/2611.18217"
+    },
+    "image": "/images/publications/arxiv-2611.18217.jpg",
+    "featured": false
+  },
+  {
+    "doi": null,
+    "title": "Solvent-driven thermal expansion in a metal–organic framework",
+    "authors": "Nam, J.; Choe, W.",
+    "citation": "Nat. Mater. 2026, accepted (Research briefing)",
+    "year": 2026,
+    "type": "accepted",
+    "image": "/images/publications/research-briefing-2026.svg",
+    "featured": false
+  },
+  {
+    "doi": "10.1038/s41467-026-79603-5",
+    "title": "Realizing a long-missing uniform tiling in metal-organic frameworks via node-linker matching",
+    "authors": "Lee, H.K.†; Nam, J.†; Lee, J.H.†; Jang, S.Y.; Moon, D.*; Kim, M.*; Choe, W.*; Moon, H.R.*",
+    "citation": "Nat. Commun. 2026.",
     "year": 2026,
     "type": "article",
     "image": "/images/publications/6111b0c33ce8417c84bf8329df2f41b8.jpg",
@@ -31,21 +57,28 @@
   },
   {
     "doi": null,
-    "title": "Fluidic Actuation in a 2D Metal–Organic Framework",
-    "authors": "Jin, E.; Nam, J.; Kim, J.C.; Kang, H.; Lee, J.H.; Kim, J.K.; Kim, C.U.; Kwak, S.K.; Choe, W.",
-    "citation": "Submitted. Preprint is available in ChemRxiv",
+    "title": "Fluidic actuation in a 2D-connected metal–organic framework",
+    "authors": "Jin, E.†; Nam, J.†; Kim, J.C.; Han, S.-P.; Lee, C.; Kang, H.; Lee, J.H.; Kim, J.K.; Kim, S.; Bon, V.; Kaskel, S.; Kim, C.U.; Kwak, S.K.*; Choe, W.*",
+    "citation": "Nat. Mater. 2026, accepted",
     "year": 2026,
-    "type": "submitted",
-    "image": "/images/publications/47b0c08d881d4b25952e219343bc9657.png",
+    "type": "accepted",
+    "url": "https://doi.org/10.26434/chemrxiv-2025-4dtb2",
+    "preprint": {
+      "label": "Preprint",
+      "id": "10.26434/chemrxiv-2025-4dtb2",
+      "url": "https://doi.org/10.26434/chemrxiv-2025-4dtb2"
+    },
+    "image": "/images/publications/fluidic-actuation-cover-art.jpg",
     "featured": false
   },
   {
     "doi": "10.1038/s41467-026-77602-0",
     "title": "A programmable organosulfate platform for concurrent molecular sequence and topology control",
     "authors": "Kim, M.P.; Ok, Y.G.; Kayal, S.; Kim, J.: Ju, E.; Hwang, C.; Lee, W.; Choe. W., Chun, J.H.; Yu, Y.; Hong, S.Y.",
-    "citation": "Nat. Commun. 2026.",
+    "citation": "Nat. Commun. 2026, 17, 10709.",
     "year": 2026,
     "type": "article",
+    "image": "/images/publications/s41467-026-77602-0-fig1.png",
     "featured": false
   },
   {

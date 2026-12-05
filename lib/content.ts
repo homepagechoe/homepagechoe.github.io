@@ -37,7 +37,8 @@ export type Research = {
 };
 
 export type Highlight = {
-  tag: string; // small label above the title, e.g. "Cover"
+  tag: string; // small label above the title, e.g. "Cover art"
+  tall?: boolean; // portrait image: the card gets its own column
   title: string;
   caption: string | null;
   image: string | null;
@@ -118,7 +119,10 @@ export type Member = {
   profilePhoto?: string;
 };
 
-export type PublicationType = 'article' | 'review' | 'book-chapter' | 'preprint' | 'submitted';
+export type PublicationType = 'article' | 'review' | 'book-chapter' | 'preprint' | 'submitted' | 'accepted';
+
+// Not published yet: listed above the published papers on the Publications page.
+export const pendingTypes: PublicationType[] = ['submitted', 'accepted'];
 
 export type Publication = {
   doi: string | null;
@@ -130,6 +134,7 @@ export type Publication = {
   note?: string; // e.g. "Inside Front Cover Art", "Selected as Hot Paper"
   noteUrl?: string;
   url?: string; // only when there is no DOI
+  preprint?: { label: string; id: string; url: string }; // shown after the citation, e.g. "Preprint: 10.26434/…"
   image?: string; // graphical abstract / cover thumbnail
   badges?: ImageLink[]; // extra images, e.g. a collection badge
   featured?: boolean;
@@ -168,6 +173,9 @@ export const research = researchJson as Research;
 export const professor = professorJson as Professor;
 export const members = membersJson as Member[];
 export const publications = (publicationsJson as Publication[]).slice().sort((a, b) => b.year - a.year);
+export const submittedPublications = publications.filter((p) => p.type === 'submitted');
+export const acceptedPublications = publications.filter((p) => p.type === 'accepted');
+export const publishedPublications = publications.filter((p) => !pendingTypes.includes(p.type));
 export const awards = (awardsJson as Award[]).slice().sort((a, b) => b.date.localeCompare(a.date));
 // Newest month first; items within a month keep the order of the file.
 export const news = (newsJson as NewsItem[]).slice().sort((a, b) => b.date.localeCompare(a.date));

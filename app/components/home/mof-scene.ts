@@ -6,7 +6,7 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 /*
- * Home-page scene, drawn after the group's Nature Materials cover (Dec 2026): a pillared
+ * Home-page scene, drawn after the group's cover art for the fluidic-actuation paper: a pillared
  * layered metal–organic framework. Square-grid layers (thick linkers, rounded metal nodes,
  * a finer secondary grid) are stacked along y and joined by pillars; white spheres are
  * guest molecules floating in the interlayer channels.

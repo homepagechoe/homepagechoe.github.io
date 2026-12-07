@@ -9,6 +9,7 @@ type NavItem = { href: string; label: string; children?: { href: string; label: 
 // Awards & Honors, News, Gallery, Contact). "More ▾" moved to the footer.
 const nav: NavItem[] = [
   { href: '/research/', label: 'Research' },
+  { href: '/contact/', label: 'Contact' },
   {
     href: '/team/',
     label: 'Team',
@@ -21,7 +22,6 @@ const nav: NavItem[] = [
   { href: '/awards/', label: 'Awards & Honors' },
   { href: '/news/', label: 'News' },
   { href: '/gallery/', label: 'Gallery' },
-  { href: '/contact/', label: 'Contact' },
 ];
 
 export default function SiteHeader({ name }: { name: string }) {

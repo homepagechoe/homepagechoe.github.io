@@ -128,18 +128,21 @@ export type Publication = {
   doi: string | null;
   title: string;
   authors: string;
-  citation: string; // journal, volume, pages as written by the group, e.g. "Nat. Commun. 2025, 16, 7384"
+  citation: string; // "Journal Vol, Pages (Year)", e.g. "Nat. Commun. 16, 7384 (2025)"; "Nat. Mater., accepted (2026)"; "Submitted"
   year: number;
   type: PublicationType;
   note?: string; // e.g. "Inside Front Cover Art", "Selected as Hot Paper"
   noteUrl?: string;
-  url?: string; // only when there is no DOI
+  url?: string; // only when there is no DOI (for a submitted paper: its preprint)
   preprint?: { label: string; id: string; url: string }; // shown after the citation, e.g. "Preprint: 10.26434/…"
   image?: string; // graphical abstract / cover thumbnail
   badges?: ImageLink[]; // extra images, e.g. a collection badge
   featured?: boolean;
   coverage?: Coverage[];
 };
+
+// Link for a DOI. Old Wiley DOIs contain < and >, so encode them.
+export const doiUrl = (doi: string) => `https://doi.org/${encodeURI(doi)}`;
 
 export type Award = {
   date: string; // YYYY-MM or YYYY-MM-DD

@@ -7,6 +7,7 @@ import {
   publicationCovers,
   publicationByDoi,
   groupByYear,
+  doiUrl,
   type Publication,
   type PublicationType,
 } from '@/lib/content';
@@ -24,16 +25,17 @@ const typeLabel: Record<PublicationType, string | null> = {
   accepted: null,
 };
 
-// Journal name for papers without a figure, e.g. "J. Appl. Phys." from "J. Appl. Phys. 2004, 96(6), 3362."
+// Journal name for papers without a figure, e.g. "J. Appl. Phys." from "J. Appl. Phys. 96, 3362–3365 (2004)"
+// or "Inorganic Chemistry Highlights" from "In Inorganic Chemistry Highlights (Wiley-VCH, 2002)".
 function journalOf(citation: string) {
-  const text = citation.replace(/^(an invited book chapter in|in)\s+/i, '');
-  const cut = text.search(/\b(19|20)\d\d\b/);
+  const text = citation.replace(/^in\s+/i, '');
+  const cut = text.search(/\s\(|\s\d|,/);
   const name = (cut > 0 ? text.slice(0, cut) : text).replace(/[\s,;:]+$/, '');
   return name.length > 44 ? `${name.slice(0, 42).trim()}…` : name;
 }
 
 function PubItem({ p }: { p: Publication }) {
-  const href = p.doi ? `https://doi.org/${p.doi}` : p.url;
+  const href = p.doi ? doiUrl(p.doi) : p.url;
   return (
     <li className="has-img">
       {p.image ? (
@@ -133,7 +135,7 @@ export default function PublicationsPage() {
                 <section className="covers" aria-label="Featured papers">
                   {publicationCovers.slice(0, 6).map((c) => {
                     const p = publicationByDoi(c.doi);
-                    const href = c.doi ? `https://doi.org/${c.doi}` : c.url;
+                    const href = c.doi ? doiUrl(c.doi) : c.url;
                     return (
                       <a key={c.image} className="cover" href={href}>
                         <img src={c.image} alt={p ? `First page of “${p.title}”` : 'First page of a featured paper'} loading="lazy" />
@@ -148,6 +150,10 @@ export default function PublicationsPage() {
                   })}
                 </section>
               )}
+              <p className="small muted pub-legend">
+                <span>† Equal contribution</span>
+                <span>* Corresponding author</span>
+              </p>
               <nav className="year-jump" aria-label="Jump to year">
                 {pending.map((g) => (
                   <a key={g.id} href={`#${g.id}`}>

@@ -437,6 +437,14 @@ code {
 
 .doi {
   font-style: normal;
+  overflow-wrap: anywhere;
+}
+
+.pub-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 0 0 14px;
 }
 
 .entry-list {

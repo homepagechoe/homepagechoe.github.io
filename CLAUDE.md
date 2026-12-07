@@ -77,7 +77,7 @@ artwork, not an official journal cover: never add a journal masthead to it. Toke
   "doi": "10.1038/s41467-025-62247-2",
   "title": "Isoreticular Moiré Metal-Organic Frameworks with Quasiperiodicity",
   "authors": "Kim, J.; Lee, J.; …; Choe, W.",
-  "citation": "Nat. Commun. 2025, 16, 7384",
+  "citation": "Nat. Commun. 16, 7384 (2025)",
   "year": 2025,
   "type": "article",
   "note": "optional, e.g. Inside Front Cover Art",
@@ -95,7 +95,13 @@ artwork, not an official journal cover: never add a journal masthead to it. Toke
 - Order on the page: **Submitted** first, then **Accepted**, then the published papers by year (newest first).
   When a paper is published, change `type` to `article`, add the DOI and the citation.
 - `preprint` is shown after the citation as "{label}: {id}" with a link, e.g. "Nat. Mater. 2026, accepted. Preprint: 10.26434/…".
-- Authors: † marks co-first authors and * corresponding authors, as the group writes them.
+- Authors: `Family, I.I.` joined by `; ` (e.g. `Lee, H.K.†; Nam, J.†; …; Choe, W.*`). † marks co-first authors and
+  * corresponding authors, right after the initials; a legend line above the list explains them.
+- Citation: `Journal Vol, Pages (Year)` with ISO journal abbreviations and an en dash in page ranges, e.g.
+  `Inorg. Chem. 49, 10217–10219 (2010)`; article numbers stand in for pages (`Nat. Commun. 16, 7384 (2025)`).
+  Not yet published: `Nat. Mater., accepted (2026)` / `Submitted`. Book chapters: `In Book Title pages (Publisher, Year)`.
+  The year is the volume's year; the entry's `year` (its heading on the page) should match it.
+- 2026-12-07: citations, author lists and missing DOIs were checked against Crossref (93 of 105 now have a DOI).
 - `image` is the figure on the left. Without one, the page shows a tile with the journal and year; replace it with a real
   figure (TOC graphic or Fig. 1) when one is available.
 - `featured: true` puts the paper on the home page (keep it to 3).

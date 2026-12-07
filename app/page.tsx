@@ -10,6 +10,7 @@ import {
   news,
   formatNewsDate,
   type Highlight,
+  doiUrl,
 } from '@/lib/content';
 import HomeExperience from './components/home/HomeExperience';
 
@@ -133,7 +134,7 @@ export default function Home() {
                 <article key={p.doi ?? p.title} className="glass h-theme reveal" style={delay(i)}>
                   {p.image && <img className="card-img" src={p.image} alt="" loading="lazy" />}
                   <span className="h-num">{p.citation}</span>
-                  <h3>{p.doi ? <a href={`https://doi.org/${p.doi}`}>{p.title}</a> : p.title}</h3>
+                  <h3>{p.doi ? <a href={doiUrl(p.doi)}>{p.title}</a> : p.title}</h3>
                   <p>{p.authors}</p>
                 </article>
               ))}
@@ -143,7 +144,7 @@ export default function Home() {
               {publicationCovers.slice(0, 6).map((c, i) => {
                 const p = publicationByDoi(c.doi);
                 return (
-                  <a key={c.image} className="cover reveal" style={delay(i % 3)} href={c.doi ? `https://doi.org/${c.doi}` : c.url}>
+                  <a key={c.image} className="cover reveal" style={delay(i % 3)} href={c.doi ? doiUrl(c.doi) : c.url}>
                     <img src={c.image} alt={p ? `First page of “${p.title}”` : 'First page of a featured paper'} loading="lazy" />
                     {p && (
                       <span className="cover-caption">

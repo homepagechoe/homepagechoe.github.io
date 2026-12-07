@@ -30,7 +30,7 @@ export default function ContactPage() {
               </dl>
             </div>
           </div>
-          <div className="join-card">
+          <div className="join-card" id="join-us">
             <h2>{c.joinUsTitle}</h2>
             {c.joinUs.map((p, i) => (
               <p key={i}>{p}</p>

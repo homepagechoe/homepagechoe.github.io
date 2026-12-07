@@ -34,8 +34,10 @@ export default function RouteFade() {
     if (!pending.current) return;
     pending.current = false;
     const el = ref.current!;
-    // the new page opens at the top, behind the light
-    if (!window.location.hash) window.scrollTo({ top: 0, behavior: 'instant' });
+    // the new page opens at the top (or at the link's #anchor), behind the light
+    const target = window.location.hash && document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+    if (target) target.scrollIntoView({ behavior: 'instant', block: 'start' });
+    else window.scrollTo({ top: 0, behavior: 'instant' });
     requestAnimationFrame(() =>
       requestAnimationFrame(() => {
         el.style.transition = 'opacity 800ms ease-out, transform 800ms ease-out';

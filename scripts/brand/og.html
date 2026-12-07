@@ -1,0 +1,26 @@
+<!doctype html>
+<!-- Share preview (og:image, 1200×630), option B chosen 2026-12-07: centered text on the group's cover art.
+     Rendered to public/images/brand/og-image.jpg by render.py. -->
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url(../../node_modules/@fontsource-variable/montserrat/files/montserrat-latin-wght-normal.woff2)} @font-face{font-family:S;src:url(../../node_modules/@fontsource-variable/source-sans-3/files/source-sans-3-latin-wght-normal.woff2)}
+*{box-sizing:border-box} body{margin:0;width:1200px;height:630px;overflow:hidden}
+.og{width:1200px;height:630px;position:relative;overflow:hidden;background:#090f20;color:#fff}
+/* A: text panel left, art right */
+#A .art{position:absolute;right:0;top:0;width:700px;height:630px;background:url(../../public/images/home/cover-art.jpg) center 46%/cover}
+#A .fade{position:absolute;inset:0;background:linear-gradient(90deg,#090f20 0,#090f20 500px,rgba(9,15,32,.75) 640px,rgba(9,15,32,0) 900px)}
+#A .txt{position:absolute;left:80px;top:0;bottom:0;width:640px;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{font:600 22px/1 S;letter-spacing:.16em;text-transform:uppercase;color:#97b9ed;margin-bottom:26px}
+.name{font:800 92px/1 M;letter-spacing:-.02em;margin:0 0 26px}
+.tag{font:500 31px/1.25 S;color:#e7f1fa;max-width:640px}
+.url{position:absolute;left:80px;bottom:56px;font:600 22px/1 S;color:#8da5c9;letter-spacing:.02em}
+.rule{width:64px;height:4px;background:#97b9ed;border-radius:2px;margin:0 0 28px}
+/* B: full-bleed art, centered text */
+#B .art{position:absolute;inset:0;background:url(../../public/images/home/cover-art.jpg) center 47%/cover}
+#B .shade{position:absolute;inset:0;background:radial-gradient(ellipse 70% 75% at 50% 50%,rgba(9,15,32,.86) 0,rgba(9,15,32,.62) 60%,rgba(9,15,32,.35) 100%)}
+#B .txt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#B .tag{max-width:none} #B .url{left:0;right:0;text-align:center}
+</style></head><body>
+<div class="og" id="B"><div class="art"></div><div class="shade"></div>
+  <div class="txt"><div class="eyebrow">Department of Chemistry · UNIST</div><h1 class="name">Choe Group</h1><div class="tag">Physical AI for Strategic Materials Discovery</div></div>
+  <div class="url">homepagechoe.github.io</div></div>
+</body></html>

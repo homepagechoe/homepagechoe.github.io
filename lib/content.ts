@@ -57,7 +57,16 @@ export type Site = {
   tagline: string;
   affiliation: string;
   pi: string;
-  logo?: string;
+  url: string; // where the site is published; base for share-preview links
+  // Strip above the header on every page (recruiting notice). Leave it out to hide the strip.
+  banner?: {
+    tag: string; // small pill, e.g. "Join us"
+    text: string;
+    short: string; // shown instead of text on narrow screens
+    linkText: string;
+    href: string;
+  };
+  logo?: string; // footer mark
   xHandle?: string;
   contact: {
     heading: string;

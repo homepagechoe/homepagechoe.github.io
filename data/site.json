@@ -3,6 +3,14 @@
   "tagline": "Physical AI for Strategic Materials Discovery",
   "affiliation": "Department of Chemistry, UNIST",
   "pi": "Prof. Wonyoung Choe",
+  "url": "https://homepagechoe.github.io",
+  "banner": {
+    "tag": "Join us",
+    "text": "We are looking for M.S./Ph.D. students and postdocs in MOF chemistry and physical AI",
+    "short": "We’re recruiting",
+    "linkText": "How to apply",
+    "href": "/contact/#join-us"
+  },
   "contact": {
     "heading": "Professor Wonyoung Choe",
     "photo": "/images/team/wonyoung-choe-round.jpg",
@@ -25,6 +33,6 @@
     "x": "https://x.com/ChoeGroup",
     "polyview": "https://homepagechoe.wixsite.com/polyview"
   },
-  "logo": "/images/home/logo.png",
+  "logo": "/images/brand/icon-192.png",
   "xHandle": "@ChoeGroup"
 }

@@ -111,12 +111,56 @@ code {
   margin-top: 56px;
 }
 
-.draft-bar {
+/* Strip above the header (site.json → banner); above the home page's 3D canvas */
+.top-bar {
+  position: relative;
+  z-index: 11;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
   background: var(--night);
   color: var(--on-night);
-  font-size: 13px;
+  font-size: 13.5px;
+  line-height: 1.35;
   text-align: center;
-  padding: 6px 16px;
+  padding: 7px 16px;
+}
+
+.top-bar-tag {
+  font: 700 11px/1 var(--font-heading);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-bright);
+  border: 1px solid rgba(151, 185, 237, 0.45);
+  border-radius: 99px;
+  padding: 4px 8px;
+}
+
+.top-bar a {
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  white-space: nowrap;
+}
+
+.top-bar a:hover,
+.top-bar a:focus-visible {
+  border-bottom-color: #fff;
+}
+
+.top-bar-short {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .top-bar-text {
+    display: none;
+  }
+  .top-bar-short {
+    display: inline;
+  }
 }
 
 /* Header & navigation */
@@ -375,6 +419,7 @@ code {
 }
 
 .join-card {
+  scroll-margin-top: 90px;
   background: var(--night);
   color: #fff;
   border-radius: var(--radius);
@@ -793,11 +838,10 @@ address {
 }
 
 .footer-logo {
-  height: 36px;
-  width: auto;
-  background: #fff;
-  border-radius: 6px;
-  padding: 4px 6px;
+  width: 40px;
+  height: 40px;
+  border-radius: 9px;
+  box-shadow: 0 0 0 1px rgba(201, 214, 234, 0.18);
 }
 
 .footer-aff {

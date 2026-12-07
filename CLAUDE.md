@@ -29,7 +29,9 @@ The Wix "More" menu is gone: Polyview and X are footer links; the Twitter Feed p
 
 ## Where content lives
 Content is kept out of the components, in `data/`. Types for every file are in `lib/content.ts`; pages import from there.
-- `site.json` — name, tagline, affiliation, contact (with `photo`, shown as a circle), join-us text, footer links
+- `site.json` — name, tagline, affiliation, `url` (published address), `banner` (the strip above the header on every
+  page: recruiting notice linking to `/contact/#join-us`; `short` replaces `text` below 760px; remove `banner` to hide it),
+  contact (with `photo`, shown as a circle), join-us text, footer links, `logo` (footer mark)
 - `home.json` — intro text, `highlights` (cards next to the intro: the group's cover art, the Nobel collection; `tall: true` for a portrait image)
 - `research.json` — research themes
 - `team/professor.json` — affiliations, office, links, appointments, education, awards
@@ -65,6 +67,13 @@ It runs when that file changes. To add a new image normally, just commit it unde
   covers the jump with light and fades out on the new page.
 - Without WebGL, or with `prefers-reduced-motion`, a still of the cover art (`public/images/home/cover-art.jpg`) is shown.
 - Only Home has these effects; other pages are plain. Keep text on Home inside `.glass` panels so it stays readable.
+
+## Tab icon and share preview
+Chosen 2026-12-07: tab icon option A ("CG" monogram with a white guest sphere on a night tile) and the share preview with
+"Choe Group" centered on the cover art. Sources are in `scripts/brand/` (`icon.html`, `og.html`); `python3 scripts/brand/render.py`
+(Playwright + Pillow, not part of the build) writes `public/favicon.ico`, `public/apple-touch-icon.png` and
+`public/images/brand/` (`icon-32/192/512.png`, `og-image.jpg`). The tags are in `metadata` in `app/layout.tsx`.
+The preview image shows the address `homepagechoe.github.io`: render it again if the site moves to another domain.
 
 ## Colors
 The palette comes from the group's cover art for the fluidic-actuation paper (Nat. Mater., accepted). It is the group's own

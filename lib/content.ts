@@ -12,6 +12,7 @@ import newsJson from '@/data/news.json';
 import galleryJson from '@/data/gallery.json';
 import groupPhotosJson from '@/data/team/group-photos.json';
 import coversJson from '@/data/publication-covers.json';
+import internJson from '@/data/intern.json';
 
 export type Links = {
   scholar?: string;
@@ -179,7 +180,27 @@ export type GalleryItem = {
   caption: string;
 };
 
+// Standalone recruiting page at /intern/ (Korean; no site header or footer).
+export type Intern = {
+  title: string;
+  subtitle: string;
+  description: string; // share preview and search snippet
+  formUrl: string; // Google Form address; while empty the form row reads formPendingNote instead of linking
+  facts: { label: string; value: string; note?: string }[]; // the four figures under the hero
+  equipment: {
+    heading: string;
+    intro: string;
+    // Shown three in a row; images are 3:4 portraits under public/images/intern/.
+    items: { kicker: string; name: string; summary: string; image: string; alt: string }[];
+  };
+  work: { title: string; items: string[] }[];
+  details: { title: string; rows: { label: string; value: string; highlight?: boolean }[]; note?: string }[];
+  apply: { visit: string; email: string; emailNote?: string; formLabel: string; formPendingNote: string };
+  footer: { text: string; linkLabel: string; linkUrl: string }; // the page's only link out
+};
+
 export const site = siteJson as Site;
+export const intern = internJson as Intern;
 export const home = homeJson as Home;
 export const research = researchJson as Research;
 export const professor = professorJson as Professor;

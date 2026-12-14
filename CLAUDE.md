@@ -33,7 +33,8 @@ The page the recruiting poster's QR code opens. It is the one exception to sever
 - **Standalone.** `app/components/SiteChrome.tsx` hides the banner, header and footer on the routes listed in its
   `STANDALONE` array, so a visitor cannot move from this page into the rest of the site. Do not link to it from the
   menu, and do not add links from it to other pages of this site; its links out are the application form (`formUrl`,
-  opens in a new tab), the recruiting mail address and the lab homepage in `footer.linkUrl`.
+  opens in a new tab) and the lab homepage in `footer.linkUrl`. The apply section lists a visit and the form only:
+  the mail row was removed on 2026-12-14 at the lab's request, so do not add a mail address back.
 - **Korean.** Its text is Korean (`lang="ko"` on the page root); the "site text is in English" convention does not apply.
 - **Own styles.** `app/intern/intern.css`, every selector under `.intern`. It follows the printed poster: signature blue
   `#1e71ba`, Montserrat ExtraBold headline, one centered column (max 560px), and the pipette-shaped "!" after HIRING.

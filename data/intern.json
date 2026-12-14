@@ -82,8 +82,6 @@
   ],
   "apply": {
     "visit": "UNIST 108동 701-3",
-    "email": "Choegroup.Recruit@gmail.com",
-    "emailNote": "이름, 학번, 관심 갈래를 적어 보내주세요.",
     "formLabel": "지원서 작성하기",
     "formPendingNote": "곧 열립니다."
   },

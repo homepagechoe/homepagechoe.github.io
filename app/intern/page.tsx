@@ -6,7 +6,7 @@ import WorkIcon from './WorkIcon';
 import './intern.css';
 
 // Standalone recruiting page (Korean). The site banner, header and footer are hidden here
-// by app/components/SiteChrome.tsx; the links out are the application form, the recruiting mail and the lab homepage.
+// by app/components/SiteChrome.tsx; the links out are the application form and the lab homepage.
 export const metadata: Metadata = {
   title: intern.title,
   description: intern.description,
@@ -190,7 +190,7 @@ export default function InternPage() {
             </span>
             <h2>지원 방법</h2>
           </div>
-          {/* Three ways to apply, all in the same row format: label, value, optional note. */}
+          {/* Two ways to apply, both in the same row format: label, value, optional note. */}
           <dl className="intern-rows intern-apply-rows">
             <div className="intern-row" data-reveal style={delay(0)}>
               <dt>방문</dt>
@@ -199,15 +199,6 @@ export default function InternPage() {
               </dd>
             </div>
             <div className="intern-row" data-reveal style={delay(1)}>
-              <dt>메일</dt>
-              <dd>
-                <a className="intern-apply-value" href={`mailto:${apply.email}`}>
-                  {apply.email}
-                </a>
-                {apply.emailNote && <span className="intern-apply-note">{apply.emailNote}</span>}
-              </dd>
-            </div>
-            <div className="intern-row" data-reveal style={delay(2)}>
               <dt>구글폼</dt>
               <dd>
                 {formUrl ? (

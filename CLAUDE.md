@@ -32,7 +32,8 @@ The Wix "More" menu is gone: Polyview and X are footer links; the Twitter Feed p
 The page the recruiting poster's QR code opens. It is the one exception to several rules below:
 - **Standalone.** `app/components/SiteChrome.tsx` hides the banner, header and footer on the routes listed in its
   `STANDALONE` array, so a visitor cannot move from this page into the rest of the site. Do not link to it from the
-  menu, and do not add links from it to other pages; its only link out is the lab homepage in `footer.linkUrl`.
+  menu, and do not add links from it to other pages of this site; its links out are the application form (`formUrl`,
+  opens in a new tab), the recruiting mail address and the lab homepage in `footer.linkUrl`.
 - **Korean.** Its text is Korean (`lang="ko"` on the page root); the "site text is in English" convention does not apply.
 - **Own styles.** `app/intern/intern.css`, every selector under `.intern`. It follows the printed poster: signature blue
   `#1e71ba`, Montserrat ExtraBold headline, one centered column (max 560px), and the pipette-shaped "!" after HIRING.
@@ -40,8 +41,9 @@ The page the recruiting poster's QR code opens. It is the one exception to sever
   spans the column and both lines share the same edges; keep them together when changing the type.
 - **Motion.** Hero lines rise in, the pipette drips, sections fade up on scroll (`app/intern/InternMotion.tsx`), and a
   light passes over each equipment photo once. All of it is off under `prefers-reduced-motion`.
-- **Content** is in `data/intern.json` (type `Intern` in `lib/content.ts`). `formUrl` is the Google Form address: while
-  it is empty the form row shows `apply.formPendingNote` instead of a link. Equipment shows three items in a row;
+- **Content** is in `data/intern.json` (type `Intern` in `lib/content.ts`). `formUrl` is the Google Form's
+  responder address (`…/forms/d/e/…/viewform`, connected 2026-12-14; the form is edited in the lab's Google account):
+  while it is empty the form row shows `apply.formPendingNote` instead of a link. Equipment shows three items in a row;
   photos are 3:4 portraits in `public/images/intern/`.
 
 ## Where content lives

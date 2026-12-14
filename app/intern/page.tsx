@@ -125,7 +125,7 @@ export default function InternPage() {
           {equipment.items.map((item, i) => (
             <li key={item.name} data-reveal style={delay(i, 60)}>
               <div className="intern-equip-photo">
-                <img src={item.image} alt={item.alt} width={600} height={800} loading="lazy" />
+                <img src={item.image} alt={item.alt} width={1200} height={1500} loading="lazy" />
               </div>
               <div className="intern-equip-text">
                 <span className="intern-equip-kicker">{item.kicker}</span>
@@ -135,6 +135,7 @@ export default function InternPage() {
             </li>
           ))}
         </ul>
+        {equipment.credit && <p className="intern-equip-credit">{equipment.credit}</p>}
       </section>
 
       <section className="intern-col intern-section">

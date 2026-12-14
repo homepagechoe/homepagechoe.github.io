@@ -364,6 +364,14 @@
   color: rgba(255, 255, 255, 0.92);
 }
 
+/* Source line for the manufacturers' product images. #5d6976 on white is 5.6:1. */
+.intern .intern-equip-credit {
+  margin-top: -10px; /* the section's 22px gap minus this leaves 12px under the list */
+  font-size: 12px;
+  line-height: 1.5;
+  color: #5d6976;
+}
+
 /* What you do */
 .intern-work {
   display: flex;

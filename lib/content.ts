@@ -190,8 +190,9 @@ export type Intern = {
   equipment: {
     heading: string;
     intro: string;
-    // Shown three in a row; images are 3:4 portraits under public/images/intern/.
+    // One per row; images are 4:5 cards (1200 x 1500) under public/images/intern/.
     items: { kicker: string; name: string; summary: string; image: string; alt: string }[];
+    credit?: string; // source line under the list, for images that are not the lab's own
   };
   // `icon` is a pictogram of app/intern/WorkIcon.tsx; without it the item shows its number (01, 02, …).
   work: { title: string; icon?: 'robot-arm' | 'framework' | 'agent'; items: string[] }[];

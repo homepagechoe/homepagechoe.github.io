@@ -45,11 +45,14 @@ The page the recruiting poster's QR code opens. It is the one exception to sever
 - **Content** is in `data/intern.json` (type `Intern` in `lib/content.ts`). `formUrl` is the Google Form's
   responder address (`…/forms/d/e/…/viewform`, connected 2026-12-14; the form is edited in the lab's Google account):
   while it is empty the form row shows `apply.formPendingNote` instead of a link.
-- **Equipment** (2026-12-14): one item per row, because three in a row were too small on a phone. Each photo fills the
+- **Equipment** (2026-12-14): one item per row, because three in a row were too small on a phone. Each image fills the
   column in a 4:5 box (`object-fit: cover`) and the kicker, name and summary sit on its lower edge over a dark fade;
-  keep the fade at 80% or more behind the text so it stays readable on a bright photo. Photos are portraits in
-  `public/images/intern/` (3:4 or taller, at least 1100px wide). The three there now are temporary crops of one room
-  photo and look soft at this size: replace them when the lab's official photos arrive.
+  keep the fade at 80% or more behind the text so it stays readable on a bright image. The images in
+  `public/images/intern/` are 1200 x 1500 cards: the manufacturers' own product cut-outs (CRYSTAL POWDERDOSE and
+  FLEX POWDERDOSE from chemspeed.com/configurable-solutions, D8 DISCOVER from Bruker's product page) placed on a dark
+  navy background, with the instrument in the upper two thirds so the text does not cover it. They are Chemspeed's and
+  Bruker's images, not the lab's: `equipment.credit` shows the source line under the list, so keep it while they are
+  used. The PXRD instrument is named by its model, D8 DISCOVER.
 - **"하는 일" pictograms** (2026-12-14): `app/intern/WorkIcon.tsx` replaces the numbers 01 to 03. An item's `icon` in
   `data/intern.json` picks one (`robot-arm`, `framework`, `agent`); an item without `icon` shows its number.
 

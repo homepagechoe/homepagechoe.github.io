@@ -16,11 +16,11 @@
 | Awards & Honors | 수상 | `data/awards.json` |
 | News | 소식 (수상은 자동으로 함께 표시) | `data/news.json` |
 | Gallery | 사진 | `data/gallery.json` |
-| (메뉴에 없음) 인턴 모집 페이지 `/intern/` | 모집 마감·인원·기간·월급, 장비 3칸, 하는 일, 지원 자격·조건, 지원 방법, 구글폼 주소(`formUrl`) | `data/intern.json` |
+| (메뉴에 없음) 인턴 모집 페이지 `/intern/` | 모집 마감·인원·기간·월급, 장비 3가지(위아래로 한 줄씩), 하는 일(항목별 픽토그램 `icon`), 지원 자격·조건, 지원 방법, 구글폼 주소(`formUrl`) | `data/intern.json` |
 
 이미지는 `public/images/` 아래 메뉴별 폴더(`home`, `research`, `team`, `publications`, `awards`, `gallery`, `intern`)에 넣습니다.
 
-인턴 모집 페이지는 포스터 QR로 들어오는 단독 페이지라서 상단 메뉴와 하단 링크가 없고, 사이트 메뉴에서도 연결하지 않습니다. 장비 사진은 세로 3:4 비율로 `public/images/intern/`에 넣습니다.
+인턴 모집 페이지는 포스터 QR로 들어오는 단독 페이지라서 상단 메뉴와 하단 링크가 없고, 사이트 메뉴에서도 연결하지 않습니다. 장비 사진은 세로 사진(3:4 또는 더 긴 비율, 가로 1100px 이상)으로 `public/images/intern/`에 넣습니다. 화면에서는 칸 너비 가득 4:5 비율로 보이고, 이름과 설명이 사진 아래쪽에 겹쳐 나옵니다.
 
 GitHub 웹에서 파일을 열어 연필 아이콘으로 수정하고 커밋하면, 몇 분 뒤 사이트에 자동으로 반영됩니다. 반영 상태는 저장소의 **Actions** 탭에서 볼 수 있습니다.
 

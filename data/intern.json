@@ -39,14 +39,17 @@
   "work": [
     {
       "title": "자동화 실험실",
+      "icon": "robot-arm",
       "items": ["자동화 로봇 장비를 이용한 반응 조건 탐색", "실험 조건 · 결과 데이터 정리 및 분석"]
     },
     {
       "title": "다공성 소재 합성",
+      "icon": "framework",
       "items": ["결정성 다공 소재(MOF, COF) 합성", "PXRD 등 기초 분석을 통한 구조 확인"]
     },
     {
       "title": "Agentic AI 연구",
+      "icon": "agent",
       "items": ["Data-driven discovery를 위한 agentic AI 개발 및 활용"]
     }
   ],

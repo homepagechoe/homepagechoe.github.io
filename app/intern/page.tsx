@@ -2,10 +2,11 @@ import type { CSSProperties } from 'react';
 import type { Metadata } from 'next';
 import { intern, site } from '@/lib/content';
 import InternMotion from './InternMotion';
+import WorkIcon from './WorkIcon';
 import './intern.css';
 
 // Standalone recruiting page (Korean). The site banner, header and footer are hidden here
-// by app/components/SiteChrome.tsx; the only link out is the lab homepage in the footer.
+// by app/components/SiteChrome.tsx; the links out are the application form, the recruiting mail and the lab homepage.
 export const metadata: Metadata = {
   title: intern.title,
   description: intern.description,
@@ -122,13 +123,15 @@ export default function InternPage() {
         </div>
         <ul className="intern-equip">
           {equipment.items.map((item, i) => (
-            <li key={item.name} data-reveal style={delay(i, 110)}>
+            <li key={item.name} data-reveal style={delay(i, 60)}>
               <div className="intern-equip-photo">
                 <img src={item.image} alt={item.alt} width={600} height={800} loading="lazy" />
               </div>
-              <span className="intern-equip-kicker">{item.kicker}</span>
-              <strong className="intern-equip-name">{item.name}</strong>
-              <span className="intern-equip-summary">{item.summary}</span>
+              <div className="intern-equip-text">
+                <span className="intern-equip-kicker">{item.kicker}</span>
+                <strong className="intern-equip-name">{item.name}</strong>
+                <span className="intern-equip-summary">{item.summary}</span>
+              </div>
             </li>
           ))}
         </ul>
@@ -144,9 +147,13 @@ export default function InternPage() {
         <ol className="intern-work">
           {work.map((job, i) => (
             <li key={job.title} data-reveal style={delay(i)}>
-              <span className="intern-work-num" aria-hidden="true">
-                {String(i + 1).padStart(2, '0')}
-              </span>
+              {job.icon ? (
+                <WorkIcon name={job.icon} />
+              ) : (
+                <span className="intern-work-num" aria-hidden="true">
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+              )}
               <div className="intern-work-body">
                 <h3>{job.title}</h3>
                 {job.items.map((line) => (

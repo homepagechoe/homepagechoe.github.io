@@ -193,7 +193,8 @@ export type Intern = {
     // Shown three in a row; images are 3:4 portraits under public/images/intern/.
     items: { kicker: string; name: string; summary: string; image: string; alt: string }[];
   };
-  work: { title: string; items: string[] }[];
+  // `icon` is a pictogram of app/intern/WorkIcon.tsx; without it the item shows its number (01, 02, …).
+  work: { title: string; icon?: 'robot-arm' | 'framework' | 'agent'; items: string[] }[];
   details: { title: string; rows: { label: string; value: string; highlight?: boolean }[]; note?: string }[];
   apply: { visit: string; email: string; emailNote?: string; formLabel: string; formPendingNote: string };
   footer: { text: string; linkLabel: string; linkUrl: string }; // the page's only link out

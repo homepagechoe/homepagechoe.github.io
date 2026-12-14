@@ -18,7 +18,7 @@
         "name": "CRYSTAL POWDERDOSE",
         "summary": "탁상형 분말 자동 계량·분주 로봇",
         "image": "/images/intern/crystal-powderdose.jpg",
-        "alt": "투명 덮개가 달린 탁상형 분말 분주 장비 CRYSTAL POWDERDOSE"
+        "alt": "투명 덮개와 터치스크린이 달린 탁상형 분말 분주 장비 CRYSTAL POWDERDOSE"
       },
       {
         "kicker": "Chemspeed",
@@ -28,13 +28,14 @@
         "alt": "파란 프레임의 자동화 분말 분주 플랫폼 FLEX POWDERDOSE"
       },
       {
-        "kicker": "분말 X선 회절",
-        "name": "PXRD",
-        "summary": "합성한 소재의 결정 구조 확인",
-        "image": "/images/intern/pxrd.jpg",
-        "alt": "회색 캐비닛 안에 고니오미터가 보이는 분말 X선 회절 분석 장비"
+        "kicker": "Bruker",
+        "name": "D8 DISCOVER",
+        "summary": "분말 X선 회절(PXRD)로 결정 구조 확인",
+        "image": "/images/intern/d8-discover.jpg",
+        "alt": "유리문 안에 고니오미터가 보이는 X선 회절 분석 장비 D8 DISCOVER"
       }
-    ]
+    ],
+    "credit": "장비 이미지 출처: Chemspeed, Bruker 공식 홈페이지"
   },
   "work": [
     {

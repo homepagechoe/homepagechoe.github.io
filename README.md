@@ -16,8 +16,11 @@
 | Awards & Honors | 수상 | `data/awards.json` |
 | News | 소식 (수상은 자동으로 함께 표시) | `data/news.json` |
 | Gallery | 사진 | `data/gallery.json` |
+| (메뉴에 없음) 인턴 모집 페이지 `/intern/` | 모집 마감·인원·기간·월급, 장비 3칸, 하는 일, 지원 자격·조건, 지원 방법, 구글폼 주소(`formUrl`) | `data/intern.json` |
 
-이미지는 `public/images/` 아래 메뉴별 폴더(`home`, `research`, `team`, `publications`, `awards`, `gallery`)에 넣습니다.
+이미지는 `public/images/` 아래 메뉴별 폴더(`home`, `research`, `team`, `publications`, `awards`, `gallery`, `intern`)에 넣습니다.
+
+인턴 모집 페이지는 포스터 QR로 들어오는 단독 페이지라서 상단 메뉴와 하단 링크가 없고, 사이트 메뉴에서도 연결하지 않습니다. 장비 사진은 세로 3:4 비율로 `public/images/intern/`에 넣습니다.
 
 GitHub 웹에서 파일을 열어 연필 아이콘으로 수정하고 커밋하면, 몇 분 뒤 사이트에 자동으로 반영됩니다. 반영 상태는 저장소의 **Actions** 탭에서 볼 수 있습니다.
 

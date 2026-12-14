@@ -1,0 +1,92 @@
+{
+  "title": "겨울방학 연구 인턴 모집",
+  "subtitle": "자동화 실험실에서 소재 합성",
+  "description": "Choe Group 겨울방학 학부 연구 인턴 모집 안내. 자동화 실험실에서 다공성 소재를 합성합니다.",
+  "formUrl": "",
+  "facts": [
+    { "label": "모집 마감", "value": "12월 25일" },
+    { "label": "모집 인원", "value": "0명" },
+    { "label": "활동 기간", "value": "겨울방학", "note": "12.19 – 2.28" },
+    { "label": "월급", "value": "60만원", "note": "협의 가능" }
+  ],
+  "equipment": {
+    "heading": "이런 장비를 씁니다",
+    "intro": "XtAI Design 자동화 실험실의 주력 장비입니다.",
+    "items": [
+      {
+        "kicker": "Chemspeed",
+        "name": "CRYSTAL POWDERDOSE",
+        "summary": "탁상형 분말 자동 계량·분주 로봇",
+        "image": "/images/intern/crystal-powderdose.jpg",
+        "alt": "투명 덮개가 달린 탁상형 분말 분주 장비 CRYSTAL POWDERDOSE"
+      },
+      {
+        "kicker": "Chemspeed",
+        "name": "FLEX POWDERDOSE",
+        "summary": "분말 시약을 무게로 재며 자동 분주",
+        "image": "/images/intern/flex-powderdose.jpg",
+        "alt": "파란 프레임의 자동화 분말 분주 플랫폼 FLEX POWDERDOSE"
+      },
+      {
+        "kicker": "분말 X선 회절",
+        "name": "PXRD",
+        "summary": "합성한 소재의 결정 구조 확인",
+        "image": "/images/intern/pxrd.jpg",
+        "alt": "회색 캐비닛 안에 고니오미터가 보이는 분말 X선 회절 분석 장비"
+      }
+    ]
+  },
+  "work": [
+    {
+      "title": "자동화 실험실",
+      "items": ["자동화 로봇 장비를 이용한 반응 조건 탐색", "실험 조건 · 결과 데이터 정리 및 분석"]
+    },
+    {
+      "title": "다공성 소재 합성",
+      "items": ["결정성 다공 소재(MOF, COF) 합성", "PXRD 등 기초 분석을 통한 구조 확인"]
+    },
+    {
+      "title": "Agentic AI 연구",
+      "items": ["Data-driven discovery를 위한 agentic AI 개발 및 활용"]
+    }
+  ],
+  "details": [
+    {
+      "title": "지원 자격",
+      "rows": [
+        { "label": "학년 · 전공", "value": "제한 없음. 누구나 지원 가능" },
+        { "label": "실험 경험", "value": "무관. 처음이어도 무방" },
+        { "label": "꾸준한 참여", "value": "유일한 조건입니다", "highlight": true }
+      ]
+    },
+    {
+      "title": "조건",
+      "rows": [
+        { "label": "월급", "value": "60만원 (협의 가능)" },
+        { "label": "근무 시간", "value": "13:00–18:00 · 19:00–22:00 중 선택" },
+        { "label": "장소", "value": "UNIST 108동" }
+      ],
+      "note": "정해진 기준 없이 상황에 맞춰 조율합니다. 편하게 물어봐 주세요."
+    },
+    {
+      "title": "참여 전 준비",
+      "rows": [
+        { "label": "안전교육", "value": "연구실 안전교육 이수" },
+        { "label": "등록", "value": "연구활동종사자 등록" }
+      ],
+      "note": "둘 다 들어온 뒤에 안내해 드립니다. 미리 준비하실 것은 없습니다."
+    }
+  ],
+  "apply": {
+    "visit": "UNIST 108동 701-3",
+    "email": "Choegroup.Recruit@gmail.com",
+    "emailNote": "이름, 학번, 관심 갈래를 적어 보내주세요.",
+    "formLabel": "지원서 작성하기",
+    "formPendingNote": "곧 열립니다."
+  },
+  "footer": {
+    "text": "Choe Group · UNIST 화학과",
+    "linkLabel": "연구실 홈페이지",
+    "linkUrl": "https://homepagechoe.wixsite.com/choegroup"
+  }
+}

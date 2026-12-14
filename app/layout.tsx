@@ -4,6 +4,7 @@ import { site } from '@/lib/content';
 import SiteHeader from './components/SiteHeader';
 import SiteFooter from './components/SiteFooter';
 import RouteFade from './components/RouteFade';
+import SiteChrome from './components/SiteChrome';
 // Self-hosted fonts (bundled at build time, no external font server):
 // Montserrat for headings, Source Sans 3 for body text, Pretendard for Korean.
 import '@fontsource-variable/montserrat';
@@ -50,17 +51,22 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body>
-        {site.banner && (
-          <div className="top-bar">
-            <span className="top-bar-tag">{site.banner.tag}</span>
-            <span className="top-bar-text">{site.banner.text}</span>
-            <span className="top-bar-short">{site.banner.short}</span>
-            <Link href={site.banner.href}>{site.banner.linkText} →</Link>
-          </div>
-        )}
-        <SiteHeader name={site.name} />
+        {/* SiteChrome hides the banner, header and footer on standalone pages (/intern/). */}
+        <SiteChrome>
+          {site.banner && (
+            <div className="top-bar">
+              <span className="top-bar-tag">{site.banner.tag}</span>
+              <span className="top-bar-text">{site.banner.text}</span>
+              <span className="top-bar-short">{site.banner.short}</span>
+              <Link href={site.banner.href}>{site.banner.linkText} →</Link>
+            </div>
+          )}
+          <SiteHeader name={site.name} />
+        </SiteChrome>
         <main id="top">{children}</main>
-        <SiteFooter />
+        <SiteChrome>
+          <SiteFooter />
+        </SiteChrome>
         <RouteFade />
       </body>
     </html>

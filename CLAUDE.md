@@ -45,6 +45,9 @@ The page the recruiting poster's QR code opens. It is the one exception to sever
 - **Content** is in `data/intern.json` (type `Intern` in `lib/content.ts`). `formUrl` is the Google Form's
   responder address (`…/forms/d/e/…/viewform`, connected 2026-12-14; the form is edited in the lab's Google account):
   while it is empty the form row shows `apply.formPendingNote` instead of a link.
+- **Facts under the hero** (2026-12-16): `facts` holds the activity period and the head count ("00명") only, the same
+  two the poster prints. The deadline and the pay were taken out at the lab's request, so do not add them back there.
+  Pay appears once, in the "조건" rows of `details`, as "인터뷰 후 결정" (decided after the interview).
 - **Equipment** (2026-12-14): one item per row, because three in a row were too small on a phone. Each image fills the
   column in a 4:5 box (`object-fit: cover`) and the kicker, name and summary sit on its lower edge over a dark fade;
   keep the fade at 80% or more behind the text so it stays readable on a bright image. The images in

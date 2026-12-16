@@ -16,7 +16,7 @@
 | Awards & Honors | 수상 | `data/awards.json` |
 | News | 소식 (수상은 자동으로 함께 표시) | `data/news.json` |
 | Gallery | 사진 | `data/gallery.json` |
-| (메뉴에 없음) 인턴 모집 페이지 `/intern/` | 모집 마감·인원·기간·급여, 장비 3가지(위아래로 한 줄씩), 하는 일(항목별 픽토그램 `icon`), 지원 자격·조건, 지원 방법, 구글폼 주소(`formUrl`) | `data/intern.json` |
+| (메뉴에 없음) 인턴 모집 페이지 `/intern/` | 활동 기간·모집 인원, 장비 3가지(위아래로 한 줄씩), 하는 일(항목별 픽토그램 `icon`), 지원 자격·조건, 지원 방법, 구글폼 주소(`formUrl`) | `data/intern.json` |
 
 이미지는 `public/images/` 아래 메뉴별 폴더(`home`, `research`, `team`, `publications`, `awards`, `gallery`, `intern`)에 넣습니다.
 

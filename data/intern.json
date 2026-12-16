@@ -4,10 +4,8 @@
   "description": "Choe Group 겨울방학 학부 연구 인턴 모집 안내. 자동화 실험실에서 다공성 소재를 합성합니다.",
   "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdeumjphpL64HUBYb-ZNHjC6gyP-aIhkeXw9HfLCQA6qechFw/viewform",
   "facts": [
-    { "label": "모집 마감", "value": "12월 25일" },
-    { "label": "모집 인원", "value": "0명" },
     { "label": "활동 기간", "value": "겨울방학", "note": "12.19 – 2.28" },
-    { "label": "급여", "value": "최저시급" }
+    { "label": "모집 인원", "value": "00명" }
   ],
   "equipment": {
     "heading": "이런 장비를 씁니다",
@@ -66,7 +64,7 @@
     {
       "title": "조건",
       "rows": [
-        { "label": "급여", "value": "최저시급" },
+        { "label": "급여", "value": "인터뷰 후 결정" },
         { "label": "근무 시간", "value": "13:00–18:00 · 19:00–22:00 중 선택" },
         { "label": "장소", "value": "UNIST 108동" }
       ],

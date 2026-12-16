@@ -186,7 +186,7 @@ export type Intern = {
   subtitle: string;
   description: string; // share preview and search snippet
   formUrl: string; // Google Form address; while empty the form row reads formPendingNote instead of linking
-  facts: { label: string; value: string; note?: string }[]; // the four figures under the hero
+  facts: { label: string; value: string; note?: string }[]; // the figures under the hero, two to a row
   equipment: {
     heading: string;
     intro: string;
